@@ -1,0 +1,62 @@
+name: Verificar
+
+# Piloto (fitnessfacil). GitHub tiene internet abierto: aqui si corren la build completa y la comprobacion en vivo.
+# Resultado visible en la pestaña Checks de cada PR/commit y por la API (commits/<sha>/check-runs).
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+  deployments: read
+
+env:
+  SITE_URL: https://www.fitnessfacil.es
+
+jobs:
+  build:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 10
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      # Sin CREATORS_* en el entorno, sync-amazon --build se omite sin romper (comportamiento documentado en el script).
+      - run: pnpm build
+
+  en-vivo:
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Esperar al despliegue de produccion de Vercel
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for i in $(seq 1 40); do
+            dep=$(gh api "repos/${{ github.repository }}/deployments?sha=${{ github.sha }}&environment=Production" --jq '.[0].id // empty')
+            if [ -n "$dep" ]; then
+              estado=$(gh api "repos/${{ github.repository }}/deployments/$dep/statuses" --jq '.[0].state // "none"')
+              echo "intento $i: despliegue $dep -> $estado"
+              [ "$estado" = "success" ] && exit 0
+              [ "$estado" = "failure" -o "$estado" = "error" ] && { echo "El despliegue fallo"; exit 1; }
+            else
+              echo "intento $i: aun no hay despliegue para ${{ github.sha }}"
+            fi
+            sleep 15
+          done
+          echo "Tiempo agotado esperando el despliegue"; exit 1
+      - run: node tools/verificar-en-vivo.mjs "$SITE_URL"
