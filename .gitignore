@@ -27,3 +27,6 @@ next-env.d.ts
 # pnpm
 pnpm-workspace.yaml
 pnpm-debug.log*
+
+# TypeScript incremental cache
+*.tsbuildinfo
