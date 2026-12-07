@@ -1,0 +1,20 @@
+#!/bin/sh
+# Guarda: no se sube una rama que no incluya el ultimo main de origin.
+# Evita pisar lo que otro equipo o sesion ya fusiono. No bloquea si no hay red.
+remote="$1"
+git fetch "$remote" main --quiet 2>/dev/null || {
+  echo "AVISO: no pude consultar $remote/main (sin red). Subo sin comprobar." >&2
+  exit 0
+}
+zero="0000000000000000000000000000000000000000"
+while read local_ref local_sha remote_ref remote_sha; do
+  [ "$local_sha" = "$zero" ] && continue   # borrado de rama remota
+  if ! git merge-base --is-ancestor "$remote/main" "$local_sha" 2>/dev/null; then
+    echo "BLOQUEADO: '$local_ref' no incluye los ultimos cambios de $remote/main." >&2
+    echo "Otro equipo o sesion ha fusionado algo nuevo. Haz:" >&2
+    echo "    git fetch && git rebase $remote/main" >&2
+    echo "y vuelve a subir. Para ver que cambio:  git log HEAD..$remote/main --oneline" >&2
+    exit 1
+  fi
+done
+exit 0

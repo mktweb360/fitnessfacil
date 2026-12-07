@@ -1,0 +1,9 @@
+#!/bin/sh
+# Guarda: nada se commitea directamente en main (CLAUDE.md, flujo obligatorio).
+rama=$(git rev-parse --abbrev-ref HEAD 2>/dev/null)
+if [ "$rama" = "main" ]; then
+  echo "BLOQUEADO: no se commitea directamente en main." >&2
+  echo "Crea una rama:  git switch -c fix/descripcion   (o contenido/descripcion)" >&2
+  exit 1
+fi
+exit 0

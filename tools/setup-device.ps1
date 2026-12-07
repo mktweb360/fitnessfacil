@@ -34,6 +34,8 @@ foreach ($r in $repos) {
     git clone "https://github.com/mktweb360/$r.git" $p
     if ($LASTEXITCODE -ne 0) { Write-Host "[$r] clone fallo (credenciales de GitHub?)" -ForegroundColor Red; continue }
   }
+  $hooks = (Join-Path $Root "fitnessfacil\tools\hooks") -replace '\\','/'
+  if (Test-Path $hooks) { git -C $p config core.hooksPath $hooks; Write-Host "[$r] guardas git activadas" -ForegroundColor Green }
   git -C $p check-ignore -q .env.local
   if ($LASTEXITCODE -ne 0) { Write-Host "[$r] .env.local NO esta ignorado por git: no escribo" -ForegroundColor Red; continue }
   $contenido = "CREATORS_CLIENT_ID=$id`nCREATORS_CLIENT_SECRET=$sec`n"
