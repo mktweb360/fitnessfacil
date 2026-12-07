@@ -8,11 +8,11 @@ Antes de tocar nada, lee el HISTORIAL vigente del proyecto, que es la fuente de 
 
 1. `git pull`. José trabaja en dos equipos.
 2. Crea una rama (`fix/...`, `contenido/...`). Nada se commitea directamente en `main`.
-3. `pnpm build`, que ejecuta `next build && node scripts/verify-build.mjs`. Tiene que terminar en ✔.
+3. `pnpm build`, que ejecuta `next build && node scripts/verify-build.mjs`. Tiene que terminar en ✔. En GitHub Actions lo ejecuta además el job `build` en cada PR.
 4. `git push -u origin <rama>`. Vercel genera una vista previa: revísala (HTML servido, title, canonical, enlaces a Amazon con el tag).
 5. Fusiona en `main` solo con la vista previa verificada y con el OK de José, por PR o por `git merge --ff-only`.
 6. Tras el deploy, verifica en vivo, en modo lectura:
-   - `curl` de las URLs tocadas;
+   - el job `en-vivo` de GitHub Actions (`.github/workflows/verificar.yml`) se ejecuta solo tras cada fusión en `main`: espera al despliegue de Vercel y comprueba todo el sitemap (HTTP 200, canonical, GA4, sin precio en €, tag en enlaces de producto de Amazon). Se lee en la pestaña Checks del commit o con `gh api repos/mktweb360/<repo>/commits/<sha>/check-runs`. El `curl` manual queda para una URL concreta o si el job falla;
    - si se tocó el layout, el consentimiento o los scripts, un hit en GA4 Tiempo real;
    - rastreo con `C:Usersadmon
 eposscanseo-tecnico.mjs fitnessfacil.es`, `imagenes.mjs` y `enlaces-externos.mjs`.
