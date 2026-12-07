@@ -1,7 +1,7 @@
 // verificar-en-vivo.mjs - comprueba el sitio publicado, en modo lectura.
 // Uso: node tools/verificar-en-vivo.mjs https://www.fitnessfacil.es [--max=N]
 // Lee el sitemap y revisa cada URL. FALLA (exit 1) si hay: HTTP distinto de 200, sin canonical absoluto,
-// sin la etiqueta GA4 del repo, precio en euros escrito, o enlace a amazon.es sin el tag de afiliado.
+// sin la etiqueta GA4 del repo, precio en euros escrito, o enlace de producto/busqueda de amazon.es sin el tag de afiliado.
 // Avisa (sin fallar) de: <title> de mas de 70 caracteres y paginas con noindex dentro del sitemap.
 // Solo hace GET a su propio dominio (nunca a Amazon ni Decathlon). Pausa corta entre peticiones.
 import { readFileSync } from "node:fs";
@@ -37,7 +37,8 @@ for (const u of urls) {
   if (!h.includes(ga)) fallos.push(`${u}  sin GA4 ${ga}`);
   if (/\d+[,.]\d{2}\s?€/.test(h)) fallos.push(`${u}  precio en euros escrito`);
   for (const m of h.matchAll(/href="(https?:\/\/(?:www\.)?amazon\.es[^"]*)"/g)) {
-    if (!m[1].includes(`tag=${TAG}`)) { fallos.push(`${u}  enlace a amazon.es sin tag: ${m[1].slice(0, 80)}`); break; }
+    // Solo enlaces de producto o busqueda (/dp/, /gp/product, /s?): las paginas de ayuda de Amazon no llevan tag
+    if (/amazon\.es\/(?:[^"]*\/)?(?:dp|gp\/product)\/|amazon\.es\/s[?\/]/.test(m[1]) && !m[1].includes(`tag=${TAG}`)) { fallos.push(`${u}  enlace a amazon.es sin tag: ${m[1].slice(0, 80)}`); break; }
   }
   const title = ((h.match(/<title>([^<]*)<\/title>/) || [])[1] || "").trim();
   if (title.length > 70) avisos.push(`${u}  title de ${title.length} caracteres`);
