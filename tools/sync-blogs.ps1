@@ -15,6 +15,10 @@ foreach ($r in $repos) {
     Write-Host "[$r] NO EXISTE en $Root (usa tools\setup-device.ps1)" -ForegroundColor Yellow; $problemas++; continue
   }
 
+  # Guardas comunes (no commit en main, no subir ramas desactualizadas): se autorreparan en cada sync
+  $hooks = (Join-Path $Root "fitnessfacil\tools\hooks") -replace '\\','/'
+  if (Test-Path $hooks) { git -C $p config core.hooksPath $hooks }
+
   git -C $p fetch origin --quiet 2>$null
   if ($LASTEXITCODE -ne 0) {
     Write-Host "[$r] fetch fallo (red o credenciales): no toco nada" -ForegroundColor Yellow; $problemas++; continue

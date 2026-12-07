@@ -19,6 +19,15 @@ Viven aquí (repo fitnessfacil) porque se actualizan con cada `git pull` y no af
    - clona los repos que falten, escribe los `.env.local` (ignorados por git), borra variables `CREATORS_*` de usuario que pisarían al `.env.local`, y prueba el token (debe decir `OK`).
 5. (Opcional, PowerShell como administrador) los dos `schtasks` que imprime el script.
 
+## Al empezar a trabajar (cualquier equipo, cualquier sesion)
+- `node tools/preflight.mjs` en el repo (o `node ../fitnessfacil/tools/preflight.mjs` desde otro blog; `--all` para los 5). Hace fetch y, si `main` esta limpio y por detras, `pull --ff-only`. Si algo requiere decision (cambios sin commitear, rama desactualizada, commits en `main`) lo dice y no toca nada. Lista tambien ramas de origin sin fusionar: el trabajo que otro equipo dejo a medias.
+- Al terminar un trabajo que no se fusiona hoy: commit y `git push` de la rama. Lo que no esta en GitHub no existe para los demas equipos.
+
+## Guardas automaticas (git hooks, `tools/hooks/`)
+- `pre-commit`: bloquea commits directos en `main`.
+- `pre-push`: bloquea subir una rama que no incluya el ultimo `origin/main` (otro equipo ya fusiono algo). Sin red, avisa y deja subir.
+- Se activan con `core.hooksPath` apuntando a esta carpeta; `setup-device.ps1` y `sync-blogs.ps1` lo configuran en los 5 repos (se autorrepara en cada sync). No viajan en el `.git`, por eso la config es por equipo.
+
 ## Uso diario
 - `tools\sync-blogs.ps1` — pone los 5 repos en `main` al día sin forzar nada; si hay algo sin commitear o commits propios, avisa y no toca ese repo.
 - `node tools/buscar-nichos.mjs [repo]` — recorre `nichos.json`, filtra APTO (vendido por Amazon + stock) y que no esté ya en el catálogo; escribe `<Root>/_out/candidatos-AAAA-MM-DD.json`.
