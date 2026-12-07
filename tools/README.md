@@ -21,7 +21,7 @@ Viven aquí (repo fitnessfacil) porque se actualizan con cada `git pull` y no af
 
 ## Al empezar a trabajar (cualquier equipo, cualquier sesion)
 - `node tools/preflight.mjs` en el repo (o `node ../fitnessfacil/tools/preflight.mjs` desde otro blog; `--all` para los 5). Hace fetch y, si `main` esta limpio y por detras, `pull --ff-only`. Si algo requiere decision (cambios sin commitear, rama desactualizada, commits en `main`) lo dice y no toca nada. Lista tambien ramas de origin sin fusionar: el trabajo que otro equipo dejo a medias.
-- Al terminar un trabajo que no se fusiona hoy: commit y `git push` de la rama. Lo que no esta en GitHub no existe para los demas equipos.
+- Al terminar cualquier unidad de trabajo, y siempre antes de cambiar de equipo: `node tools/guardar.mjs` (o `--all`). Commitea todo lo pendiente (si estas en `main` crea `wip/<equipo>-<fecha>`) y lo sube. Los commits WIP no ensucian `main`: los PR se fusionan con squash. Lo que no esta en GitHub no existe para los demas equipos.
 
 ## Guardas automaticas (git hooks, `tools/hooks/`)
 - `pre-commit`: bloquea commits directos en `main`.
