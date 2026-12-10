@@ -2,7 +2,7 @@
 
 Blog de afiliación de Amazon Associates de Mkt Web 360 (uno de los 5 blogs de monetización). Next.js (App Router, SSG) desplegado en Vercel desde la rama `main` de GitHub (mktweb360/fitnessfacil).
 
-Antes de tocar nada, lee el HISTORIAL vigente del proyecto, que es la fuente de verdad del estado. Está en OneDrive › Mkt Web 360 › Agencia › Blogs monetización y tiene copia en la carpeta Monetización de Google Drive.
+Antes de tocar nada, lee el HISTORIAL vigente del proyecto, que es la fuente de verdad del estado. Está en OneDrive › Mkt Web 360 › 1-Agencia › Blogs monetización y tiene copia en la carpeta Monetización de Google Drive.
 
 ## Flujo obligatorio de cambios
 
@@ -42,7 +42,7 @@ Las excepciones justificadas van en `scripts/compliance-allow.json`, con el moti
   - Sin precios, valoraciones ni número de reseñas escritos a mano.
   - Los enlaces siempre con `amazonLink(ASIN)`, que lleva el tag `cclaserdepi01-21`.
 - **Decathlon (desde el 26/10/2026):**
-  - Programa «Afiliacion ES especialistas» (21712), publisher 43981. Condiciones en OneDrive › Blogs monetización › AFILIACIONES (fila de Decathlon).
+  - Programa «Afiliacion ES especialistas» (21712), publisher 43981. Condiciones en OneDrive › Blogs monetización › _comun › afiliacion › AFILIACIONES (fila de Decathlon).
   - Cada producto lleva `offers` (lib/affiliate.ts): `{ store: "decathlon", path, mc }` con la ruta y el código de modelo tal y como salen en el buscador «Mis productos» del panel, ruta sin codificar (p. ej. «×», no «%C3%97»). El enlace lo genera `offerUrl()`; nunca se escribe a mano ni se alteran sus parámetros (lo prohíbe el contrato).
   - Varios comercios en una ficha: el orden de `offers` es el de los botones y va primero el más barato el día de la comprobación (regla de José), con un comentario que diga precios y fecha. Sin precios en la web.
   - Sin stock en decathlon.es (la talla aparece como «Agotado»): `unavailable: "AAAA-MM-DD"` en la ficha, o en la oferta si hay otro comercio.
