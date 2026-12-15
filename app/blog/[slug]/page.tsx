@@ -4682,6 +4682,539 @@ const articleContent: Record<string, {
       { q: "¿Es peligroso tomar mucha proteína?", a: "En personas sanas, ingestas de hasta unos 2 g/kg/día no se han asociado a daño renal en los estudios disponibles. Si tienes enfermedad renal u otra condición que requiera controlar la proteína, consulta con tu médico o un dietista-nutricionista antes de aumentarla." },
     ],
   },
+  "pulsometro-banda-reloj-gps-pulsera-cual-elegir": {
+      "intro": "Medir la frecuencia cardiaca deja de ser un lujo cuando el entrenamiento se vuelve regular: sirve para ajustar el ritmo en una sesión de cardio, comprobar que un rodaje suave lo es de verdad y ver cómo respondes semana a semana. El mercado ofrece tres formatos distintos, y cada uno resuelve un problema diferente: la banda de pecho, el reloj deportivo con GPS y la pulsera sin pantalla. Aquí los comparamos con los datos que publican las fichas de Amazon de cinco modelos, sin pruebas propias ni cifras inventadas.",
+      "quickPicks": [
+        {
+          "productSlug": "garmin-hrm-200-banda-frecuencia-cardiaca",
+          "text": "Banda de pecho con correa lavable, resistente al agua y hasta un año de batería."
+        },
+        {
+          "productSlug": "polar-h9-sensor-frecuencia-cardiaca-pecho",
+          "text": "Banda de pecho con Bluetooth y ANT+, compatible con relojes, máquinas de gimnasio y apps."
+        },
+        {
+          "productSlug": "garmin-forerunner-55-reloj-gps-running",
+          "text": "Reloj de running con GPS, planes de entrenamiento y pulsómetro de muñeca."
+        },
+        {
+          "productSlug": "amazfit-active-max-reloj-gps-amoled",
+          "text": "Reloj con pantalla AMOLED, mapas descargables y hasta 25 días de autonomía."
+        },
+        {
+          "productSlug": "garmin-cirqa-banda-actividad-sin-pantalla",
+          "text": "Pulsera sin pantalla ni suscripción, centrada en sueño, estrés y actividad diaria."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Tres formatos, tres usos distintos",
+          "body": "La diferencia de fondo es dónde se mide y qué más hace el dispositivo. La banda de pecho solo se ocupa de la frecuencia cardiaca y la envía a otro aparato: un reloj, un ciclocomputador, una máquina de gimnasio o una app en el móvil. El reloj deportivo mide en la muñeca y añade GPS, planes de entrenamiento y estadísticas. La pulsera sin pantalla registra actividad y bienestar las 24 horas, pero no te enseña datos en el momento. Antes de mirar modelos conviene decidir cuál de esos tres trabajos necesitas. Si todavía no entrenas con pulsaciones, el artículo sobre [cómo medir la intensidad sin pulsómetro](/blog/medir-intensidad-ejercicio-casa-sin-pulsometro) explica cómo empezar con la escala de esfuerzo percibido."
+        },
+        {
+          "heading": "Banda de pecho: Garmin HRM-200 y Polar H9",
+          "body": "Ambas se colocan en el pecho y transmiten los datos a otros dispositivos. Según su ficha de Amazon, la Garmin HRM-200 envía la frecuencia cardiaca y su variabilidad a smartwatches, ciclocomputadores y equipos de fitness compatibles de Garmin, tiene correa lavable a máquina, resistencia al agua de 3 ATM y una batería sustituible con hasta un año de autonomía; se vende en tallas XS-S (pecho de 60 a 85 cm) y M-XL (80 a 119 cm). La Polar H9, en talla M-XXL, cubre pechos de 75 a 115 cm, se conecta por Bluetooth y ANT+ y, según su ficha, funciona con relojes de Polar y Garmin, máquinas de gimnasio y apps como Polar Beat, Peloton o Nike Run Club. Comprueba siempre la talla de correa y que tu reloj o app admita el protocolo de la banda antes de comprar.",
+          "productSlugs": [
+            "garmin-hrm-200-banda-frecuencia-cardiaca",
+            "polar-h9-sensor-frecuencia-cardiaca-pecho"
+          ]
+        },
+        {
+          "heading": "Reloj con GPS: Garmin Forerunner 55 y Amazfit Active Max",
+          "body": "Si corres o sales en bici y quieres ritmo, distancia y ruta sin llevar el móvil, el reloj con GPS es el formato lógico. El Garmin Forerunner 55 usa GPS, GLONASS y Galileo, tiene perfiles para carrera, pista, natación, ciclismo, pilates y HIIT, planes Garmin Coach y pronóstico de tiempos para 5K, 10K, media maratón y maratón; su ficha da hasta 2 semanas de autonomía como reloj y 20 horas con GPS. El Amazfit Active Max, de 48 mm, apuesta por una pantalla AMOLED de 1,5 pulgadas, GPS de cinco sistemas, 4 GB para mapas descargables con navegación giro a giro, más de 170 modos deportivos y hasta 25 días de batería, además de llamadas Bluetooth y pago NFC. La primera opción es más sencilla y centrada en correr; la segunda reúne más funciones y mapas.",
+          "productSlugs": [
+            "garmin-forerunner-55-reloj-gps-running",
+            "amazfit-active-max-reloj-gps-amoled"
+          ]
+        },
+        {
+          "heading": "Pulsera sin pantalla: Garmin CIRQA",
+          "body": "La Garmin CIRQA es una banda sin pantalla y sin suscripción pensada para registrar el día completo. Según su ficha, ofrece hasta 10 días de autonomía y mide Body Battery, estrés, saturación de oxígeno en sangre, sueño con puntuación y fases, variabilidad de la frecuencia cardiaca y VO2 máx., con más de 80 actividades registradas. No sirve para mirar las pulsaciones en pleno esfuerzo, porque no hay pantalla, pero encaja con quien quiere controlar el descanso y la actividad diaria sin otra pantalla en la muñeca. Sus datos orientan sobre hábitos y no sustituyen la valoración de un profesional sanitario.",
+          "productSlug": "garmin-cirqa-banda-actividad-sin-pantalla"
+        },
+        {
+          "heading": "Cómo decidir en cuatro preguntas",
+          "body": "Primera: ¿necesitas ver las pulsaciones durante el esfuerzo? Si la respuesta es sí, descarta la pulsera sin pantalla. Segunda: ¿entrenas con GPS en exterior? Entonces el reloj tiene sentido; si haces bici estática, elíptica o remo en casa, una banda de pecho conectada a la máquina o a una app puede bastar. Tercera: ¿qué dispositivos ya tienes? Una banda solo suma si tu reloj, tu máquina o tu app son compatibles. Cuarta: ¿cuánto te importa la batería? Las fichas van de unas horas de GPS a varias semanas como reloj, y esa diferencia cambia la rutina de carga. Si entrenas en casa con [bicicleta estática](/blog/mejor-bicicleta-estatica-casa-2025) o con [HIIT](/blog/hiit-en-casa-principiantes), la banda suele ser la opción más directa."
+        }
+      ],
+      "comparisonHeading": "Comparativa rápida de los cinco modelos",
+      "comparison": {
+        "headers": [
+          "Modelo",
+          "Formato",
+          "Dato destacado de la ficha",
+          "Encaja si…"
+        ],
+        "rows": [
+          [
+            "Garmin HRM-200",
+            "Banda de pecho",
+            "Correa lavable, 3 ATM, hasta 1 año de batería",
+            "Usas dispositivos Garmin o equipos compatibles"
+          ],
+          [
+            "Polar H9",
+            "Banda de pecho",
+            "Bluetooth y ANT+, pechos de 75 a 115 cm",
+            "Quieres conectarla a relojes, máquinas o apps variadas"
+          ],
+          [
+            "Garmin Forerunner 55",
+            "Reloj con GPS",
+            "GPS, GLONASS y Galileo; planes Garmin Coach",
+            "Corres y quieres un reloj sencillo y centrado en running"
+          ],
+          [
+            "Amazfit Active Max",
+            "Reloj con GPS",
+            "AMOLED de 1,5\", mapas y hasta 25 días de batería",
+            "Buscas más funciones, mapas y autonomía"
+          ],
+          [
+            "Garmin CIRQA",
+            "Pulsera sin pantalla",
+            "Sin suscripción, hasta 10 días de autonomía",
+            "Te interesa el descanso y la actividad diaria"
+          ]
+        ]
+      },
+      "conclusionHeading": "Conclusión",
+      "conclusion": "No hay un formato mejor en abstracto: la banda de pecho resuelve la medición durante el entreno, el reloj con GPS cubre la salida al aire libre y la pulsera sin pantalla controla el día a día. Elige el que corresponda a cómo entrenas hoy, revisa la compatibilidad con lo que ya tienes y, si dudas entre dos, prioriza el que vayas a ponerte de verdad cada día.",
+      "faqsHeading": "Preguntas frecuentes",
+      "sources": [
+        {
+          "label": "Garmin España — fichas oficiales de producto",
+          "url": "https://www.garmin.com/es-ES/"
+        },
+        {
+          "label": "Polar España — fichas oficiales de producto",
+          "url": "https://www.polar.com/es/"
+        },
+        {
+          "label": "Amazfit España — fichas oficiales de producto",
+          "url": "https://es.amazfit.com/"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "¿Necesito una banda de pecho si ya tengo un reloj con pulsómetro?",
+          "a": "No es obligatorio. El reloj mide en la muñeca y basta para la mayoría de usos. La banda aporta otra forma de medir, con el sensor en el pecho, y sirve para conectar equipos que no tienen sensor propio, como algunas máquinas de gimnasio."
+        },
+        {
+          "q": "¿Una banda de pecho funciona con cualquier reloj?",
+          "a": "No siempre. Depende de que reloj, máquina o app admitan su protocolo de conexión, por ejemplo Bluetooth o ANT+. Revisa la ficha del fabricante antes de comprar."
+        },
+        {
+          "q": "¿Qué tallas hay en las bandas de pecho?",
+          "a": "Las correas dependen del contorno del pecho. En las fichas de Amazon, la Garmin HRM-200 se ofrece en XS-S (60 a 85 cm) y M-XL (80 a 119 cm) y la Polar H9 en M-XXL (75 a 115 cm)."
+        },
+        {
+          "q": "¿Una pulsera sin pantalla sirve para entrenar?",
+          "a": "Sirve para registrar la actividad y el descanso, pero no para ver las pulsaciones en directo durante el esfuerzo. Si quieres controlar el ritmo en la sesión, necesitas pantalla o una banda conectada a otro dispositivo."
+        }
+      ]
+    },
+  "domyos-500b-remo-plegable-autoalimentado-alternativas": {
+      "intro": "La Domyos 500B es una de las máquinas de remo que más se buscan en Decathlon, y la pregunta habitual es si compensa frente a otras de la misma marca. Esta guía repasa sus datos de ficha, la compara con la Initial Rower 100 (la de acceso) y con la Woodrower (la de gama alta) y explica qué conviene medir en casa antes de decidir. Todas las cifras proceden de las fichas de Decathlon; no hemos probado las máquinas.",
+      "quickPicks": [
+        {
+          "productSlug": "domyos-500b-maquina-remo-plegable-autoalimentada",
+          "text": "Autoalimentada, volante de 6 kg, 15 niveles y plegado vertical de 80 × 60 × 145 cm."
+        },
+        {
+          "productSlug": "domyos-initial-rower-100-maquina-remo",
+          "text": "Modelo de iniciación con 10 niveles y guardado en vertical."
+        },
+        {
+          "productSlug": "domyos-woodrower-maquina-remo-madera-autoalimentada",
+          "text": "Gama alta de madera, volante de 9 kg y usuarios de hasta 130 kg."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Qué ofrece la Domyos 500B según su ficha",
+          "body": "Se alimenta con la propia remada, así que no necesita enchufe y puede ir en cualquier habitación o en la terraza. Tiene resistencia magnética con 15 niveles, un volante de inercia de 6 kg y una consola con 7 funciones y 9 programas. Se conecta con la app Kinomap y con cinturones de frecuencia cardiaca. En uso mide 198 × 67 × 90 cm; plegada, 80 × 60 × 145 cm. Pesa 37 kg y lleva ruedas. Decathlon la indica para un uso de hasta 5 horas semanales, un dato relevante si piensas entrenar a diario.",
+          "productSlug": "domyos-500b-maquina-remo-plegable-autoalimentada"
+        },
+        {
+          "heading": "Initial Rower 100: la opción de iniciación",
+          "body": "Es más ligera de configuración: resistencia magnética de 10 niveles, consola LED con 6 indicadores y conexión FTMS con Kinomap. En uso mide 184 × 40 × 53 cm, se guarda en vertical, pesa 32 kg y admite hasta 110 kg. Decathlon la indica para un uso de hasta 3 horas por semana. Encaja con quien empieza, tiene poco presupuesto o quiere probar el remo antes de apostar por una máquina más completa.",
+          "productSlug": "domyos-initial-rower-100-maquina-remo"
+        },
+        {
+          "heading": "Woodrower: la de gama alta",
+          "body": "Su estructura es de madera y también se alimenta con la remada. El volante es de 9 kg, con 15 niveles de resistencia, y la consola muestra 7 indicadores y se conecta con Kinomap, Zwift y EXR. Desplegada mide 210 × 48 × 62 cm y plegada, 106 × 48 × 48 cm. Pesa 61,5 kg, admite usuarios de 1,50 a 1,90 m y hasta 130 kg, y Decathlon la indica para hasta 10 horas semanales. Es la que más aguanta en uso intensivo, pero también la más cara y la más pesada de mover.",
+          "productSlug": "domyos-woodrower-maquina-remo-madera-autoalimentada"
+        },
+        {
+          "heading": "Qué medir en casa antes de comprar",
+          "body": "El remo ocupa más de lo que parece: las tres máquinas necesitan entre 1,84 y 2,10 m de largo en uso. Mide el hueco, comprueba dónde la guardarás plegada y calcula si podrás moverla con su peso, que va de 32 a 61,5 kg. Piensa también en el uso: si vas a entrenar muchas horas por semana, las horas máximas indicadas por Decathlon importan más que la consola. Para ver otras opciones fuera de Decathlon, como un remo hidráulico compacto o el ergómetro de referencia de Concept2, la [guía general de máquinas de remo](/blog/maquina-de-remo-casa-como-elegir) explica los tipos de resistencia, y el artículo sobre [espacio y ruido en casa](/blog/rincon-entrenamiento-casa-poco-espacio-medidas-ruido) ayuda a planificar el hueco.",
+          "productSlugs": [
+            "cecotec-drumfit-rower-compactrow-remo-hidraulico",
+            "concept2-remo-indoor-model-d-pm5"
+          ]
+        }
+      ],
+      "comparisonHeading": "Comparativa de las tres Domyos",
+      "comparison": {
+        "headers": [
+          "Modelo",
+          "Resistencia y volante",
+          "Medidas en uso",
+          "Peso y límite de usuario",
+          "Uso semanal indicado"
+        ],
+        "rows": [
+          [
+            "Initial Rower 100",
+            "Magnética, 10 niveles",
+            "184 × 40 × 53 cm",
+            "32 kg; hasta 110 kg",
+            "Hasta 3 h"
+          ],
+          [
+            "500B",
+            "Magnética, 15 niveles, volante de 6 kg",
+            "198 × 67 × 90 cm",
+            "37 kg",
+            "Hasta 5 h"
+          ],
+          [
+            "Woodrower",
+            "15 niveles, volante de 9 kg",
+            "210 × 48 × 62 cm",
+            "61,5 kg; hasta 130 kg",
+            "Hasta 10 h"
+          ]
+        ]
+      },
+      "conclusionHeading": "Conclusión",
+      "conclusion": "La Domyos 500B queda en el punto medio de la gama: más completa que la Initial Rower 100 y bastante menos exigente en espacio y peso que la Woodrower. Si vas a remar pocas horas a la semana y quieres empezar, la de iniciación puede bastar; si sabes que será un hábito de varias sesiones semanales, la 500B o la Woodrower dan más margen. En cualquier caso, mide el hueco antes de pedirla.",
+      "faqsHeading": "Preguntas frecuentes",
+      "sources": [
+        {
+          "label": "Decathlon España — fichas de producto de las máquinas de remo Domyos (consultadas el 26/10/2026)",
+          "url": "https://www.decathlon.es/"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "¿La Domyos 500B necesita enchufe?",
+          "a": "No. Según su ficha, se alimenta con la propia remada, por lo que puedes usarla en cualquier sitio de la casa."
+        },
+        {
+          "q": "¿Cuánto mide la Domyos 500B plegada?",
+          "a": "80 × 60 × 145 cm, según la ficha de Decathlon. En uso mide 198 × 67 × 90 cm."
+        },
+        {
+          "q": "¿Qué diferencia hay entre la 500B y la Woodrower?",
+          "a": "La Woodrower tiene estructura de madera, volante de 9 kg, admite hasta 130 kg y se indica para más horas semanales, pero pesa 61,5 kg frente a los 37 kg de la 500B."
+        },
+        {
+          "q": "¿Se puede conectar a una app?",
+          "a": "Sí. Según las fichas, la 500B se conecta con Kinomap y con cinturones de frecuencia cardiaca; la Woodrower, con Kinomap, Zwift y EXR."
+        }
+      ]
+    },
+  "cintas-de-correr-domyos-t520-run500-t900d-comparativa": {
+      "intro": "Las cintas de correr Domyos, la marca propia de Decathlon, se mueven en tres escalones muy distintos de tamaño y capacidad. Aquí comparamos la T520, la Run500 y la T900D con los datos de sus fichas de Decathlon: velocidad máxima, superficie de carrera, plegado, peso y las horas semanales de uso que indica el fabricante. No las hemos probado; el objetivo es que sepas qué modelo encaja con tu espacio y tu forma de correr antes de comprar.",
+      "quickPicks": [
+        {
+          "productSlug": "domyos-t520-cinta-correr-plegable",
+          "text": "13 km/h, inclinación motorizada del 10 % y plegado vertical de 98 × 73 × 146 cm."
+        },
+        {
+          "productSlug": "domyos-run500-cinta-correr-plegable-compacta",
+          "text": "16 km/h, llega montada y plegada mide solo 27 cm de alto."
+        },
+        {
+          "productSlug": "domyos-t900d-cinta-correr-plegable-18kmh",
+          "text": "18 km/h y superficie de 50 × 143 cm, la más estable por su peso."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Domyos T520: la de uso regular en poco espacio",
+          "body": "Alcanza 13 km/h, tiene inclinación motorizada de hasta el 10 % y 10 programas (5 de salud y 5 de calorías), con conexión a Kinomap y Domyos E-Connected. La superficie de carrera mide 43 × 123 cm, admite hasta 130 kg y plegada se guarda en vertical en 98 × 73 × 146 cm. Pesa 62 kg y lleva ruedas. Decathlon la indica para hasta 5 horas semanales y recomienda montarla entre dos personas (unos 45 minutos). Con 43 cm de ancho, la superficie es justa si tu zancada es larga.",
+          "productSlug": "domyos-t520-cinta-correr-plegable"
+        },
+        {
+          "heading": "Domyos Run500: compacta y ya montada",
+          "body": "Llega a 16 km/h, con inclinación motorizada del 10 % y una superficie de 45 × 130 cm. Se entrega montada, tiene consola táctil con 30 programas, Bluetooth, Kinomap y compatibilidad con pulsómetros ANT+. Plegada queda muy baja, 162 × 75 × 27 cm, y según Decathlon puede guardarse en vertical o debajo de la cama. Declara 62 dB a 16 km/h, hasta 130 kg de usuario y un uso de hasta 10 horas semanales, el doble que la T520. Pesa 58 kg y sigue ocupando 162 cm de largo plegada, un detalle que conviene medir.",
+          "productSlug": "domyos-run500-cinta-correr-plegable-compacta"
+        },
+        {
+          "heading": "Domyos T900D: la grande y estable",
+          "body": "Es la más completa de las tres: 18 km/h, inclinación motorizada del 10 %, 32 programas y una superficie de 50 × 143 cm, la más cómoda para correr con zancada amplia. Tiene sensores de pulso en el manillar y es compatible con cinturón pulsómetro y Kinomap. Pesa 89 kg, lo que le da estabilidad, pero la hace difícil de mover entre plantas. En uso mide 185 × 88 × 147 cm y plegada, 133 × 88 × 150 cm. Decathlon recomienda montarla entre dos personas.",
+          "productSlug": "domyos-t900d-cinta-correr-plegable-18kmh"
+        },
+        {
+          "heading": "Cómo elegir entre las tres",
+          "body": "Tres datos de ficha deciden más que la consola. El ancho de la superficie: 43, 45 o 50 cm. El peso: de 58 a 89 kg, que marca si podrás moverla tú solo. Y el uso semanal indicado: 5 horas para la T520 y 10 para la Run500. Si el objetivo es correr varias veces por semana, [planifica un plan de 10 km](/blog/primera-10k-san-silvestre-plan-7-semanas) y comprueba que la velocidad máxima te deje margen. Si vives en un piso, la [guía de cintas plegables para pisos pequeños](/blog/cinta-correr-plegable-piso-pequeno) detalla cómo medir el hueco y el ruido."
+        }
+      ],
+      "comparisonHeading": "Comparativa de las tres cintas",
+      "comparison": {
+        "headers": [
+          "Modelo",
+          "Velocidad máx.",
+          "Superficie",
+          "Peso",
+          "Uso semanal indicado"
+        ],
+        "rows": [
+          [
+            "T520",
+            "13 km/h",
+            "43 × 123 cm",
+            "62 kg",
+            "Hasta 5 h"
+          ],
+          [
+            "Run500",
+            "16 km/h",
+            "45 × 130 cm",
+            "58 kg",
+            "Hasta 10 h"
+          ],
+          [
+            "T900D",
+            "18 km/h",
+            "50 × 143 cm",
+            "89 kg",
+            "Sin dato en la ficha"
+          ]
+        ]
+      },
+      "conclusionHeading": "Conclusión",
+      "conclusion": "La T520 encaja con quien corre de forma regular y tiene poco sitio, la Run500 con quien busca más velocidad y horas de uso sin montaje, y la T900D con quien prioriza la superficie amplia y la estabilidad y puede asumir su peso y su espacio. Mide el hueco, comprueba cómo la subirás a casa y elige según las horas que de verdad vas a correr.",
+      "faqsHeading": "Preguntas frecuentes",
+      "sources": [
+        {
+          "label": "Decathlon España — fichas de producto de las cintas Domyos (consultadas el 26/10/2026)",
+          "url": "https://www.decathlon.es/"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "¿Qué cinta Domyos llega ya montada?",
+          "a": "La Run500 se entrega montada, según su ficha. La T520 y la T900D requieren montaje, que Decathlon recomienda hacer entre dos personas."
+        },
+        {
+          "q": "¿Cuál es la más rápida?",
+          "a": "La T900D, con 18 km/h. La Run500 llega a 16 km/h y la T520, a 13 km/h."
+        },
+        {
+          "q": "¿Cuánto ocupan plegadas?",
+          "a": "La T520, 98 × 73 × 146 cm; la Run500, 162 × 75 × 27 cm; y la T900D, 133 × 88 × 150 cm, según las fichas."
+        },
+        {
+          "q": "¿Admiten usuarios pesados?",
+          "a": "Las tres admiten hasta 130 kg de peso de usuario, según sus fichas."
+        }
+      ]
+    },
+  "bicicletas-estaticas-domyos-cual-elegir-essential-bike-120-eb520": {
+      "intro": "Decathlon vende bajo la marca Domyos desde una bicicleta estática básica hasta una de ciclo indoor con rueda de 18 kg. Las diferencias importantes no están en la consola sino en la rueda de inercia, el tipo de resistencia, si se pliega y cuántas horas semanales recomienda el fabricante. Aquí ordenamos cinco modelos con los datos de sus fichas; no los hemos probado.",
+      "quickPicks": [
+        {
+          "productSlug": "domyos-essential-bicicleta-estatica",
+          "text": "La más sencilla: inercia de 3 kg, 8 niveles manuales y 20 kg de peso."
+        },
+        {
+          "productSlug": "domyos-bike-120-bicicleta-estatica",
+          "text": "Un paso por encima: inercia de 4 kg, sensores de pulso y ruedas de transporte."
+        },
+        {
+          "productSlug": "domyos-x-bike-100-v2-bicicleta-plegable",
+          "text": "Plegable, de resistencia magnética y con Bluetooth para Kinomap."
+        },
+        {
+          "productSlug": "domyos-eb520-bicicleta-estatica-autoalimentada",
+          "text": "Sin enchufe, con resistencia motorizada de 15 niveles y 12 programas."
+        },
+        {
+          "productSlug": "domyos-biking-500-bicicleta-ciclo-indoor",
+          "text": "Ciclo indoor con rueda de 18 kg y transmisión por correa."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Las dos de iniciación: Essential y Bike 120",
+          "body": "La Essential tiene una rueda de inercia de 3 kg, resistencia manual con 8 niveles y una consola a pilas con calorías, distancia, tiempo y velocidad. Admite hasta 100 kg, pesa 20 kg y no se pliega; Decathlon calcula unos 30 minutos de montaje. La Bike 120 sube a 4 kg de inercia, añade sensores de pulso en el manillar y ruedas para moverla, admite hasta 110 kg y pesa 25 kg. Ninguna tiene programas ni conexión con apps, y Decathlon indica hasta 3 horas semanales para la Bike 120. Son opciones para empezar o para un uso ocasional.",
+          "productSlugs": [
+            "domyos-essential-bicicleta-estatica",
+            "domyos-bike-120-bicicleta-estatica"
+          ]
+        },
+        {
+          "heading": "X-Bike 100 V2: para guardarla en un armario",
+          "body": "Es una bicicleta tipo X-Bike que se pliega hasta 57 cm de largo. Tiene 10 niveles de resistencia magnética, transmisión por correa doble silenciosa, sensores de pulso en el manillar, consola LED con 5 funciones y Bluetooth (FTMS) con Kinomap, además de soporte para tableta. Decathlon la indica para personas de 1,45 a 1,78 m, hasta 110 kg y un uso de hasta 3 horas semanales. Para más criterios sobre este formato, consulta la [guía de bicicletas estáticas plegables](/blog/bicicleta-estatica-plegable-como-elegir).",
+          "productSlug": "domyos-x-bike-100-v2-bicicleta-plegable"
+        },
+        {
+          "heading": "EB520: autoalimentada y con más programas",
+          "body": "Genera su propia electricidad al pedalear, así que no necesita enchufe. La resistencia es motorizada con 15 niveles, la rueda de inercia es de 6 kg, la consola tiene 12 programas y sensores de pulso en los puños, y se conecta con Kinomap, relojes y cinturones de frecuencia cardiaca. Admite hasta 130 kg y pesa 40 kg. Mide 98 × 63 × 164 cm y no se pliega. Decathlon la recomienda para hasta 5 horas semanales.",
+          "productSlug": "domyos-eb520-bicicleta-estatica-autoalimentada"
+        },
+        {
+          "heading": "Biking 500: ciclo indoor",
+          "body": "Es una bicicleta de spinning con rueda de inercia de 18 kg, transmisión por correa y resistencia por zapata de cuero con ajuste progresivo. Sillín y manillar se regulan en altura y profundidad para personas de 1,55 a 1,90 m, la consola muestra tiempo, distancia, velocidad y cadencia y lleva soporte para tableta o móvil. Pesa 48 kg y Decathlon la indica para hasta 7 horas semanales. La zapata se desgasta con el uso y no tiene programas ni conexión propia, por lo que depende de las clases que sigas en tu tableta.",
+          "productSlug": "domyos-biking-500-bicicleta-ciclo-indoor"
+        },
+        {
+          "heading": "Cómo elegir",
+          "body": "Si el espacio es el límite, la X-Bike 100 V2 es la única plegable de las cinco. Si quieres entrenar varias veces por semana, fíjate en las horas indicadas por Decathlon y en la inercia: más kilos de rueda suelen dar un pedaleo más fluido. Si prefieres seguir programas y rutas, la EB520 es la que más conectividad ofrece. Y si ya vas a clases de ciclo indoor y buscas la postura de spinning, la Biking 500 es la más cercana. Para comparar con otros formatos de cardio, el artículo [bicicleta estática o elíptica](/blog/bicicleta-estatica-o-eliptica) ayuda a decidir."
+        }
+      ],
+      "comparisonHeading": "Comparativa de las cinco bicicletas",
+      "comparison": {
+        "headers": [
+          "Modelo",
+          "Inercia",
+          "Resistencia",
+          "Plegable",
+          "Uso semanal indicado"
+        ],
+        "rows": [
+          [
+            "Essential",
+            "3 kg",
+            "Manual, 8 niveles",
+            "No",
+            "Sin dato en la ficha"
+          ],
+          [
+            "Bike 120",
+            "4 kg",
+            "Manual",
+            "No",
+            "Hasta 3 h"
+          ],
+          [
+            "X-Bike 100 V2",
+            "Sin dato en la ficha",
+            "Magnética, 10 niveles",
+            "Sí",
+            "Hasta 3 h"
+          ],
+          [
+            "EB520",
+            "6 kg",
+            "Motorizada, 15 niveles",
+            "No",
+            "Hasta 5 h"
+          ],
+          [
+            "Biking 500",
+            "18 kg",
+            "Zapata de cuero",
+            "No",
+            "Hasta 7 h"
+          ]
+        ]
+      },
+      "conclusionHeading": "Conclusión",
+      "conclusion": "Para empezar con poco espacio y poco gasto, la Essential, la Bike 120 o la X-Bike 100 V2 son las opciones de entrada; para entrenar con más frecuencia y programas, la EB520; y para quien busca postura de spinning, la Biking 500. Mide el hueco, comprueba tu estatura y tu peso frente a los límites de cada ficha, y elige por las horas semanales que de verdad vas a pedalear.",
+      "faqsHeading": "Preguntas frecuentes",
+      "sources": [
+        {
+          "label": "Decathlon España — fichas de producto de las bicicletas Domyos (consultadas el 26/10/2026)",
+          "url": "https://www.decathlon.es/"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "¿Cuál de estas bicicletas se pliega?",
+          "a": "La X-Bike 100 V2, que plegada mide 57 cm de largo. Las otras cuatro no se pliegan, según sus fichas."
+        },
+        {
+          "q": "¿Cuál no necesita enchufe?",
+          "a": "La EB520, que genera su propia electricidad al pedalear. La Essential y la Bike 120 funcionan con pilas en la consola."
+        },
+        {
+          "q": "¿Qué peso de usuario admiten?",
+          "a": "La Essential, hasta 100 kg; la Bike 120 y la X-Bike 100 V2, hasta 110 kg; y la EB520, hasta 130 kg. La ficha de la Biking 500 recoge la estatura recomendada, de 1,55 a 1,90 m."
+        },
+        {
+          "q": "¿Cuál es la más parecida a una bici de spinning?",
+          "a": "La Biking 500, con rueda de inercia de 18 kg, transmisión por correa y resistencia por zapata."
+        }
+      ]
+    },
+  "tendencias-fitness-2027-acsm-que-material-para-casa": {
+      "intro": "Cada año el Colegio Americano de Medicina del Deporte (ACSM) pregunta a profesionales del ejercicio de todo el mundo qué tendencias van a pesar más en el sector. El informe de 2027, publicado en octubre de 2026 en ACSM's Health & Fitness Journal, mantiene arriba la tecnología personal y la fuerza, y sitúa también el equilibrio y los programas para mayores. Este artículo resume lo que dice, sin añadir cifras propias, y lo traduce a material concreto para entrenar en casa.",
+      "sections": [
+        {
+          "heading": "Qué dice el informe de 2027",
+          "body": "Según el ACSM, la tecnología vestible ocupa el primer puesto por décima vez desde que entró en la encuesta en 2016, y es la única tendencia que aparece entre las tres primeras en todos los roles profesionales, entornos de trabajo y niveles de experiencia analizados. Las aplicaciones móviles de ejercicio suben al segundo puesto, que ya habían ocupado en 2025. Los programas de fitness para personas mayores llevan cinco años seguidos entre las cinco primeras, y el ejercicio para la salud mental y los programas liderados por influencers cierran el top 10, en los puestos 9 y 10. Es una encuesta de opinión de profesionales, no una medición de resultados en salud."
+        },
+        {
+          "heading": "Tendencia 1: tecnología vestible",
+          "body": "Relojes, bandas de pecho y pulseras son el formato más claro de esta tendencia. Para elegir entre ellos, la guía de [pulsómetro, reloj GPS o pulsera](/blog/pulsometro-banda-reloj-gps-pulsera-cual-elegir) compara cinco modelos con los datos de sus fichas. Si solo quieres un reloj de carrera sencillo, el Garmin Forerunner 55 es uno de ellos, y si prefieres medir con el sensor en el pecho, la Garmin HRM-200 transmite la frecuencia cardiaca a dispositivos compatibles.",
+          "productSlugs": [
+            "garmin-forerunner-55-reloj-gps-running",
+            "garmin-hrm-200-banda-frecuencia-cardiaca"
+          ]
+        },
+        {
+          "heading": "Tendencia 3: equilibrio, flujo y core",
+          "body": "El ACSM recoge el trabajo de equilibrio y de zona media entre sus diez primeras tendencias. En casa se resuelve con poco material: una tabla de equilibrio y un aro de pilates dan variedad a ejercicios como la plancha o las posturas a una pierna. El tablero de equilibrio de madera de Amazon Basics indica en su ficha una parte superior de madera maciza que soporta hasta 120 kg y unas medidas de 40 × 40 × 8 cm; la tabla de Schildkröt, de contrachapado, tiene superficie antideslizante. El aro de Sveltus mide unos 38 cm de diámetro. Si empiezas, el artículo de [pilates en casa para principiantes](/blog/pilates-casa-principiantes-guia) ordena los primeros ejercicios.",
+          "productSlugs": [
+            "amazon-basics-tablero-de-equilibrio-de-madera-oscilante-negro",
+            "schildkrot-tabla-de-equilibrio-de-madera-autentica",
+            "sveltus-anillo-de-pilates-para-adulto-unisex-negro-y-gris-diametro-apr"
+          ]
+        },
+        {
+          "heading": "Tendencia 5: entrenamiento de fuerza tradicional",
+          "body": "El trabajo con barras, mancuernas y kettlebells sigue entre las prioridades del sector. Una pesa rusa es de las formas más compactas de empezar: la de Amazon Basics de 16 kg es de hierro fundido, con asa amplia, y mide unos 21,7 × 13,6 × 24,3 cm según su ficha; la de Yaheetech de PVC blando de 8 kg está pensada, según su ficha, para reducir ruido y proteger el suelo. Para elegir peso y planificar, consulta la guía de [kettlebell para empezar](/blog/kettlebell-para-empezar-peso) y la de [equipamiento mínimo de fuerza en casa](/blog/entrenamiento-fuerza-casa-equipamiento-minimo).",
+          "productSlugs": [
+            "amazon-basics-kettlebell-hierro-fundido-16kg",
+            "yaheetech-pesa-rusa-suave-8kg-azul-kettlebell-pvc-relleno-arena-acero"
+          ]
+        },
+        {
+          "heading": "Mayores: la tendencia que más se mantiene",
+          "body": "Que los programas para personas mayores lleven cinco años en el top cinco encaja con las recomendaciones de la OMS, que combinan actividad aeróbica, fuerza y equilibrio. Si es tu caso o el de un familiar, el artículo sobre [ejercicio en casa para mayores de 65 años](/blog/ejercicio-en-casa-mayores-65-recomendaciones-oms) explica qué recomienda la OMS y cómo organizarlo. Ante cualquier condición de salud, conviene consultarlo antes con un profesional sanitario."
+        }
+      ],
+      "conclusionHeading": "Conclusión",
+      "conclusion": "Las tendencias del ACSM son una brújula del sector, no una receta personal. Para casa, lo útil es quedarse con tres ideas: medir lo que entrenas si eso te motiva, mantener la fuerza como base y dedicar algo de tiempo al equilibrio y al core. Elige el material por el espacio que tienes y la regularidad con la que lo vas a usar.",
+      "faqsHeading": "Preguntas frecuentes",
+      "sources": [
+        {
+          "label": "ACSM — Wearables Hold Top Spot in ACSM's 2027 Fitness Trends (octubre de 2026)",
+          "url": "https://www.acsm.org/2027-fitness-trends/"
+        },
+        {
+          "label": "ACSM — Fitness Trends",
+          "url": "https://acsm.org/education-resources/trending-topics-resources/acsm-fitness-trends/"
+        },
+        {
+          "label": "OMS — Directrices sobre actividad física y hábitos sedentarios (2020)",
+          "url": "https://www.who.int/publications/i/item/9789240015128"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "¿Qué es el informe de tendencias del ACSM?",
+          "a": "Es una encuesta anual a profesionales del ejercicio de todo el mundo que identifica las tendencias que esperan que influyan más en el sector al año siguiente. La edición de 2027 se publicó en ACSM's Health & Fitness Journal en octubre de 2026."
+        },
+        {
+          "q": "¿Cuál es la tendencia número uno para 2027?",
+          "a": "La tecnología vestible, que encabeza el ranking por décima vez desde 2016, según el ACSM."
+        },
+        {
+          "q": "¿Hace falta un reloj inteligente para entrenar bien?",
+          "a": "No. Es una herramienta opcional para medir y seguir el entrenamiento. Se puede progresar con una buena planificación y sensaciones de esfuerzo."
+        },
+        {
+          "q": "¿Qué material mínimo conviene para casa?",
+          "a": "Depende de tus objetivos y espacio. Una pesa rusa o mancuernas para fuerza, una esterilla y una tabla de equilibrio cubren buena parte de lo anterior."
+        }
+      ]
+    },
 };
 
 export default async function BlogPostPage({ params }: Props) {

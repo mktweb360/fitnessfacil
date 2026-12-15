@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-26",
+ "generatedAt": "2026-12-15",
  "marketplace": "www.amazon.es",
  "items": {
   "B000EC9LMM": {
@@ -46,6 +46,17 @@
    "merchant": "fitnessdigital.",
    "checkedAt": "2026-11-26"
   },
+  "B0016BQFSS": {
+   "status": "ok",
+   "title": "Sunny Health & Fitness Mini Stepper de Escalera con Bandas de Resistencia | Cuerpo Completo Cardio Workout, Hidráulico Stepper, Removable Bandas de Resistencia, LCD Monitor, No Assembly",
+   "image": "https://m.media-amazon.com/images/I/41idsN+OP0L._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
   "B001ARYU58": {
    "status": "ok",
    "title": "Bowflex 552i - Mancuernas ajustables de 2 kg hasta 24 kg, negro",
@@ -55,6 +66,17 @@
     "message": "No disponible."
    },
    "checkedAt": "2026-11-26"
+  },
+  "B002CLM300": {
+   "status": "ok",
+   "title": "SKLZ Escalera Agilidad – Equilibrio y Coordinación | Negro/Amarillo; 11 peldaños robustos; escalera 450 cm; bolsa de transporte incluida",
+   "image": "https://m.media-amazon.com/images/I/31j11r+aB4L._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
   },
   "B002DYIZH6": {
    "status": "ok",
@@ -67,6 +89,17 @@
    "merchant": "Optimum Nutrition ES",
    "checkedAt": "2026-11-26"
   },
+  "B002R8CPRY": {
+   "status": "ok",
+   "title": "Sunny Health & Fitness Elíptica con Resistencia Magnética Ajustable | 8 Niveles de Resistencia, Entrenamiento Full Body, Transmisión por Correa Ultra Silenciosa, Compacto, Diseño 2 en 1",
+   "image": "https://m.media-amazon.com/images/I/41J-RaoWUhL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
   "B0040EGNIU": {
    "status": "ok",
    "title": "TRIGGERPOINT Rodillo de Espuma Grid vídeos tutoriales Gratis en línea | Negro; 84 x 36 cm; aumenta circulación; mejora movilidad; patrón GRID; resistente; antiolor",
@@ -77,6 +110,17 @@
    },
    "merchant": "Amazon",
    "checkedAt": "2026-11-26"
+  },
+  "B0040EKZDY": {
+   "status": "ok",
+   "title": "TRIGGERPOINT Rodillo de Espuma Grid vídeos tutoriales Gratis en línea | Naranja; 84 x 36 cm; aumenta circulación; mejora movilidad; patrón GRID; resistente; antiolor",
+   "image": "https://m.media-amazon.com/images/I/41o6zQYSAIL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
   },
   "B004IZKPJ4": {
    "status": "ok",
@@ -89,6 +133,39 @@
    "merchant": "MEIJERS",
    "checkedAt": "2026-11-26"
   },
+  "B00B8LEAWY": {
+   "status": "ok",
+   "title": "Yes4All SGQV Escalera de agilidad, 8 peldaños, amarillo",
+   "image": "https://m.media-amazon.com/images/I/31bYN-TjjZL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B00B8LEB28": {
+   "status": "ok",
+   "title": "Yes4All CZB5 Escalera de agilidad, 8 peldaños, azul",
+   "image": "https://m.media-amazon.com/images/I/41GqUhBsjvL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B00BKG04K4": {
+   "status": "ok",
+   "title": "Venum Guantes de MMA Challenger",
+   "image": "https://m.media-amazon.com/images/I/51YEemQs8XL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
   "B00C4UQOB8": {
    "status": "ok",
    "title": "Warrior Shaker para batidos de proteínas, botella de 600 ml - Perfecto para mezclar batidos nutricionales en polvo - sin BPA, apto para lavavajillas",
@@ -99,6 +176,39 @@
    },
    "merchant": "Amazon",
    "checkedAt": "2026-11-26"
+  },
+  "B00CS8FJR6": {
+   "status": "ok",
+   "title": "Laken M121582 - Cantimplora aluminio con funda roja",
+   "image": "https://m.media-amazon.com/images/I/41wnK7R598L._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B00CYL77WC": {
+   "status": "ok",
+   "title": "LEONE 1947 Vendajes, Negro, 350 cm",
+   "image": "https://m.media-amazon.com/images/I/41Iw2H8K3EL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B00D8B6XDG": {
+   "status": "ok",
+   "title": "Bodyline Disco de hierro fundido de 5 kg para entrenamiento con mancuernas y levantamiento de pesas, 25 mm de diámetro, para gimnasio, entrenamiento en casa",
+   "image": "https://m.media-amazon.com/images/I/41t3fQTohRL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
   },
   "B00EVNXN6K": {
    "status": "ok",
@@ -121,6 +231,17 @@
    },
    "checkedAt": "2026-11-26"
   },
+  "B00F2U1CTQ": {
+   "status": "ok",
+   "title": "VENUM Challenger, Protector De Dientes Unisex Adulto, Negro/Rojo, Única",
+   "image": "https://m.media-amazon.com/images/I/31AB3ewu0LL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
   "B00FY0GWEE": {
    "status": "ok",
    "title": "ProsourceFit Extra Thick Yoga and Pilates Mat 1/2” (13mm), 71-Inch Long High Density Exercise Mat with Comfort Foam and Carrying Strap, Black",
@@ -142,6 +263,17 @@
    },
    "merchant": "Myprotein ES",
    "checkedAt": "2026-11-26"
+  },
+  "B00HR6IHXW": {
+   "status": "ok",
+   "title": "Schildkröt Barra de Dominadas de Puerta Multifuncional 4 en 1, Ajustable, Peso Máximo 100 kg",
+   "image": "https://m.media-amazon.com/images/I/41zMq7eKLeL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
   },
   "B00JKJCXXY": {
    "status": "ok",
@@ -186,6 +318,17 @@
    },
    "checkedAt": "2026-11-26"
   },
+  "B00N9QGPO2": {
+   "status": "ok",
+   "title": "Helly Hansen Unisex Bolsa de lona HH 2 90L, Negro, STD",
+   "image": "https://m.media-amazon.com/images/I/41j2R7uLArL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
   "B00NH9WEUA": {
    "status": "ok",
    "title": "Remo Indoor Modelo D Negro",
@@ -196,6 +339,39 @@
    },
    "merchant": "Amazon",
    "checkedAt": "2026-11-26"
+  },
+  "B00NWBTPD2": {
+   "status": "ok",
+   "title": "LEONE 1947, Bolsa De Deporte De Camuflaje, Unisex Adulto, Camuflaje Gris, Taglia Unica, AC906",
+   "image": "https://m.media-amazon.com/images/I/31wy-0MA-dL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B00O5E5N54": {
+   "status": "ok",
+   "title": "LEONE 1947, Casco De Entrenamiento, Negro, L, CS415",
+   "image": "https://m.media-amazon.com/images/I/51WzAbchVYL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B00PEUEITK": {
+   "status": "ok",
+   "title": "LEONE 1947, Protector Bucal Básico, Negro, Taglia Unica, PD521",
+   "image": "https://m.media-amazon.com/images/I/21weRovnRiL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
   },
   "B00SP30A1I": {
    "status": "ok",
@@ -219,6 +395,17 @@
    "merchant": "Optimum Nutrition ES",
    "checkedAt": "2026-11-26"
   },
+  "B015EFQX42": {
+   "status": "ok",
+   "title": "LEONE 1947 Guantes de Boxeo Flash negro/12 oz, GN083",
+   "image": "https://m.media-amazon.com/images/I/41SWWVLFcqL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
   "B016A9IUWY": {
    "status": "ok",
    "title": "Panathletic Bandas Elasticas Fitness, Set de 5 Gomas – 5 Niveles de Resistencia, Guía de Ejercicios, eBook en Español y Bolsa – 5X Banda musculacion, Cintas para gluteos, Goma Elastica",
@@ -229,6 +416,39 @@
    },
    "merchant": "Panathletic EU",
    "checkedAt": "2026-11-26"
+  },
+  "B0179UMJHU": {
+   "status": "ok",
+   "title": "Proteína De Soja 90 (Aislado) | Chocolate Suave | 100% Vegano | Procedente De Fuentes Sostenibles | Bajo En Grasas | THE PROTEIN WORKS | 1kg",
+   "image": "https://m.media-amazon.com/images/I/41sOsbjUN8L._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B019RVYQWA": {
+   "status": "ok",
+   "title": "OMRON Walking Style IV Podómetro Negro con Sensor 3D preciso | Podómetro de alta precisión con sensor 3D y modo de acción, contador de pasos para rastrear las calorías quemadas",
+   "image": "https://m.media-amazon.com/images/I/51MHF43Q+-L._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B01B2HT2US": {
+   "status": "ok",
+   "title": "yes4all Almohadilla de equilibrio | La espuma TPE duradera ofrece una amortiguación firme para entrenamiento de equilibrio, ejercicios de rodilla, yoga",
+   "image": "https://m.media-amazon.com/images/I/31EDYqLNjrL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
   },
   "B01BE56ZKS": {
    "status": "ok",
@@ -246,6 +466,17 @@
    "title": "Manduka Pro - Alfombra de yoga recomendada por instructores, textura adherente, 6 mm, ultra densa, para yoga, estudio en casa y pilates",
    "image": "https://m.media-amazon.com/images/I/418WNYHAdXL._SL500_.jpg",
    "checkedAt": "2026-11-26"
+  },
+  "B01D1DBD1C": {
+   "status": "ok",
+   "title": "Kintex Banda flossing 208 x 5 cm de látex Natural | Banda elástica de compresión de látex natural para entrenamiento, movilidad y ejercicios funcionales, duradera y robusta",
+   "image": "https://m.media-amazon.com/images/I/41sMJE4h1tL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
   },
   "B01DPHA1US": {
    "status": "ok",
@@ -278,6 +509,50 @@
    "merchant": "Fitgriff",
    "checkedAt": "2026-11-26"
   },
+  "B01HRP5QUE": {
+   "status": "ok",
+   "title": "Sveltus Echelle D'agilité 5m + Sac de Transport Escala de Agilidad, Unisex Adulto, Amarillo",
+   "image": "https://m.media-amazon.com/images/I/31h7MwbaqzL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B01HS31028": {
+   "status": "ok",
+   "title": "Sveltus - Balón de Pared (35 cm de diámetro, 9 kg)",
+   "image": "https://m.media-amazon.com/images/I/41zrmxCKqWL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B01HTB7NP2": {
+   "status": "ok",
+   "title": "Sveltus - Anillo de Pilates para Adulto, Unisex, Negro y Gris, diámetro Aprox. 38 cm",
+   "image": "https://m.media-amazon.com/images/I/41d67+6zvVL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B01IC9TJ8Y": {
+   "status": "ok",
+   "title": "Smartshake Botella mezcladora de proteínas O2GO ONE de 600 ml | 20 oz – Agitador con tapa a prueba de fugas - Sin BPA – Agitador unisex para gimnasio - Negro, Blanco, Gris Tormenta, Rosa Algodón",
+   "image": "https://m.media-amazon.com/images/I/31YRVB8XjRL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
   "B01IL7SKUU": {
    "status": "ok",
    "title": "Acupoint Set de 2 Pelotas de Masaje - Liberación Miofascial, Puntos Gatillo y Tejido Profundo - Pelota Lacrosse para Espalda, Cuello, Pies y Fascitis Plantar",
@@ -300,6 +575,28 @@
    "merchant": "HSNstore",
    "checkedAt": "2026-11-26"
   },
+  "B01MCQV3F9": {
+   "status": "ok",
+   "title": "LEONE 1947, Guantes De Kárate, Unisex Adulto, Negro, M, GK096",
+   "image": "https://m.media-amazon.com/images/I/41YIDDjW63L._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B01MFZVOML": {
+   "status": "ok",
+   "title": "SportPlus Mini Stepper 2en1, tecnología de desplazamiento patentada, movimientos laterales y horizontales, peso max 100 kg, cilindros hidráulicos de larga duración, ordenador entrenamiento, SP-MSP-005",
+   "image": "https://m.media-amazon.com/images/I/41Awy4l8uHL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
   "B06XFPYGQ6": {
    "status": "ok",
    "title": "COMPRESSPORT Running-Pro Racing Socks V3 Run High-Prevenci³n de ampollas-Amortiguaci³n y transpirabilidad-Correr y triatl³n-para Entrenamiento y competici³n-Ligeros",
@@ -310,6 +607,17 @@
    },
    "merchant": "Amazon",
    "checkedAt": "2026-11-26"
+  },
+  "B06XPFGGFY": {
+   "status": "ok",
+   "title": "Sparrow Botella Agua Acero Inoxidable 750ml - Botella Termica con Pajita | Fugas, Lavavajillas, Deporte, Gimnasio, Oficina, TwistTrail Botella Termica Tapa Pajita,Tapa Asa & Funda",
+   "image": "https://m.media-amazon.com/images/I/41Fe2XRJtEL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
   },
   "B06XRFPMS5": {
    "status": "ok",
@@ -322,6 +630,28 @@
    "merchant": "HSNstore",
    "checkedAt": "2026-11-26"
   },
+  "B06XRZRPCY": {
+   "status": "ok",
+   "title": "THERMOS Termo King de acero inoxidable, negro de 1,2 l, termo con vaso para beber 4003.232.120, apto para lavavajillas, se mantiene caliente 24 horas frío durante 24 horas, sin BPA",
+   "image": "https://m.media-amazon.com/images/I/21i-1jT9dkL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B06Y2K253N": {
+   "status": "ok",
+   "title": "LEONE 1947 GUANTES DE BOXEO EN BLANCO Y NEGRO, 12 oz, GN059",
+   "image": "https://m.media-amazon.com/images/I/31IY+syKoVL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
   "B07111JR8J": {
    "status": "ok",
    "title": "Fitgriff® Cinturón Gym V1 - Cinturon Gimnasio, Musculación, Halterofilia, Crossfit, Levantamiento Pesas, Fitness - Mujeres y Hombres - Black Medium",
@@ -332,6 +662,17 @@
    },
    "merchant": "Fitgriff",
    "checkedAt": "2026-11-26"
+  },
+  "B0711KSNZN": {
+   "status": "ok",
+   "title": "Sveltus Battle Rope Ø26 mm – 10 m",
+   "image": "https://m.media-amazon.com/images/I/41o8SDHVo-L._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
   },
   "B071P2MQ5D": {
    "status": "ok",
@@ -355,6 +696,50 @@
    "merchant": "HSNstore",
    "checkedAt": "2026-11-26"
   },
+  "B0727VQ6LT": {
+   "status": "ok",
+   "title": "IronMaxx Galón de Agua - Negro Escarchado 2200ml | sin BPA & DEHP | botella a prueba de fugas con escala de medida | disponible en colores diferentes",
+   "image": "https://m.media-amazon.com/images/I/41FADICzdoL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B072FBG2B1": {
+   "status": "ok",
+   "title": "Sveltus - Pesa Rusa para Fitness, Color Amarillo (4 kg)",
+   "image": "https://m.media-amazon.com/images/I/41Mo6AHPExL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B072NC4QNS": {
+   "status": "ok",
+   "title": "Relaxdays Banco Abdominales, Máquina Musculación, Aparato Gimnasia, 5 Niveles, Metal, 1 Ud., 63 x 33 x 135 cm, Negro",
+   "image": "https://m.media-amazon.com/images/I/318WLPt0cEL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B072Z2ZTLJ": {
+   "status": "ok",
+   "title": "Amazon Basics Cuerda de batalla para entrenamiento pesado, de 3,8 cm x 9 m, Negro",
+   "image": "https://m.media-amazon.com/images/I/41R7PcgMhpL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
   "B07357333W": {
    "status": "ok",
    "title": "PULLUP & DIP Banda Elástica de Resistencia, Banda de Dominadas, Bandas Fitness, Pull-up Bands (Medio (Azul))",
@@ -365,6 +750,72 @@
    },
    "merchant": "FT Fitness Technology",
    "checkedAt": "2026-11-26"
+  },
+  "B073YQ5KSX": {
+   "status": "ok",
+   "title": "Super Sparrow Botella Agua Niños 500 ml - Tritan Cantimplora 1-Click | Antifugas Plastico Botella de Agua, Ligera, Apta para Lavavajillas, Flip Top, Ergonómica, Escuela, Infantil, Deporte",
+   "image": "https://m.media-amazon.com/images/I/41dN8Qi59qL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B073Z8CPSM": {
+   "status": "ok",
+   "title": "Yes4All BW0X 3 en 1 Caja de Madera 50,8 x 45,7 x 40,6 cm, Entrenamiento Pliométrico, Color Madera Clara, Caja de Salto",
+   "image": "https://m.media-amazon.com/images/I/41JCIatmimL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B074WDV7KZ": {
+   "status": "ok",
+   "title": "Ion8 Botella Agua, Sin BPA, Rosa, 500 ml | Fácil Apertura, Cierre Seguro, Apta Para Lavavajillas, Tapa Higiénica Abatible, Asa, Cabe En Portavasos, Fácil Limpieza",
+   "image": "https://m.media-amazon.com/images/I/318iegyJQvL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B076QDSYC7": {
+   "status": "ok",
+   "title": "Amazon Basics Pesa rusa de hierro fundido, 12 kg, Negro",
+   "image": "https://m.media-amazon.com/images/I/41bo+8ttxpL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B076QDSYCH": {
+   "status": "ok",
+   "title": "Amazon Basics Pesa rusa de hierro fundido, 16 kg, Negro",
+   "image": "https://m.media-amazon.com/images/I/412mcKn0EwL._SL500_.jpg",
+   "availability": {
+    "type": "AVAILABLE_DATE",
+    "message": ""
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B076QDZ71T": {
+   "status": "ok",
+   "title": "Amazon Basics Pesa rusa de hierro fundido, 20 kg, Negro",
+   "image": "https://m.media-amazon.com/images/I/416ZdIygcxL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
   },
   "B076QHF4MJ": {
    "status": "ok",
@@ -388,6 +839,28 @@
    "merchant": "Amazon",
    "checkedAt": "2026-11-26"
   },
+  "B076TBQQHM": {
+   "status": "ok",
+   "title": "LEONE 1947, Guantes De Bolsa De Italia, Unisex Adulto, Negro, M, GS090",
+   "image": "https://m.media-amazon.com/images/I/51kqhJsVksL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B076TFCSBV": {
+   "status": "ok",
+   "title": "LEONE 1947 - Italia Guantes de Saco, Unisex Adulto, Negro, L",
+   "image": "https://m.media-amazon.com/images/I/51kqhJsVksL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
   "B0775PGLD7": {
    "status": "ok",
    "title": "SONGMICS Juego de 2 Mancuernas Hexagonales, 2 x 5 kg | Mancuernas con Superficie de Plástico PVC, para Fitness, para Gimnasia en Casa, Negro, Colección Stefan SYL60BK",
@@ -409,6 +882,17 @@
    },
    "merchant": "Amazon",
    "checkedAt": "2026-11-26"
+  },
+  "B078XXSXRX": {
+   "status": "ok",
+   "title": "Amazon Basics Neoprene Dumbbell Pair, 10kgs (5 kg x 2 count), Blue",
+   "image": "https://m.media-amazon.com/images/I/4126HXJpp8L._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
   },
   "B079PYZH1M": {
    "status": "ok",
@@ -454,6 +938,39 @@
    "merchant": "Regent Works",
    "checkedAt": "2026-11-26"
   },
+  "B07BLBQZ93": {
+   "status": "ok",
+   "title": "Amazon Basics Esterilla protectora de alta densidad para uso con máquinas de gimnasio y cintas, 76 x 183 cm, Negro",
+   "image": "https://m.media-amazon.com/images/I/21jeffnM9HS._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B07CLRK7Y8": {
+   "status": "ok",
+   "title": "OMRON VIVA Báscula de composición corporal con Bluetooth | Mide peso, grasa visceral, músculo esquelético, metabolismo basal e IMC y sincroniza con la app OMRON Connect",
+   "image": "https://m.media-amazon.com/images/I/31L+VDtsARL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B07D4V2D5K": {
+   "status": "ok",
+   "title": "Venum Challenger 3.0 Guantes MMA Sparring - Negro/Negro - M",
+   "image": "https://m.media-amazon.com/images/I/418EWLdBBeL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
   "B07DNYSJ8W": {
    "status": "ok",
    "title": "FLYBIRD Banco de pesas regulable,profesional, sistema de regulación rápida,fácil de plegar y guardar,respaldo extendido adecuado para press de banca, montado al 90%",
@@ -464,6 +981,17 @@
    },
    "merchant": "Flybird Fitness-EU",
    "checkedAt": "2026-11-26"
+  },
+  "B07DWKNXNY": {
+   "status": "ok",
+   "title": "Amazon Basics Tablero de equilibrio de madera, oscilante, Negro",
+   "image": "https://m.media-amazon.com/images/I/41z1cLOov7L._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
   },
   "B07F9V3ZYB": {
    "status": "ok",
@@ -497,6 +1025,28 @@
    "merchant": "LESS WASTE",
    "checkedAt": "2026-11-26"
   },
+  "B07GSVQGKF": {
+   "status": "ok",
+   "title": "SONGMICS Juego de Mancuernas Ajustables 3 en 1, 20 kg Dumbbells Set | Juego de Mancuernas Ajustables con Discos Intercambiables y Barra Recta de Conexión, Entrenamiento de Fitness, Negro SYL20HBK",
+   "image": "https://m.media-amazon.com/images/I/41pY58R2KOL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B07H5N23GP": {
+   "status": "ok",
+   "title": "Cecotec Báscula de baño digital Surface Precision 9200 Healthy. Plataforma de acero inoxidable Antihuellas, Pantalla LCD invertida, Capacidad máxima de 180kgr, Cinta métrica",
+   "image": "https://m.media-amazon.com/images/I/41BOkeKuj3L._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
   "B07HB1JXF3": {
    "status": "ok",
    "title": "Gaiam Essentials Premium - Esterilla de Yoga Con Soporte, Color Negro, 72 Pulgadas de Largo x 24 de Ancho x 1/4 de Grosor",
@@ -519,6 +1069,17 @@
    "merchant": "HSNstore",
    "checkedAt": "2026-11-26"
   },
+  "B07K188C7L": {
+   "status": "ok",
+   "title": "Yaheetech Soporte para Barras de Pesas Discos 280mm Carga MAX.300 kg | Soporte Mancuernas y Discos, Guardar Barras de Pesas y Discos de Pesas，para Gimnasios Domésticos, Color Negro",
+   "image": "https://m.media-amazon.com/images/I/41tV4uEFpFL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
   "B07KXB25DB": {
    "status": "ok",
    "title": "Concept2 BikeErg con monitor PM5",
@@ -530,6 +1091,28 @@
    "merchant": "Amazon",
    "checkedAt": "2026-11-26"
   },
+  "B07PS39FKZ": {
+   "status": "ok",
+   "title": "Super Sparrow Botella Agua Deportiva 750ml - Tritan Cantimplora 1-Click | Antifugas Plastico Botella de Agua, Ligera, Apta para Lavavajillas, Flip Top, Ergonómica, Gimnasio, Deporte, Bicicleta",
+   "image": "https://m.media-amazon.com/images/I/417DPvjzF0L._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B07QDB3KMS": {
+   "status": "ok",
+   "title": "Healthy Fusion 100% Creatina Monohidrato en Polvo | Promueve el crecimiento muscular y mejora la resistencia física | Alta solubilidad | 300g | 60 Dosis | sabor sandía",
+   "image": "https://m.media-amazon.com/images/I/41VXJi8FbLL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
   "B07QK6QBF9": {
    "status": "ok",
    "title": "Bandas Ejercicio, Bandas de Resistencia, 5 Cintas Elastica Set, Loop Resistance Bands para Fitness Crossfit Pilates Fuerza Fisioterapia Movilidad Recuperación, Entrenar a Su Corporal Piernas Glúteos",
@@ -540,6 +1123,28 @@
    },
    "checkedAt": "2026-11-26"
   },
+  "B07R7VBYVM": {
+   "status": "ok",
+   "title": "PUMA Bolsa deportiva Challenger Duffel Bag XS unisex para adultos, Puma negro",
+   "image": "https://m.media-amazon.com/images/I/41cMhm-sN-L._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B07R9VDP64": {
+   "status": "ok",
+   "title": "Amazon Basics Bandas de resistencia de elastómero termoplástico (TPE), 1500 mm, 3 Unidad, Multicolor",
+   "image": "https://m.media-amazon.com/images/I/31x24QmwrhL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
   "B07RL2N3YN": {
    "status": "ok",
    "title": "TOPLUS Esterilla Yoga Antideslizante Nivel Profesional Alfombrilla de Yoga Esterilla Pilates Esterilla Deporte- con Correa de Hombro 183cm x 61cm (Violeta)",
@@ -549,6 +1154,17 @@
     "message": "No disponible."
    },
    "checkedAt": "2026-11-26"
+  },
+  "B07RSS8V6K": {
+   "status": "ok",
+   "title": "Amazon Basics Cojín de disco de estabilidad y equilibrio, negro",
+   "image": "https://m.media-amazon.com/images/I/41Pk47LXVfL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
   },
   "B07S7NRZL4": {
    "status": "ok",
@@ -561,6 +1177,39 @@
    "merchant": "JOROTO Sport & Fitness",
    "checkedAt": "2026-11-26"
   },
+  "B07S9PTLNZ": {
+   "status": "ok",
+   "title": "RENPHO Bascula de Baño, Alta Precisión, Pantalla LED, Perder Peso, Core 1S | Basculas Peso Corporal con Tecnología Step-On, Graduación de 50g Precisión, Uso Doméstico, Pilas Incluidas, KG/LB/ST",
+   "image": "https://m.media-amazon.com/images/I/31WowzUTNYL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B07SYJ5J7F": {
+   "status": "ok",
+   "title": "TOPLUS Alfombrilla de yoga, esterilla de yoga, acolchada y antideslizante, para pilates y gimnasia con correa (cejas azul oscuro)",
+   "image": "https://m.media-amazon.com/images/I/41k4V2dRn-L._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B07T7L8YZK": {
+   "status": "ok",
+   "title": "ZIPRO Bicicleta Estática Magnética 8 Niveles de Resistencia Monitor LCD | Soporte para Móvil, Sillín Confort, Cardio en Casa, Uso en Interiores, Color Black-Blue, Entrenamiento Diario",
+   "image": "https://m.media-amazon.com/images/I/31n1SHVHKmL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
   "B07TFW2G6N": {
    "status": "ok",
    "title": "Amazon Basics Comba estándar, 300 cm, color negro",
@@ -571,6 +1220,50 @@
    },
    "merchant": "Amazon",
    "checkedAt": "2026-11-26"
+  },
+  "B07VB1GNCC": {
+   "status": "ok",
+   "title": "IronMaxx Shaker 700 ml, Vaso Mezclador de Proteínas, Antracita Mate | Shaker de 700 ml con rejilla mezcladora, escala graduada y tapa de rosca. Para proteínas y suplementos. Antracita mate.",
+   "image": "https://m.media-amazon.com/images/I/4123PkS0jFL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B07VBZD8D8": {
+   "status": "ok",
+   "title": "IronMaxx Protein Shaker - 700ml Negro Noche | Agitador de proteínas | Tapón de rosca, tamiz, escala | Hermético, lavable",
+   "image": "https://m.media-amazon.com/images/I/41osvFFfkML._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B07WFKSG4P": {
+   "status": "ok",
+   "title": "LEONE 1947 Guantes de boxeo maoríes negro/10 ozm - GN070",
+   "image": "https://m.media-amazon.com/images/I/416VD66H72L._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B07WYYJ2V3": {
+   "status": "ok",
+   "title": "TechFit PED1 Mini Bicicleta Estática para Uso Doméstico y de Oficina, Máquina de Entrenamiento Fácil para Brazos y Piernas, Adecuada para Recuperación",
+   "image": "https://m.media-amazon.com/images/I/313LUvm7WuL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
   },
   "B07X64MXBS": {
    "status": "ok",
@@ -583,6 +1276,39 @@
    "merchant": "Amazon",
    "checkedAt": "2026-11-26"
   },
+  "B07XP5FZ5G": {
+   "status": "ok",
+   "title": "PUMA unisexo teamGOAL 23 Teambag L, Bolsa de deporte, Negro (Puma Black), OSFA",
+   "image": "https://m.media-amazon.com/images/I/31wDL90kbfL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B07YCGXL1Q": {
+   "status": "ok",
+   "title": "Smartshake Revive (750Ml) 1 Unidad 750 ml",
+   "image": "https://m.media-amazon.com/images/I/41RMa1xB3PL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B081H7CTCW": {
+   "status": "ok",
+   "title": "Healthkeep Bascula de Baño, Bascula Grasa Corporal y Muscular, 13 Métricas | Bascula Inteligente Bluetooth con App (BMI/Grasa Corporal/Masa Ósea/BMR/Músculo/Agua) - Max 180 kg/400 lb",
+   "image": "https://m.media-amazon.com/images/I/41jR2mvdwFL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
   "B081Z7BBMB": {
    "status": "ok",
    "title": "Rodillo abdominal convertible Amonax con esterilla para rodillas | Ejercicio de rodillo para el core, set de doble rueda con modos duales de entrenamiento de fuerza para casa o gimnasio",
@@ -594,6 +1320,28 @@
    "merchant": "Amonax",
    "checkedAt": "2026-11-26"
   },
+  "B08411DQ96": {
+   "status": "ok",
+   "title": "Polar H9 M-XXL Sensor de Frecuencia Cardíaca Bluetooth y ANT+ | Para pecho de 75–115 cm, Banda pectoral suave, Resistente al agua, Deporte y fitness",
+   "image": "https://m.media-amazon.com/images/I/31XRqk2oorL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B08483XKLG": {
+   "status": "ok",
+   "title": "Protein Works | Protein Porridge 360 - Gold, Natural, 500 g | Desayuno Alto en Proteínas y Bajo en Azúcar, Vitaminas y Minerales Añadidos, Alto en Fibra, 6 Porciones",
+   "image": "https://m.media-amazon.com/images/I/414OPoRovUL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
   "B085YTVKGP": {
    "status": "ok",
    "title": "Ultrasport Power Rack, Rejilla multifuncional para entrenamiento efectivo todo cuerpo, construcción acero, perfecto principiantes y pros, multigimnasio con barra, torre Aptitud, Negro/Rojo",
@@ -603,6 +1351,39 @@
     "message": "No disponible."
    },
    "checkedAt": "2026-11-26"
+  },
+  "B086P7H15F": {
+   "status": "ok",
+   "title": "PUMA Fundamentals Sports Bag M Bolsa Deporte, Unisex Adulto, Black, OSFA",
+   "image": "https://m.media-amazon.com/images/I/41tpltnFKrL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B086P8QK77": {
+   "status": "ok",
+   "title": "PUMA Fundamentals Sports Bag S Bolsa Deporte, Unisex Adulto, Negro Black, OSFA",
+   "image": "https://m.media-amazon.com/images/I/41JYiFPFO2L._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B08839L43J": {
+   "status": "ok",
+   "title": "Báscula de Baño Digital Inteligente con Sincronización en App - 13 Indicadores de Composición Corporal Grasa Músculo IMC Agua Alta Precisión hasta 180 kg, Báscula de Fitness para Hombre y Mujer",
+   "image": "https://m.media-amazon.com/images/I/41-hZq+zJ4L._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
   },
   "B088DZWSF6": {
    "status": "ok",
@@ -614,6 +1395,28 @@
    },
    "merchant": "TechStone Shop",
    "checkedAt": "2026-11-26"
+  },
+  "B088W7KCMV": {
+   "status": "ok",
+   "title": "Yes4All CFL8 3 en 1 Caja de Madera con Superficie Antideslizante, 40.6 cm x 35.5 cm x 30.4 cm, Plataforma Pliométrica para Entrenamiento de Salto",
+   "image": "https://m.media-amazon.com/images/I/5137fGspSyL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B08B3JPH7W": {
+   "status": "ok",
+   "title": "CCLIFE Anillos de Gimnasia de Madera con Correas Hebillas Ajustable, Anillas Entrenamiento Antideslizante para Entrenamiento y Fitness en Casa, Dimension 28mm,Carga 450KG",
+   "image": "https://m.media-amazon.com/images/I/41KTRXqRyyL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
   },
   "B08B4JCDW6": {
    "status": "ok",
@@ -648,6 +1451,39 @@
    "merchant": "PLEASION-EU",
    "checkedAt": "2026-11-26"
   },
+  "B08CW35L5W": {
+   "status": "ok",
+   "title": "Atacama Bastones de Senderismo para Hombre y Mujer, Plegables, de Carbono y Aluminio, amortiguadores de Goma Ajustables, Bastones de Trekking, Bastones de Senderismo, fácilmente Plegables",
+   "image": "https://m.media-amazon.com/images/I/51mMLC1BT5L._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B08D3T2W74": {
+   "status": "ok",
+   "title": "Luckyone Barra de dominadas montada con diseño de 6 agujeros más estable para uso en interiores y exteriores, peso máximo 440 libras",
+   "image": "https://m.media-amazon.com/images/I/31JjbTR8V6L._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B08GYLSSP4": {
+   "status": "ok",
+   "title": "Sunny Health & Fitness Mini Twist Stepper para Cuerpo Completo Cardio | Bajo Impacto Training, Side-Twist Step Motion, Resistencia Hidráulica, Bandas de Resistencia, LCD Monitor",
+   "image": "https://m.media-amazon.com/images/I/41k3j8LbgTL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
   "B08HQPQ253": {
    "status": "ok",
    "title": "HxG.Pesa Rusa o Pesa Kettlebell 16kg, PVC rellena de fina arena de acero, ideal para ejercicios y entrenamientos de musculación o crosstraining. Tu casa es tu gimnasio.",
@@ -657,6 +1493,39 @@
     "message": "No disponible."
    },
    "checkedAt": "2026-11-26"
+  },
+  "B08J2HRS6Z": {
+   "status": "ok",
+   "title": "Yes4All FXF2 Slam Balls 6.8 kg, Anaranjado, Balón Medicinal de Arena sin Rebote, Adecuado para Entrenamiento y Fuerza",
+   "image": "https://m.media-amazon.com/images/I/41mQLHv6X0L._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B08KT4LW41": {
+   "status": "ok",
+   "title": "Yes4All Soporte de Pared Ajustable para Saco Pesado con Cadena, Resistente, Soporte para Saco de Boxeo, Muay Thai y Entrenamiento de Artes Marciales Mixtas",
+   "image": "https://m.media-amazon.com/images/I/41eNDFVkU+L._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "Disponible para envío en 1 o 2 días"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B08MDT5D3B": {
+   "status": "ok",
+   "title": "Yes4All UAD0 Escalera de agilidad, 12 peldaños, arcoíris",
+   "image": "https://m.media-amazon.com/images/I/41URcQcPWKS._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK_SCARCE",
+    "message": "Sólo queda(n) 2 en stock."
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
   },
   "B08NC5BSCC": {
    "status": "ok",
@@ -669,6 +1538,17 @@
    "merchant": "Grupo MContigo S.L.",
    "checkedAt": "2026-11-26"
   },
+  "B08NFGD2CM": {
+   "status": "ok",
+   "title": "Sunny Health & Fitness Pink Mini Stepper con Meter & Altura de Paso | Cardio del Tren Inferior, Totalmente Montado, LCD Monitor, Entrenamiento en Casa, Pedales Antideslizantes",
+   "image": "https://m.media-amazon.com/images/I/41vjYKGJ0gL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
   "B08P5RYCNN": {
    "status": "ok",
    "title": "Sportstech Mini Bicicleta Estática con App | Stepper para Ejercicio en Oficina & Casa | Pedales Estáticos para Trabajar con Salud | para Cualquier Tipo de Mesa | DFX70 Minibicicleta",
@@ -678,6 +1558,17 @@
     "message": "No disponible."
    },
    "checkedAt": "2026-11-26"
+  },
+  "B08QJF93YN": {
+   "status": "ok",
+   "title": "Báscula Grasa Corporal Báscula de Baño Báscula Inteligente Monitor de Composición Corporal, 18 Mediciones Esenciales, Pantalla LED, Diseño de Esquina Redonda, para Andriod y iOS, 180kg…",
+   "image": "https://m.media-amazon.com/images/I/41mGpq6pwjL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
   },
   "B08RDRYTL6": {
    "status": "ok",
@@ -721,6 +1612,39 @@
    "merchant": "Kronenburg Handel GmbH",
    "checkedAt": "2026-11-26"
   },
+  "B08XYKRXW2": {
+   "status": "ok",
+   "title": "Bulk Botella de Agua de Medio Galón",
+   "image": "https://m.media-amazon.com/images/I/31BONofqt7L._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B08XYXNXXK": {
+   "status": "ok",
+   "title": "Rowenta Origin Light Wood BS1600 báscula de baño con pantalla grande, acabado madera, encendido automático, capacidad hasta 160 kg con graduación de 100 g, incluye 4 pilas AAA",
+   "image": "https://m.media-amazon.com/images/I/41zgrFkIiAL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B08YJLYC6Q": {
+   "status": "ok",
+   "title": "Jacmok - Caja pliométrica de madera 3 en 1, antideslizante, pliométrica para ejercicios de salto, plataforma de entrenamiento, resistente",
+   "image": "https://m.media-amazon.com/images/I/31sz2zf6LIL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
   "B08YP1LPF5": {
    "status": "ok",
    "title": "Whey Protein Healthy Fusion | Proteína pura con Colágeno, Magnesio y Vitamina B6 | 43g proteína + 9g BCAA | Mejora tus entrenamientos, aumenta masa muscular y fortalece articulaciones | 1 kg",
@@ -731,6 +1655,72 @@
    },
    "merchant": "Amazon",
    "checkedAt": "2026-11-26"
+  },
+  "B08Z4BM8N9": {
+   "status": "ok",
+   "title": "THERMOS Botella, Acero Inoxidable, Charcoal Black Mat, 0,7 Liter",
+   "image": "https://m.media-amazon.com/images/I/21E+IeKyDWL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0915CF36G": {
+   "status": "ok",
+   "title": "VENUM Kontact Vendas de Boxeo, Unisex Adulto, Negro/Oro, 4 M",
+   "image": "https://m.media-amazon.com/images/I/41LnlKTED+L._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0917KHL8Q": {
+   "status": "ok",
+   "title": "AKTIVE Set x2 Bastones Extensibles Senderismo telescópicos, Bastón trekking aluminio, mango acolchado, extensible de 67 a 135 cm, disponible en azul y negro, Sports, Negro o azul (52820)",
+   "image": "https://m.media-amazon.com/images/I/31WCl3H6vJL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B09373Y1HM": {
+   "status": "ok",
+   "title": "Yes4All Half Foam Roller - Rodillo Muscular Ultraligero de Alta Densidad de 45 cm de Largo para Espalda, Piernas, Entrenamientos, Gimnasio, Pilates, Fitness, Yoga",
+   "image": "https://m.media-amazon.com/images/I/31yT+xIsQSL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B093LQ8W49": {
+   "status": "ok",
+   "title": "Under Armour Undeniable 5.0 Duffle, bolsa de deporte resistente al agua, bolsa de lona unisex cómoda y versátil",
+   "image": "https://m.media-amazon.com/images/I/31VcWLa4CZL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0953X73TP": {
+   "status": "ok",
+   "title": "Garmin Forerunner 55, Reloj inteligente para running con GPS, Planes de entrenamiento, Notificaciones y seguimiento del bienestar, Color Negro",
+   "image": "https://m.media-amazon.com/images/I/31Wyl7SggHL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
   },
   "B097Y9LH1L": {
    "status": "ok",
@@ -753,6 +1743,28 @@
    "merchant": "Amazon",
    "checkedAt": "2026-11-26"
   },
+  "B09B14QHTC": {
+   "status": "ok",
+   "title": "Energy Sistem Earphones Bluetooth Sport 1+ Auriculares Deportivos Inalambricos Bluetooth 5.1 Secure-Fit Sweatproof Deep Bass Microfono Asistente de Voz y 8H de bateria",
+   "image": "https://m.media-amazon.com/images/I/31aw++77NML._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B09BW29FJS": {
+   "status": "ok",
+   "title": "SHOKZ OpenMove Auriculares Conducción Ósea Bluetooth 5.1, Ligeros 29g, Gris | 6 h de Batería | Resistencia IP55 al Sudor | Oído Abierto | Sonido Claro | Permite Escuchar el Entorno | para Correr",
+   "image": "https://m.media-amazon.com/images/I/31GcZ-YXaAL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
   "B09CTVQWK8": {
    "status": "ok",
    "title": "Fokky Gomas Elasticas Musculacion [Set de 5], Látex Natural | Bandas Elasticas Musculacion con Bolsa de Transporte, Cintas Elasticas Musculacion para Piernas,Glúteos,Brazos,Yoga,Pilates",
@@ -763,6 +1775,28 @@
    },
    "merchant": "Quickzy Marwa",
    "checkedAt": "2026-11-26"
+  },
+  "B09DCSCDJ7": {
+   "status": "ok",
+   "title": "Yaheetech Pesa Rusa Kettlebell de Hormigón 20 kg Culturismo en Casa | HDPE y Hormigón, Mayor Estabilidad,Ergonómica y Antideslizante,para Entrenamiento de Brazos Piernas, Abdominales y Caderas en",
+   "image": "https://m.media-amazon.com/images/I/41kLb1its3L._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B09DPLN4FG": {
+   "status": "ok",
+   "title": "Yaheetech Juego de 2/4/6/8 kg Pesa Rusa Kettlebell de Hormigón | Materiales Resistentes,con Mango Antideslizante,Fácil de Limpiar,para Entrenamiento de Brazos Piernas, Abdominales y Caderas",
+   "image": "https://m.media-amazon.com/images/I/41fmKO-hwNL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
   },
   "B09GRM4STB": {
    "status": "ok",
@@ -783,6 +1817,28 @@
     "message": "No disponible."
    },
    "checkedAt": "2026-11-26"
+  },
+  "B09LBZVP5Z": {
+   "status": "ok",
+   "title": "moses. 38137 - Cuerda de saltar ajustable con luces LED, 3 modos de iluminación diferentes y contador, multicolor",
+   "image": "https://m.media-amazon.com/images/I/41ZipReA2kL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B09M778MR7": {
+   "status": "ok",
+   "title": "Mobiclinic, Rodillo para abdominales, Alfombrilla incluida, Set ejercitar, Marca española, Carga máxima de 150 kg, Entrenamiento en casa, Rueda abdominal, Flexiones",
+   "image": "https://m.media-amazon.com/images/I/51EOSbcmehL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
   },
   "B09MJ1Q8ST": {
    "status": "ok",
@@ -805,6 +1861,17 @@
    "merchant": "Amazon",
    "checkedAt": "2026-11-26"
   },
+  "B09MKRLGYX": {
+   "status": "ok",
+   "title": "EDIFIT, Pelota de Pilates, 55,65 y 75, Ejercicio en Casa, Incluye Hinchador, Fitball, Embarazadas, Accesorios Yoga, Gimnasio, Varios Tamaños (65cm, Violeta)",
+   "image": "https://m.media-amazon.com/images/I/41FcNNfZVHL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
   "B09N6QDPNK": {
    "status": "ok",
    "title": "Suright Gomas Elasticas Musculacion, Bandas Elasticas Musculacion Antideslizantes de Tela, Cintas Elasticas Musculacion 3Niveles de Ejercicios para Gluteos,Cadera,Piernas,Yoga,Pilates,Crossfit,Fitness",
@@ -818,7 +1885,18 @@
   },
   "B09N9TCS44": {
    "status": "no-accesible",
-   "checkedAt": "2026-11-26"
+   "checkedAt": "2026-12-15"
+  },
+  "B09NQQCWWP": {
+   "status": "ok",
+   "title": "Venum Casco de Boxeo Unisex Challenger, Negro/Blanco, L/XL",
+   "image": "https://m.media-amazon.com/images/I/411r5SnOijL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
   },
   "B09NY7KLTJ": {
    "status": "ok",
@@ -852,6 +1930,17 @@
    "merchant": "Regent Works",
    "checkedAt": "2026-11-26"
   },
+  "B09RPVV57Z": {
+   "status": "ok",
+   "title": "Schildkröt Set de 2 Mancuernas de Vinilo Fitness 0,5 kg, Verde, 960204 | 2 mancuernas de vinilo con núcleo de hierro fundido para aeróbic, gimnasia, fitness y entrenamiento en casa",
+   "image": "https://m.media-amazon.com/images/I/41OgMD8eK-L._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
   "B09S6TL9HP": {
    "status": "ok",
    "title": "KETTLER Bicicleta estática Avior M | Sistema de frenado magnético | 6 kg de inercia | 8 niveles de resistencia | Pantalla LCD clara",
@@ -871,6 +1960,28 @@
     "message": "No disponible."
    },
    "checkedAt": "2026-11-26"
+  },
+  "B09TF84PWP": {
+   "status": "ok",
+   "title": "QUOKKA BOTELLA TERMO ACERO INOXIDABLE SOLID CON COLGADOR TREE BRANCHES 630 ML",
+   "image": "https://m.media-amazon.com/images/I/41X7u4CPRoL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B09TT4BQPW": {
+   "status": "ok",
+   "title": "Sony WI-C100 Auriculares Inalámbricos - Hasta 25 Horas de Duración de la Batería, Micrófono Incorporado para Llamadas, Compatible con Asistentes de Voz, Conectividad Bluetooth Fiable, Negro",
+   "image": "https://m.media-amazon.com/images/I/31u6oNEVPtL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK_SCARCE",
+    "message": "Sólo queda(n) 3 en stock (hay más unidades en camino)."
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
   },
   "B09V8BNQSZ": {
    "status": "ok",
@@ -894,6 +2005,28 @@
    "merchant": "SAWANS",
    "checkedAt": "2026-11-26"
   },
+  "B09W2BKQJW": {
+   "status": "ok",
+   "title": "Good Nite Alfombrillas de yoga para mujer, de 6 mm de grosor, con correa de transporte, tapete de ejercicio Tpe para yoga, pilates, gimnasia (183 x 61 x 0,6 cm) (morado/rosa)",
+   "image": "https://m.media-amazon.com/images/I/41kI7xBKbcL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B09W2K62Z6": {
+   "status": "ok",
+   "title": "RENPHO Báscula Inteligente Bluetooth, Pantalla VA, Composición Corporal | Pesos Fitness, 13 Métricas, Peso, Grasa Corporal, IMC, Masa Muscular, Plataforma Grande, Modo Embarazada, Elis 1",
+   "image": "https://m.media-amazon.com/images/I/41TmwycwuHL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
   "B09YTXX7TK": {
    "status": "ok",
    "title": "Yaheetech Mancuernas Ajustables 2x15 kg Pesos Fitness Entrenamiento con Barras de Acero y Discos Juego de Pesas Musculacion con Cerraduras de Estrella",
@@ -916,6 +2049,17 @@
    "merchant": "Flybird Fitness-EU",
    "checkedAt": "2026-11-26"
   },
+  "B0B2L641TC": {
+   "status": "ok",
+   "title": "Dymatize Creatine Monohydrate Unflavoured Powder 500g - 100% Creapure Creatine - Aminoácidos - Creatina",
+   "image": "https://m.media-amazon.com/images/I/41g3dp-Cv1L._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
   "B0B34VV7JJ": {
    "status": "ok",
    "title": "LULLAX - MANCUERNAS AJUSTABLES (NEO36, 2 X 36 KG)",
@@ -937,6 +2081,28 @@
    "merchant": "Regent Works",
    "checkedAt": "2026-11-26"
   },
+  "B0B6FQF9GP": {
+   "status": "ok",
+   "title": "LEONE 1947 Maori Guantes de Boxeo para Adulto, Unisex, Color Rosa, 10 oz M + Vendas de Boxeo, Color Rosa, tamaño 2,5m",
+   "image": "https://m.media-amazon.com/images/I/41JdAFiSN3L._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0B79CYF5G": {
+   "status": "ok",
+   "title": "JVC Auriculares inalámbricos Deportivos, Ligeros y compactos, batería de Larga duración (hasta 30 Horas), Sonido con Controlador de imán de neodimio, Resistencia al Agua (IPX5), HA-EC25T-B (Negro)",
+   "image": "https://m.media-amazon.com/images/I/31ZQtGv9S+L._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
   "B0B9KGKXSX": {
    "status": "ok",
    "title": "WalkingPad R1Pro Cinta de Correr Plegable de 10km/h Cinta de Andar 110kg | 918W, Cinta de Andar para Oficina y Hogar Gris",
@@ -946,6 +2112,28 @@
     "message": "No disponible."
    },
    "checkedAt": "2026-11-26"
+  },
+  "B0BB3FV5FJ": {
+   "status": "ok",
+   "title": "ion8 Botella De Agua, Acero Ligera, 600ml/20oz, Rojo | Sin Aislamiento, Antifugas, Fácil Apertura, Cierre Seguro, Apta Para Lavavajillas, Cabe En Portavasos, Asa, Botella Metálica",
+   "image": "https://m.media-amazon.com/images/I/21LASFDGNQL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0BB3H572G": {
+   "status": "ok",
+   "title": "ion8 Botella De Agua De 1 Litro, Antifugas, Lila Claro | Tapa Abatible, Asa, Hidratación Rápida, Apta Lavavajillas, Agarre Contorneado, Viajes, Gimnasio Y Actividad, Recyclon, 32 oz",
+   "image": "https://m.media-amazon.com/images/I/21vfjhYIuRL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
   },
   "B0BFF4VSBS": {
    "status": "ok",
@@ -968,6 +2156,61 @@
    },
    "checkedAt": "2026-11-26"
   },
+  "B0BJLF4YZ9": {
+   "status": "ok",
+   "title": "Cecotec Bicicleta Indoor con Volante de Inercia de 10 Kg DrumFit Indoor 10000 Teseo. Resistencia Manual, Monitor LCD, Soporte de Dispositivos, Pulsómetro Integrado, Botella y Portabotellas",
+   "image": "https://m.media-amazon.com/images/I/41VSfUa+BFL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0BJLFMT75": {
+   "status": "ok",
+   "title": "Cecotec Pedales Estáticos DrumFit Cycle Compact. Niveles de Resistencia Regulables manualmente, Funcionamiento Sencillo e Intuitivo, Pantalla LCD, Peso Máximo 100 Kg",
+   "image": "https://m.media-amazon.com/images/I/41P9USYBavL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0BL76Z1ZG": {
+   "status": "ok",
+   "title": "Par de discos olímpicos para barras y mancuernas | Bumper Plates agujero de 50 mm discos de peso engomados de 2,5 kg a 20 kg (2 discos de 2,5 kg)",
+   "image": "https://m.media-amazon.com/images/I/41ogZSbR1GL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0BMM2WC9D": {
+   "status": "ok",
+   "title": "Kintex Rueda de yoga 33 cm efecto madera con revestimiento de corcho | Para yoga, Pilates, gimnasia y fitness, estable, robusta y antideslizante",
+   "image": "https://m.media-amazon.com/images/I/41Yn7T33ySL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0BPT8MXBK": {
+   "status": "ok",
+   "title": "Schildkröt Tabla de Equilibrio de Madera Auténtica | Superficie Antideslizante | Mejora Coordinación y Postura | Incluye Instrucciones",
+   "image": "https://m.media-amazon.com/images/I/31zVckFWl3L._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK_SCARCE",
+    "message": "Sólo queda(n) 5 en stock (hay más unidades en camino)."
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
   "B0BPYVXGKL": {
    "status": "ok",
    "title": "Cecotec Máquina de Remo Plegable DrumFit Rower 5500 Regatta. Sistema de Resistencia Magnética y Diferentes Niveles de Intensidad, Volante de Inercia de 5,5Kg, Display LCD, Reposapiés y Ruedas",
@@ -978,6 +2221,61 @@
    },
    "merchant": "Amazon",
    "checkedAt": "2026-11-26"
+  },
+  "B0BPYXH76S": {
+   "status": "ok",
+   "title": "Cecotec Rodillo de Entrenamiento para Abdominales con Rebote automático Drumfit AB Fit. Diseño Compacto y Ligero, Ancho 10cm, Esterilla Antideslizante y Acolchada, Máximo Peso Usuario 100Kg",
+   "image": "https://m.media-amazon.com/images/I/31otBaMq6iL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0BPZ15KJB": {
+   "status": "ok",
+   "title": "Cecotec Rodillo de Entrenamiento para Abdominales con Rebote automático y Soporte Codos Drumfit AB Fit Pro. Compacto y Ligero, Ancho 10cm, Esterilla Antideslizante y Acolchada, Máximo Peso 100Kg",
+   "image": "https://m.media-amazon.com/images/I/31TtwP+PcPL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0BPZMCYP7": {
+   "status": "ok",
+   "title": "Cecotec Torre Multiestación de Musculación, Rack de Dominadas y Fondos Drumfit PullUps 4000 Power Tower. Acolchado y con Agarres Antideslizantes, Altura Ajustable, Máximo Peso 120Kg",
+   "image": "https://m.media-amazon.com/images/I/31I2E0L3mhL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0BPZMCZV6": {
+   "status": "ok",
+   "title": "Cecotec Comba Drumfit SmartComba 3000 Connected, Ajustable 2 en 1, Rápida rotación 360º, 2 Cuerdas de 30cm, Conéctala a la APP, Incluye cuerda de PVC de 3m, 3 modos, Pantalla LED",
+   "image": "https://m.media-amazon.com/images/I/41swZpPemUL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0BPZZ9G2B": {
+   "status": "ok",
+   "title": "Cecotec Banco Musculación Plegable y Acolchado, Gimnasio en Casa, Drumfit Setup 7000. Ajustable en 7 Niveles, Reclinable hasta 180º, Almohadillas Antideslizantes, Entrenamiento Cuerpo Completo",
+   "image": "https://m.media-amazon.com/images/I/31o4GEYOdkL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
   },
   "B0BQ194WS3": {
    "status": "ok",
@@ -1001,6 +2299,17 @@
    "merchant": "Amazon",
    "checkedAt": "2026-11-26"
   },
+  "B0BQ1TFXTG": {
+   "status": "ok",
+   "title": "Cecotec Step Fitness Drumfit StepTrain 1000 Band. Stepper Fitness Casa con Pantalla LCD, 4 Niveles de Dificultad, Antideslizante y Resistente, Diseño Compacto, Límite de Peso 100 kg",
+   "image": "https://m.media-amazon.com/images/I/31glO8mQq5L._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
   "B0BQ1Y86P1": {
    "status": "ok",
    "title": "Cecotec Bicicleta estática plegable DrumFit X-Bike Neo, Sillín y manillar lateral, Sistema de plegado fácil y compacto, Soporte para dispositivos, 8 niveles de resistencia, 1,5 Kg volante de inercia.",
@@ -1011,6 +2320,28 @@
    },
    "merchant": "Amazon",
    "checkedAt": "2026-11-26"
+  },
+  "B0BR8JHGSP": {
+   "status": "ok",
+   "title": "PORTENTUM Gomas elasticas musculación Kit 150 lbs Bandas elasticas para Yoga calistenia Gym Crossfit TRX Pilates Gimnasia en casa - Cintas elasticas musculacion con Tobilleras y Agarre para Puerta",
+   "image": "https://m.media-amazon.com/images/I/51GgOBtX78L._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0BSMGRRYC": {
+   "status": "ok",
+   "title": "Narwhal Esterilla Yoga Plegable Fitness TPE Antideslizante 6 mm, 183x61 cm | Ligera y Portátil, Esterilla Pilates para Gimnasia y Deporte, Ideal para Viajes",
+   "image": "https://m.media-amazon.com/images/I/31zZ5sb-nlL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
   },
   "B0BSNND1XL": {
    "status": "ok",
@@ -1023,6 +2354,50 @@
    "merchant": "Grupo MContigo S.L.",
    "checkedAt": "2026-11-26"
   },
+  "B0BTHR5S16": {
+   "status": "ok",
+   "title": "Par de clips de resorte de 50 mm, collares con abrazaderas de resorte para barra de pesas, bloquea discos y cierres de manillar",
+   "image": "https://m.media-amazon.com/images/I/414HxqPSKZL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0BTHS13B4": {
+   "status": "ok",
+   "title": "Juego de 4 cierres de discos de 50 mm para manillares y mancuernas, plateado, taglia unica, Para todas las estaciones",
+   "image": "https://m.media-amazon.com/images/I/41k5yEY8CzL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0BWNGWV4P": {
+   "status": "ok",
+   "title": "Athlyt Discos de Hierro Fundido de 1 Pulgada, 4 x 2,5 kg | Construcción ultrarresistente, Diseño fino y apilable, Ideal para casa, 2,5 kg a 10 kg",
+   "image": "https://m.media-amazon.com/images/I/41dFR4aUpuL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0BWNQ3GT8": {
+   "status": "ok",
+   "title": "Athlyt Kettlebells de Hierro Fundido, 10 kg | Base plana, Asa ancha, Ideal para musculación, Perfecto para casa, 2 kg a 20 kg",
+   "image": "https://m.media-amazon.com/images/I/41oBp498AQL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
   "B0BX5Y5HLN": {
    "status": "ok",
    "title": "PROIRON Rueda Abdominal, 8.5cm Ancho Rodillo para Abdominales con Mangos Algodón NBR y Alfombrilla para Rodillas, para Flexiones,Ejercicio en casa, Rueda Abdominal,Carga máxima de 200 Kg",
@@ -1033,6 +2408,39 @@
    },
    "merchant": "Regent Works",
    "checkedAt": "2026-11-26"
+  },
+  "B0BYNWKWLC": {
+   "status": "ok",
+   "title": "Yes4All GJEK Juego de mancuernas hexagonales de neopreno, 1 KG x 2, Rosa",
+   "image": "https://m.media-amazon.com/images/I/41hUP27604L._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0BZHR6M8V": {
+   "status": "ok",
+   "title": "Overmont Baldosas de Yoga de Corcho, 2 Bloques, 23 x 15 x 7,6 cm | Natural, Con correas, Para yoga, pilates, fitness y estiramientos, Para Principiantes y Profesionales",
+   "image": "https://m.media-amazon.com/images/I/51lki37dGCL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0BZWNLDRN": {
+   "status": "ok",
+   "title": "Weider Vegan Protein (750g) Sabor Cappuccino, 23g/dosis de Proteína 100% Vegetal de Guisante (Aislado Pisane) y Arroz, Con Vitamina B12 y Stevia, Sin Gluten, Sin Azúcar",
+   "image": "https://m.media-amazon.com/images/I/41PwwdlIHuL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
   },
   "B0C1CB1T54": {
    "status": "ok",
@@ -1056,6 +2464,17 @@
    "merchant": "Amazon",
    "checkedAt": "2026-11-26"
   },
+  "B0C1NP11X7": {
+   "status": "ok",
+   "title": "G5 HT SPORT Discos de Hierro Fundido Ø Orificio 25 mm, y Gimnasio en casa, de 0,5 a 20 kg para Mancuernas y Pesas",
+   "image": "https://m.media-amazon.com/images/I/51E8INJ1s3L._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
   "B0C1S7GWKN": {
    "status": "ok",
    "title": "MERACH Máquina de Remo para Casa, 16 Niveles de Resistencia, Remo Magnético Silencioso con App Exclusiva, Rieles Dobles Mejorados para Mayor Estabilidad(Gris)",
@@ -1066,6 +2485,83 @@
    },
    "merchant": "MERACH Direct EU",
    "checkedAt": "2026-11-26"
+  },
+  "B0C2JSNMJW": {
+   "status": "ok",
+   "title": "Sunny Health & Fitness Power Stepper con Manillar y SunnyFit App | Full Body, Manillar Ajustable, Estructura Reforzada, 180 kg, Bandas, Bluetooth/SunnyFit, Altura Ajustable",
+   "image": "https://m.media-amazon.com/images/I/31VxRTzD0eL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0C3CZC4FC": {
+   "status": "ok",
+   "title": "Good Nite Esterilla de yoga plegable, antideslizante, portátil, plegable, ligera, para gimnasio, pilates, deportes, viajes, ejercicio, para mujeres y hombres, 183 x 61 x 0.6 cm, color negro",
+   "image": "https://m.media-amazon.com/images/I/31WVgOaOY3L._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0C3W86HJC": {
+   "status": "ok",
+   "title": "PUMA Mochila teamGOAL Backpack Core Unisex, Black | Todo lo esencial a mano del campo a la grada, correas acolchadas ajustables y bolsillos laterales de malla",
+   "image": "https://m.media-amazon.com/images/I/31kY1ROnOFL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0C59BYVTQ": {
+   "status": "ok",
+   "title": "Owala FreeSip botella de acero inoxidable con pajita, Dreamy Field, 710 ml | Botella térmica de acero inoxidable con pajita, boquilla 2 en 1 y tapa con botón y bloqueo. Mantiene el frío hasta 24 horas.",
+   "image": "https://m.media-amazon.com/images/I/21X1U65IYWL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0C5M2VGZX": {
+   "status": "ok",
+   "title": "Salomon Pulse Cinturón Unisexo, Trail Running Senderismo MTB, Ajuste ceñido, Almacenamiento Inteligente, Versatilidad al Aire Libre, Negro, S",
+   "image": "https://m.media-amazon.com/images/I/31mgE0GhleL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0C656PF47": {
+   "status": "ok",
+   "title": "Milageto Herramienta de estiramiento de anillo, herramienta de tamaño de anillo de boda, mandril de extensión de cambio de tamaño para anillos de tamaño 6 o superior",
+   "image": "https://m.media-amazon.com/images/I/31Z8PueL34L._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0C7SD13L7": {
+   "status": "ok",
+   "title": "Sunny Health & Fitness Smart Mini Stepper con Bandas y Altura | Tren Inferior Cardio en Casa, Totalmente Montado, Pantalla LCD, App SunnyFit, 100 kg Capacidad, Bandas de Resistencia",
+   "image": "https://m.media-amazon.com/images/I/415o7qF3RqL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
   },
   "B0C8342FMM": {
    "status": "ok",
@@ -1100,6 +2596,72 @@
    "merchant": "JOROTO Sport & Fitness",
    "checkedAt": "2026-11-26"
   },
+  "B0CBPX2NC1": {
+   "status": "ok",
+   "title": "Wessper botella agua 1 litro, Botellas cristal Motivadora - Violeta | botella de cristal para agua, Escala de Hidratación, Botellas de Vidrio Borosilicato con Funda de Silicona, sin BPA",
+   "image": "https://m.media-amazon.com/images/I/41OJ91FCXDL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0CCNV3BNX": {
+   "status": "ok",
+   "title": "Umbro Cojín de equilibrio, diámetro de 33 cm, para adultos y niños, color azul",
+   "image": "https://m.media-amazon.com/images/I/41-N2G-7ySL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0CDH41JZG": {
+   "status": "ok",
+   "title": "Kappa Bolsa de Deporte GRENNO, Azul Marino, M",
+   "image": "https://m.media-amazon.com/images/I/411DtjxIchL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0CG6T57ZW": {
+   "status": "ok",
+   "title": "Bulk Proteína de Guisante Aislada, Vainilla, 1 kg, 33 dosis | Polvo de proteína vegana",
+   "image": "https://m.media-amazon.com/images/I/31Jp8KCQ+cL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0CG9PHQBW": {
+   "status": "ok",
+   "title": "ZIPRO Banco de Abdominales Plegable 200 kg Respaldo Ajustable 5 Posiciones | Inclinación de 20-30 Grados, Bandas Elásticas, para Ejercicios de Core en Casa, Entrenamiento Diario en Hogar,",
+   "image": "https://m.media-amazon.com/images/I/414-19r1nYL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0CH2X6928": {
+   "status": "ok",
+   "title": "Uten Cuerda para Saltar, Combas Ajustable para Fitness 3M, Blanco-Gris | Cuerda de Saltar Profesional con Contador Digital, Longitud Ajustable, Mango Antideslizante, para Fitness, Entrenamiento",
+   "image": "https://m.media-amazon.com/images/I/41pGBbXbe5L._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
   "B0CH8DZGLQ": {
    "status": "ok",
    "title": "Sportstech Cyclette Professional SX200 - Marca alemana - Videos y aplicaciones, volante 22 kg, soporte para brazos, transmisión por correa, hasta 125 kg",
@@ -1109,6 +2671,17 @@
     "message": "No disponible."
    },
    "checkedAt": "2026-11-26"
+  },
+  "B0CHN4BDYF": {
+   "status": "ok",
+   "title": "Google Fitbit Charge 6 Pulsera de actividad con 3 meses de suscripción al servicio Google Health Premium incluidos, 7 días de batería, Google Wallet y Maps, Porcelana/Aluminio Plateado",
+   "image": "https://m.media-amazon.com/images/I/41K603LN9tL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK_SCARCE",
+    "message": "Sólo queda(n) 1 en stock."
+   },
+   "merchant": "Amazon Segunda mano",
+   "checkedAt": "2026-12-15"
   },
   "B0CJ39LHNX": {
    "status": "ok",
@@ -1120,6 +2693,17 @@
    },
    "merchant": "YOGATI",
    "checkedAt": "2026-11-26"
+  },
+  "B0CJ6N2SMD": {
+   "status": "ok",
+   "title": "PORTENTUM Comba Crossfit Ligera, con Mangos de Plástico Ergonómicos y Resistentes al Sudor, Comba de Saltar de Longitud Ajustable - Ideal para Fitness, Boxeo, Crossfit y otros Deportes - 2.8 metros",
+   "image": "https://m.media-amazon.com/images/I/41kOrqWy5KL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
   },
   "B0CJJNSM9V": {
    "status": "ok",
@@ -1134,7 +2718,18 @@
   },
   "B0CJM3NQK7": {
    "status": "no-accesible",
-   "checkedAt": "2026-11-26"
+   "checkedAt": "2026-12-15"
+  },
+  "B0CK4T44LC": {
+   "status": "ok",
+   "title": "Schildkröt Aro de Pilates 38 cm | Anillo de Entrenamiento con Revestimiento de Goma y Empuñaduras Acolchadas | Tonifica Brazos, Piernas y Abdomen | Unisex Adulto",
+   "image": "https://m.media-amazon.com/images/I/31elBwV-RaL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
   },
   "B0CK5VXLMJ": {
    "status": "ok",
@@ -1145,6 +2740,17 @@
     "message": "No disponible."
    },
    "checkedAt": "2026-11-26"
+  },
+  "B0CLPJP6FW": {
+   "status": "ok",
+   "title": "Everlast Elite Vendas de Boxeo (Negro) 4,55 m | Sparring, MMA, Kick Boxing, Muñeca y Nudillos, Sujeción y Fijación, Adultos",
+   "image": "https://m.media-amazon.com/images/I/41bpwz-24wL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
   },
   "B0CP9PS9DB": {
    "status": "ok",
@@ -1179,6 +2785,17 @@
    "merchant": "Amazon",
    "checkedAt": "2026-11-26"
   },
+  "B0CQPMJJL8": {
+   "status": "ok",
+   "title": "Venum Contender 1.5 XT Guantes de Boxeo - Negro/Oro - 14 Oz",
+   "image": "https://m.media-amazon.com/images/I/41VR5d1QBcL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
   "B0CRHPKR86": {
    "status": "ok",
    "title": "ManiBoom Mancuernas Ajustables 10kg 15kg 20kg 30kg 40kg 50kg - Kit de Pesas y Mancuernas 3 en 1 con Rosca de Seguridad, Barra Acolchada y Guía de Ejercicios - Gimnasio en Casa",
@@ -1201,6 +2818,50 @@
    "merchant": "Mobvoi Official Store",
    "checkedAt": "2026-11-26"
   },
+  "B0CRL4PKW3": {
+   "status": "ok",
+   "title": "Mobiclinic®, Rodillo de Masaje Muscular, Gomaespuma y Goma EVA, 14x33 cm, Pilates, Yoga, Estiramientos, Portátil, Uso Multifuncional, Foam Roller, 3 Niveles Intensidad, Fitroller (Rosa)",
+   "image": "https://m.media-amazon.com/images/I/31U9sgo4rjL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0CT2KZW31": {
+   "status": "ok",
+   "title": "VEVOR Caja Pliométrica 3 en 1 Altura Ajustable 76/60/50 cm Caja | De Salto Culturismo Fitness de Madera Antideslizante Carga de 204 kg",
+   "image": "https://m.media-amazon.com/images/I/414y5mSR7iL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK_SCARCE",
+    "message": "Sólo queda(n) 1 en stock."
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0CTHG4NJW": {
+   "status": "ok",
+   "title": "VEVOR Caja Pliométrica 445x445x305mm Plataforma Pliométrica Antideslizante | Carga 227kg Caja de Salto Entrenamiento de Fuerza Fitness para Entrenamiento Pliométrico Flexiones Sentadillas Gimnasio Hogar",
+   "image": "https://m.media-amazon.com/images/I/41-S4HxQzmL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0CTR171B7": {
+   "status": "ok",
+   "title": "Edifit, Bandas Elasticas Musculacion, Cintas con 3 Niveles de Resistencia, Fitness, Gomas Antideslizantes Gimnasio, Pack de 3, Gym, Crossfit, Pilates o Ejercio en Casa (Morado, Rosa y Verde)",
+   "image": "https://m.media-amazon.com/images/I/51zEfWltX0L._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
   "B0CVNM5375": {
    "status": "ok",
    "title": "smallrun Esterilla Yoga y Pilates NBR Antideslizante 10 mm, Bolsa con 2 Asas, Goma de Sujeción y Banda Elástica, 183x61 cm (Morado)",
@@ -1211,6 +2872,28 @@
    },
    "merchant": "SMALLRUN",
    "checkedAt": "2026-11-26"
+  },
+  "B0CX8B2V5M": {
+   "status": "ok",
+   "title": "Healthkeep Báscula de baño conectada Bluetooth, medidor de impedancia de alta precisión, con 13 análisis de composición corporal, aplicación, capacidad 180 kg/400 lb, 28 x 28 cm",
+   "image": "https://m.media-amazon.com/images/I/41jR2mvdwFL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0CY2888YP": {
+   "status": "ok",
+   "title": "GRIFEMA GA2001-1 Báscula de Baño Digital con Pantalla LCD 150kg Negro | Precisión 50g, Tecnología Step-On, Apagado Automático, Pilas Incluidas",
+   "image": "https://m.media-amazon.com/images/I/213j4NKt6FL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
   },
   "B0D1QCBPP7": {
    "status": "ok",
@@ -1223,6 +2906,50 @@
    "merchant": "Amazon",
    "checkedAt": "2026-11-26"
   },
+  "B0D41LSZJT": {
+   "status": "ok",
+   "title": "PUMA - teamGOAL Teambag M CE, Bolsas de Deporte Unisexo, PUMA Black-PUMA Silver, OSFA - 091592",
+   "image": "https://m.media-amazon.com/images/I/317v4+YBQQL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0D41N2KDV": {
+   "status": "ok",
+   "title": "PUMA - PUMA Fundamentals Outline Extra Small Sports Bag, Bolsas de Deporte Unisexo, PUMA Black, OSFA - 091728",
+   "image": "https://m.media-amazon.com/images/I/31yXxs-fQsL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0D7BTVZKM": {
+   "status": "ok",
+   "title": "Yaheetech Soporte para Barra de Pesas Soporte de Sentadillas Musculacion | Rack Barra Levantamiento, Ajustable Altura 123.5-178.5 cm, Carga Máxima 300 kg, para Gimnasio",
+   "image": "https://m.media-amazon.com/images/I/31iJsd0Is5L._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0DBVDZX8K": {
+   "status": "ok",
+   "title": "Anillos de gimnasia, equipo de anillos de gimnasia, anillos de gimnasia | Home - Anillos de gimnasia sin perforación para entrenamiento (amarillo)",
+   "image": "https://m.media-amazon.com/images/I/4101PmP7tBL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
   "B0DBY1JFVP": {
    "status": "ok",
    "title": "EIGFOH Mancuernas Ajustables 10KG (2 * 5KG), Gris | Impermeable, Ahorrar Espacio, Fácil de Ajustar, Ideales para Entrenamiento Gimnasio en Casa",
@@ -1233,6 +2960,17 @@
    },
    "merchant": "ECOMER FIT TECH",
    "checkedAt": "2026-11-26"
+  },
+  "B0DCT1PYCM": {
+   "status": "ok",
+   "title": "PORTENTUM Comba Crossfit con Mangos de Espuma Ergonómicos, Comba de Saltar de Longitud Ajustable y Rodamientos Rápidos - Ideal para Fitness, Entrenamiento por Intervalos y Crossfit - 2.8 Metros",
+   "image": "https://m.media-amazon.com/images/I/41YxEGhCr7L._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
   },
   "B0DD7KJXG3": {
    "status": "ok",
@@ -1245,6 +2983,17 @@
    "merchant": "Quickzy Marwa",
    "checkedAt": "2026-11-26"
   },
+  "B0DF7BDYRY": {
+   "status": "ok",
+   "title": "ZCMHAXJ Minitrampolí­n plegable, trampolí­n rebotador de 40 pulgadas o 48 pulgadas para adultos y niños, equipo de entrenamiento de fitness para interiores con capacidad de 440 libras",
+   "image": "https://m.media-amazon.com/images/I/41ntBTHOUJL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
   "B0DGWX5YPJ": {
    "status": "ok",
    "title": "Cinta de Correr Plegable Andar - Caminadora Electrica para Casa con Pantalla LCD Treadmill for Home 3 en 1 Walking Pad Compact Portable Under Desk Running para el hogar y la Oficina Sliders de Fitness",
@@ -1255,6 +3004,39 @@
    },
    "merchant": "Yiwu Hongzhi E-Commerce Co., Ltd",
    "checkedAt": "2026-11-26"
+  },
+  "B0DH8HYL4K": {
+   "status": "ok",
+   "title": "PORTENTUM Riñonera Running Deportiva - Cinturon Running Mujer y Hombre - Porta Movil Running (Cualquier Smartphone) - Walking",
+   "image": "https://m.media-amazon.com/images/I/318o0AEH37L._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0DHGFCX7X": {
+   "status": "ok",
+   "title": "Pelota de ejercicio, pelotas de equilibrio para gimnasio, yoga, embarazo y estabilidad, pelota suiza antiestallido con bomba rápida, accesorios de fitness (negro, 65 cm)",
+   "image": "https://m.media-amazon.com/images/I/41QSPyW6orL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0DHKSQ2G7": {
+   "status": "ok",
+   "title": "Mobiclinic® fitness, Banco de musculación multifuncional, Pressfit, Ajustable, Plegable, Acero, Soporta hasta 250 kg, Soporte para barras, Ideal ejercicios fuerza en casa",
+   "image": "https://m.media-amazon.com/images/I/315iYtTLRFL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
   },
   "B0DHXHPTRP": {
    "status": "ok",
@@ -1278,6 +3060,39 @@
    "merchant": "fitnessdigital.",
    "checkedAt": "2026-11-26"
   },
+  "B0DJ94CFKL": {
+   "status": "ok",
+   "title": "Yaheetech Juego de Mancuernas Barra de Pesas 30kg con Barra Curl W de 120cm | Agarre Antideslizante,con Disco de 2,5kg/5kg,Entrenamiento Brazos/hombros/espalda/cuerpo completo en Casa/Gimnasio etc",
+   "image": "https://m.media-amazon.com/images/I/4176FMj+ErL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0DJDHF39R": {
+   "status": "ok",
+   "title": "PUMA Bolsa de deporte FUNDAMENTAL Extra Small Unisex, Dark Olive | Todo en su sitio para ir al gimnasio, con 21 l de capacidad y correa ajustable",
+   "image": "https://m.media-amazon.com/images/I/41svxIMGDmL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0DKFHJQZS": {
+   "status": "ok",
+   "title": "Legami - Cuerda inalámbrica para saltar, contador digital de saltos, cuerda ajustable incluida, tema panda, 2,6 x 15,5 cm",
+   "image": "https://m.media-amazon.com/images/I/31e5nSO8t9L._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
   "B0DL3LP6Q5": {
    "status": "ok",
    "title": "HxG. Esterillas de Yoga Pilates Fitness para gimnasio en casa antideslizante, alfombra suave y cómoda para hacer ejercicio (Negro NBR)",
@@ -1288,6 +3103,17 @@
    },
    "merchant": "JOWY ORIGINALS",
    "checkedAt": "2026-11-26"
+  },
+  "B0DMDG9CC3": {
+   "status": "ok",
+   "title": "Amazon Basics Set de mancuernas hexagonales con recubrimiento de goma, 5 kg, Negro",
+   "image": "https://m.media-amazon.com/images/I/31kJd8r9MkL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
   },
   "B0DMDNLJH9": {
    "status": "ok",
@@ -1310,6 +3136,50 @@
    },
    "merchant": "Amazon",
    "checkedAt": "2026-11-26"
+  },
+  "B0DMSPJPNP": {
+   "status": "ok",
+   "title": "Amazon Basics Barra Olímpica Curvada de 5,1cm, 119,4cm, Cromada",
+   "image": "https://m.media-amazon.com/images/I/11yDIZwE-rL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0DN5JJ1RC": {
+   "status": "ok",
+   "title": "Amazon Basics Minipelota de Pilates de 22,9 cm, Pelota de Ejercicio antiexplosión para Yoga, Entrenamiento del Tronco, Color Aguamarina",
+   "image": "https://m.media-amazon.com/images/I/31MK44YiRRL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0DN5SCYYC": {
+   "status": "ok",
+   "title": "Amazon Basics - Pelota para Ejercicios de Yoga, 58-66 cm de diámetro, Color Negro",
+   "image": "https://m.media-amazon.com/images/I/31XDF0ujhwL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0DN5X8TZX": {
+   "status": "ok",
+   "title": "Amazon Basics Esterilla de yoga extragruesa de 2.5 cm con correa de transporte, Negro",
+   "image": "https://m.media-amazon.com/images/I/317UxP-oLBL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
   },
   "B0DNHRW9CR": {
    "status": "ok",
@@ -1344,6 +3214,116 @@
    "merchant": "Amazon",
    "checkedAt": "2026-11-26"
   },
+  "B0DNSG9NYZ": {
+   "status": "ok",
+   "title": "Amazon Basics Disco de pesas con agarre de 2,54cm, 4 x 2,5kg",
+   "image": "https://m.media-amazon.com/images/I/410p-YMwdcL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0DNSGH9QR": {
+   "status": "ok",
+   "title": "Amazon Basics - Juego de 1 disco de pesas con agarre de 2,5 cm, pesas de 10 kg, carbón",
+   "image": "https://m.media-amazon.com/images/I/51tueympMML._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0DNSNM17F": {
+   "status": "ok",
+   "title": "Amazon Basics - Chaleco con lastre con rayas reflectantes, no ajustable, 5,4 kg, Negro",
+   "image": "https://m.media-amazon.com/images/I/41GVZqt28IL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0DPHXXW29": {
+   "status": "ok",
+   "title": "Amazon Basics - Prensa de banco de pesas ajustable para entrenamiento, plegable, para gimnasio en casa, Negro, 135 x 38 x 116 cm",
+   "image": "https://m.media-amazon.com/images/I/31BKx0bdSPL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0DPND8BY5": {
+   "status": "ok",
+   "title": "Sistema Square Botella agua 1 Litro | Hermética Botella agua niña | Piedra azul turquesa | 1 unidad",
+   "image": "https://m.media-amazon.com/images/I/31OOeM2TbZL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0DPQ6SBQ3": {
+   "status": "ok",
+   "title": "Yaheetech Pesa Rusa Hormigón 20 KG Kettlebell con Mango Ergonómico en Casa | Materiales Resistentes,para entrenar todo el cuerpo,Ergonómica y Antideslizante,Ejercicios de Musculación/Culturismo/Fitness",
+   "image": "https://m.media-amazon.com/images/I/41SVTHv2z+L._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK_SCARCE",
+    "message": "Sólo queda(n) 4 en stock."
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0DPQJ82MS": {
+   "status": "ok",
+   "title": "Amazon Basics - Balones medicinales para Ejercicio, 8 kg, Negro",
+   "image": "https://m.media-amazon.com/images/I/31CGAkv03VL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0DQ8WLKCR": {
+   "status": "ok",
+   "title": "Mobiclinic®, Chaleco lastrado, 10kg, De peso, Ajustable, Resistente, Tela oxford 600d, Incluido, Bandas reflectantes, Transpirable, Con pesas para entrenamiento fitness, Iron10",
+   "image": "https://m.media-amazon.com/images/I/41FLkU5IANL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0DQ9KDKT2": {
+   "status": "ok",
+   "title": "Garmin HRM-200, Monitor de frecuencia Cardiaca, Resistente al Agua, Correa Lavable a máquina, Correa Ajustable para garantizar un Ajuste Ideal, hasta 1 año de batería, Talla M-XL",
+   "image": "https://m.media-amazon.com/images/I/31SwwLqIhbL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0DQD1XL44": {
+   "status": "ok",
+   "title": "Mobiclinic®, Chaleco lastrado, De peso, Ajustable, Resistente, Tela oxford 600d, Incluido, Bandas reflectantes, Transpirable, Con pesas para entrenamiento fitness, Iron20",
+   "image": "https://m.media-amazon.com/images/I/41FLkU5IANL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
   "B0DQK1KB18": {
    "status": "ok",
    "title": "Mancuernas con mancuernas para hombre, equipo de Fitness para el hogar, combinación de peso ajustable, par de recubiertas de goma (10, Kilogramos)",
@@ -1354,6 +3334,17 @@
    },
    "merchant": "Mi Ko Mi Ka",
    "checkedAt": "2026-11-26"
+  },
+  "B0DRPP7XB6": {
+   "status": "ok",
+   "title": "THAILE Esterilla para cinta de correr, 140 x 60 cm, alfombrilla protectora | PVC de alta densidad, aislamiento acústico, absorción de impactos, plegable, antideslizante",
+   "image": "https://m.media-amazon.com/images/I/51EDDgADDWL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
   },
   "B0DS5VY269": {
    "status": "ok",
@@ -1385,6 +3376,50 @@
    },
    "checkedAt": "2026-11-26"
   },
+  "B0DSVQDMHH": {
+   "status": "ok",
+   "title": "Amazon Basics - Caja pilométrica de salto para gimnasio en casa, 40.6 x 35.5 x 30.5 cm",
+   "image": "https://m.media-amazon.com/images/I/315hP6m1lbL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0DTHRBPJV": {
+   "status": "ok",
+   "title": "HUAWEI FreeArc Auriculares Open-Ear Inalámbricos Bluetooth, Negro | Resistencia al Agua IP57, Autonomía de 28 Horas, Auriculares Deportivos Compatible con iOS, Android y Windows",
+   "image": "https://m.media-amazon.com/images/I/31ClNhesLML._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0DTPLSRLX": {
+   "status": "ok",
+   "title": "Mobiclinic®, Banco de Musculación, con Cintas de Resistencia, Plegable | Ajustable en 8 Posiciones, Multifunción, Press de Banca, Entrenamiento completo, Gimnasio en Casa, Planefit",
+   "image": "https://m.media-amazon.com/images/I/41cXPH7om5L._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0DTT9M5ZV": {
+   "status": "ok",
+   "title": "VEVOR Banco de Hiperextensión con Silla Romana | Máquina de Extensión Ajustable y Plegable de 113 kg, Equipo de Ejercicio Multifunción para Glúteos, Isquiotibiales",
+   "image": "https://m.media-amazon.com/images/I/319IUFv9KSL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
   "B0DTYFYZ21": {
    "status": "ok",
    "title": "MERACH Bicicleta Estática en Casa, Bicicleta Spinning con Monitor LED, Transmisión Silenciosa por Cinturón y Cómodo Cojín de Asiento, App Propia, Capacidad de 136 kg, Entrenamiento Aeróbico",
@@ -1395,6 +3430,17 @@
    },
    "merchant": "MERACH Direct EU",
    "checkedAt": "2026-11-26"
+  },
+  "B0DXQC5KY3": {
+   "status": "ok",
+   "title": "TREXO Rueda de yoga de corcho natural con un diámetro de 26 cm y una anchura de 13 cm en color marrón de corcho 100% ecológico, perfecta para estirar, cómoda gracias al acolchado de espuma, rueda de",
+   "image": "https://m.media-amazon.com/images/I/410WMELmo8L._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
   },
   "B0DZ1SKZGJ": {
    "status": "ok",
@@ -1418,6 +3464,39 @@
    "merchant": "MERACH Direct EU",
    "checkedAt": "2026-11-26"
   },
+  "B0F2GZLKGN": {
+   "status": "ok",
+   "title": "VEVOR Reformer de Pilates Plegable, Máquina de Pilates, 208 x 56 x 72,5 cm | para Gimnasio en Casa, Carga de 181,4 kg, Doble Resistencia, Resorte y Cuerda, Reformador para Avanzados y Principiantes",
+   "image": "https://m.media-amazon.com/images/I/31D+voJoREL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0F2SH7WKL": {
+   "status": "ok",
+   "title": "Amazon Basics Botella de Agua Aislante de Acero Inoxidable, 568ml, Libre de BPA, Marfil",
+   "image": "https://m.media-amazon.com/images/I/21du6zulcEL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0F2SJJDQQ": {
+   "status": "ok",
+   "title": "Amazon Basics Botella de Agua Aislante de Acero Inoxidable, 568ml, Libre de BPA, Gris Lino",
+   "image": "https://m.media-amazon.com/images/I/21v5BSsKSWL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
   "B0F3T7Y569": {
    "status": "ok",
    "title": "VANNECT Bicicleta Estatica Plegable con 16 Niveles de Resistencia, Monitor LCD y Medición de Pulso Manual, Soporte Plano, Ahorro de Espaci, Estática Silenciosa Magnética Bicicleta Estatica para Casa",
@@ -1427,6 +3506,17 @@
     "message": "No disponible."
    },
    "checkedAt": "2026-11-26"
+  },
+  "B0F4DJHMYN": {
+   "status": "ok",
+   "title": "HoneyHolly Botella Agua 500ml, Reutilizable, Botella de Agua, Prueba de Fugas, Cantimplora Gimnasio, Marcador de Tiempo Deportiva, Cantimplora para Fitness Oficina Escuela Yoga",
+   "image": "https://m.media-amazon.com/images/I/41tUVELz6uL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
   },
   "B0F4FSBRZ7": {
    "status": "ok",
@@ -1450,6 +3540,50 @@
    "merchant": "MERACH Direct EU",
    "checkedAt": "2026-11-26"
   },
+  "B0F552ZSG1": {
+   "status": "ok",
+   "title": "Whey Protein | Proteína en Polvo con Colágeno, Magnesio y Aminoácidos | Aumenta la masa muscular | Apoya el desarrollo y la recuperación muscular | Proteína fácil de digerir | Sabor Caramelo 1kg",
+   "image": "https://m.media-amazon.com/images/I/31RUuXFhXOL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0F5LZHH2G": {
+   "status": "ok",
+   "title": "Botella Agua, 1 litro Libre de BPA, Botella Agua Gimnasio, Con Marca de Tiempo, Botellas de Agua, Diseño de Cerradura a Prueba de Fugas, Botellas de Agua Para Niños para Deportes - Azul Marino",
+   "image": "https://m.media-amazon.com/images/I/41kCDpvVVeL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0F73GBRYR": {
+   "status": "ok",
+   "title": "VEVOR Pesa Rusa Ajustable, 7 Niveles de Peso: 2, 5, 8, 11, 14, 17, 20 kg | Aluminio Fundido a Presión y Material ABS, para Entrenamiento de Fuerza de Agarre, Color Negro",
+   "image": "https://m.media-amazon.com/images/I/41eyCX589EL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0F7RVCQGP": {
+   "status": "ok",
+   "title": "small foot Anillas Gimnasia hacia el Cielo, Cuerdas plástico Ajustables, Ext. INT. máx 100kg máx., +3 años, 12702",
+   "image": "https://m.media-amazon.com/images/I/211FVozWIpL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
   "B0F9F9T5ZV": {
    "status": "ok",
    "title": "2026 Versión Toputure Bicicleta Estatica con Pulsómetro y APP, Bici Estatica Profesional Ultra Silenciosa y Estable, Asiento Cómodo, Soporte para Tableta y Portabotellas, Volante 15 KG, MAX 160KG",
@@ -1460,6 +3594,61 @@
    },
    "merchant": "FloatYU",
    "checkedAt": "2026-11-26"
+  },
+  "B0FB3D96TC": {
+   "status": "ok",
+   "title": "Mobiclinic®, Mancuernas Ajustables 20 Kg, 4 en 1, Juego de Pesas, Mancuernas, Kettlebells y Soporte para Flexiones, Barra de Conexión, Agarre Antideslizante, Mobimax, Gimnasio en Casa, Fitness",
+   "image": "https://m.media-amazon.com/images/I/41bjLrqW-lL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0FBHM7XF9": {
+   "status": "ok",
+   "title": "PHILIPS TAQ2000WT Auriculares Open Ear Tipo Piercing Bluetooth multipunto True Wireless - 28 Horas de reproducción, Estuche de Bolsillo, Llamadas claras, desplazamientos y Entrenamientos - Blanco",
+   "image": "https://m.media-amazon.com/images/I/21uZn8Q7ODL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0FBMG1QT2": {
+   "status": "ok",
+   "title": "Stanley 1913 Flip Straw Botella Agua con Pajita 0.89L - Rose Quartz | Conserva el Frío 12 Horas - Termo Agua Fria - Acero Inoxidable - Sin BPA - Fácil de llevar - Apta Para Lavavajillas",
+   "image": "https://m.media-amazon.com/images/I/21dLOfIq1cL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0FC6NXDWG": {
+   "status": "ok",
+   "title": "Motswedi Botella Termica Agua Acero Inoxidable, 500 ml Libre de BPA, 2 Tapas Incluidas (Con Pajita), 304 Acero Inoxidable, Botellas para Escuela, Yoga, Montañismo - Negro",
+   "image": "https://m.media-amazon.com/images/I/41W05x8kxwL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0FCS7SXZY": {
+   "status": "ok",
+   "title": "KollyKolla Botellas de Agua 500ml, Cantimplora Motivadora con pajita, A Prueba de Fugas, Botella Agua con Marcador de Tiempo, Cantimplora para Adulto, Gimnasio, Bicicleta",
+   "image": "https://m.media-amazon.com/images/I/41NapW+PXCL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
   },
   "B0FDQCT5XB": {
    "status": "ok",
@@ -1472,6 +3661,28 @@
    "merchant": "fitnessdigital.",
    "checkedAt": "2026-11-26"
   },
+  "B0FDWRCLWF": {
+   "status": "ok",
+   "title": "Grsta Botella Agua Acero Inoxidable, Botella Termica 500ml, A Prueba de Fugas, Cantimplora con Pajita, Mantiene 24H Frio/12H Calor, Cantimplora para la Oficina, Cámping, Yoga, Deportes, Viajar, Gym",
+   "image": "https://m.media-amazon.com/images/I/41FO1jIU84L._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0FG2SM3P4": {
+   "status": "ok",
+   "title": "JBL Sense Lite, Auriculares Inalámbricos Abiertos True Wireless, Negro | Bluetooth 5.4, Diseño de Gancho para Oreja, Conducción Aérea, JBL OpenSound, 32h de Autonomía, Resistencia al Agua/Polvo IP57",
+   "image": "https://m.media-amazon.com/images/I/3134jzmuyqL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
   "B0FH62WGPL": {
    "status": "ok",
    "title": "Bicicleta Elíptica para Casa, Compacta y Soporta 180 KG, Ideal para Pisos | Zancada suave de 40 cm que protege tus articulaciones. Ultrasilenciosa con 16 niveles de resistencia. Ahorra espacio total.",
@@ -1482,6 +3693,105 @@
    },
    "merchant": "NICEDAY FITNESS",
    "checkedAt": "2026-11-26"
+  },
+  "B0FH6WCSSP": {
+   "status": "ok",
+   "title": "Leone 1947 Casco Black Edition Negro/M Negro/M - CS435",
+   "image": "https://m.media-amazon.com/images/I/41y6VGnIdML._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0FJLQQXC4": {
+   "status": "ok",
+   "title": "Mobiclinic®, Máquina de Steps, Regulable en Altura, Monitor LCD, Intensidad Ajustable, Pedales Antideslizantes, Stepper, Máquina Paso a Paso, Compacta, Ejercicio en Casa, Step-Pro",
+   "image": "https://m.media-amazon.com/images/I/41-Xad3wR8L._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0FKBWC9GD": {
+   "status": "ok",
+   "title": "Cecotec Cinta Métrica Digital con Bluetooth, Pantalla LED y APP Surface Precision Body. Monitorea tus Medidas Corporales, Sincroniza Fácilmente con tu Smartphone, Función de Personalización",
+   "image": "https://m.media-amazon.com/images/I/31k+MRMxK0L._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0FLDPB8PF": {
+   "status": "ok",
+   "title": "Rowenta Báscula de baño Premiss 2.0, pantalla LCD fácil de leer, capacidad de 160 kg, color negro, BS1800V0",
+   "image": "https://m.media-amazon.com/images/I/31eULNieGCL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK_SCARCE",
+    "message": "Sólo queda(n) 3 en stock (hay más unidades en camino)."
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0FLDYTXH2": {
+   "status": "ok",
+   "title": "Cecotec Báscula de Baño Inteligente con App Surface Precision Smart. Bluetooth y 24 Parámetros, Tamaño 30x30cm, 4 Sensores, Capacidad Máxima 180kg, Funciona con Pilas",
+   "image": "https://m.media-amazon.com/images/I/31VPGSFCKUL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0FMF8N152": {
+   "status": "ok",
+   "title": "VEVOR Barra Hexagonal, Carga 240 kg, Barras para Encogimientos de Hombros | Equipo de Levantamiento de Pesas y Entrenamiento de Fuerza, para Gimnasio en Casa a Sentadillas, 1430 x 725 x 365 mm, Negro",
+   "image": "https://m.media-amazon.com/images/I/41Jt5tyUZnL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0FNKSYSYX": {
+   "status": "ok",
+   "title": "PORTENTUM Mini Stepper Fitness casa con Bandas de Resistencia y Pantalla LCD 5 Funciones — Máquina Steps 3-en-1 para piernas, glúteos y Brazos — Potencia Regulable — Compacto y fácil de Guardar",
+   "image": "https://m.media-amazon.com/images/I/51SC0rcl-5L._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0FNKT3LC1": {
+   "status": "ok",
+   "title": "PORTENTUM Pedales estaticos Personas Mayores Pantalla LCD 6 Funciones – Pedaleador Brazos y piernas Compacto con Resistencia Ajustable y asa de Transporte – Diseño portátil para Ejercicio en casa",
+   "image": "https://m.media-amazon.com/images/I/41U+UdawBOL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0FP5BCCRL": {
+   "status": "ok",
+   "title": "PORTENTUM Gomas elasticas musculacion Set de 11 – Bandas de Resistencia 5 Niveles Intensidad – Asas, Anclaje Puerta, Fundas y Bolsa – Gimnasio en casa Hombres y Mujeres – Fuerza Fitness Crossfit Yoga",
+   "image": "https://m.media-amazon.com/images/I/51FQNTJA-iL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
   },
   "B0FP5CCR66": {
    "status": "ok",
@@ -1505,6 +3815,50 @@
    "merchant": "Amazon",
    "checkedAt": "2026-11-26"
   },
+  "B0FPR1BJ38": {
+   "status": "ok",
+   "title": "Rowenta Classic 2.0, báscula de baño, lectura fácil, BS1903 | Gran capacidad, Encendido y apagado automáticos, Diseño ultrafino que ocupa poco espacio, Color: Eucalipto",
+   "image": "https://m.media-amazon.com/images/I/31P+nUHW8rL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0FRFVLKGQ": {
+   "status": "ok",
+   "title": "Stanley 1913 Wellspring Bottle 0.7L - Black 2.0 | 12 Horas Fría - 40 Hours Helada - Sin BPA Botella Agua Acero Inoxidable - Apta Para Lavavajillas - Aislamiento Al Vacío",
+   "image": "https://m.media-amazon.com/images/I/2127+FylQ5L._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0FRT2SGDL": {
+   "status": "ok",
+   "title": "JBL Endurance Run 3, Auriculares Deportivos Inalámbricos, Negro/Gris | Bluetooth 5.4, 25 Horas de Autonomía, Tecnología FlipHook y TwistLock, Resistencia al Agua IP65, Micrófono y Mando",
+   "image": "https://m.media-amazon.com/images/I/21xLJUiJh5L._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0FSSC1LRM": {
+   "status": "ok",
+   "title": "JBL Endurance Pace Auriculares Deportivos Open-Ear, Negro/Gris | Bluetooth, 10H de Autonomía, Banda para el Cuello con Memoria, Protección IP68 contra Agua y Polvo, Tecnología JBL OpenSound",
+   "image": "https://m.media-amazon.com/images/I/314wlRcBwYL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
   "B0FX9TTMFH": {
    "status": "ok",
    "title": "2026 Toputure Bicicleta Estática Plegable 5 en 1 con APP, Bici Estática con Respaldo, Pulsómetro, LCD y 16 Niveles de Resistencia para Casa, Base Ancha y Estable, Bandas de Resistencia, Máx140KG",
@@ -1515,6 +3869,28 @@
    },
    "merchant": "FloatYU",
    "checkedAt": "2026-11-26"
+  },
+  "B0FXGBGLFB": {
+   "status": "ok",
+   "title": "AiQInu Bolsa Deporte Hombre Mujer, 35L Mochila Gimnasio Grande con Bolsillo Zapatos, 3 en 1 Bolsa Gimnasio Impermeable, Gym Bag Diseño Multibolsillo para Fitness, Fin de Semana",
+   "image": "https://m.media-amazon.com/images/I/41Jnth+TmcL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0G1ZGK7MV": {
+   "status": "ok",
+   "title": "Amazfit Active MAX Reloj Inteligente 48mm, Batería 25 Días, NFC, GPS, Mapas | Pantalla AMOLED 1.5\",170+ Deportes, Resistente al Agua, Ritmo Cardíaco y Sueño, Smartwatch para Android iPhone",
+   "image": "https://m.media-amazon.com/images/I/41FV2R4zRHL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
   },
   "B0G264VB8V": {
    "status": "ok",
@@ -1527,6 +3903,17 @@
    "merchant": "TaniMarc",
    "checkedAt": "2026-11-26"
   },
+  "B0G4R115ZM": {
+   "status": "ok",
+   "title": "Intenson Proteína Vegana en Polvo, Chocolate, 900 g | Vegan Protein, 21 g de Proteína por Porción, 30 Porciones, Guisante y Cáñamo, 100% Vegetal, Sin Lactosa, Sin Azúcar",
+   "image": "https://m.media-amazon.com/images/I/31IwiLdHp4L._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
   "B0G8DHGSWL": {
    "status": "ok",
    "title": "WalkingPad Z1 Cinta de Correr Plegable Walking Pad 121×40cm para Casa 6KM/H | Walking Pad Cinta de Andar 1-6 KM/H con Mando a Distancia y Display LED",
@@ -1538,6 +3925,28 @@
    "merchant": "WalkingPad Official Store",
    "checkedAt": "2026-11-26"
   },
+  "B0GD546SF3": {
+   "status": "ok",
+   "title": "Posture Báscula de Baño Inteligente de Impedancia 8 Electrodos, Pantalla a Color, 28 Parámetros de Composición Corporal con Masa Muscular y Grasa Corporal, Plataforma Amplia, App Bluetooth, 180 kg",
+   "image": "https://m.media-amazon.com/images/I/41zQF7HbDcL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0GFCF3VXV": {
+   "status": "ok",
+   "title": "Venum Guantes de Boxeo Contender 1.5 XT 3D - Rosa Viejo - 14-Ounce",
+   "image": "https://m.media-amazon.com/images/I/41EQXlxU6RL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
   "B0GGGPQ9KR": {
    "status": "ok",
    "title": "TOPUTURE 12% Inclinación Cinta de Correr Plegable, 6 en 1 Cinta de Correr Electrica, Frecuencia Cardíaca, Dual Pantalla,16KM/H Under Desk Walking Pad, Bocina Bluetooth, App",
@@ -1548,6 +3957,28 @@
    },
    "merchant": "Lisnowy",
    "checkedAt": "2026-11-26"
+  },
+  "B0GGHLQZ36": {
+   "status": "ok",
+   "title": "JAPORIA Botella Térmica 1L, Termo Grande con Pajita, a Prueba de Fugas, Ligera, para Camping, Trekking, Montaña, Aventura",
+   "image": "https://m.media-amazon.com/images/I/4106hsJ+LZL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0GHCXHW9K": {
+   "status": "ok",
+   "title": "VEVOR Esterilla Puzzle 12 Piezas 610 x 610 x 10 mm Suelo Gimnasio de Goma | EVA, Colchoneta de Ejercicios Alta Densidad con Puntos Grises Antiruido Antigolpe Antideslizante para Equipo Pesado, Casa",
+   "image": "https://m.media-amazon.com/images/I/51xXxRBr2gL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
   },
   "B0GHY153V3": {
    "status": "ok",
@@ -1593,6 +4024,61 @@
    "merchant": "FloatYU",
    "checkedAt": "2026-11-26"
   },
+  "B0GK16MWBP": {
+   "status": "ok",
+   "title": "Cecotec Máquina de Remo Hidráulica Drumfit Rower CompactROW. 12 Niveles de Resistencia, Peso hasta 110kg, Fortalece Brazos, Espalda y Mejora la Resistencia Cardiovascular",
+   "image": "https://m.media-amazon.com/images/I/31YfgYu2-xL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0GKG7WSVS": {
+   "status": "ok",
+   "title": "Silla romana de hiperextensión resistente: 5 niveles ajustables en línea, entrenamientos de espalda/baja/glúteos, capacidad de 330 libras, equipo de gimnasio en casa (versión simplificada)",
+   "image": "https://m.media-amazon.com/images/I/417OhL01MUL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0GL7V8G4Q": {
+   "status": "ok",
+   "title": "Rowenta Body Up 2.0, Báscula Inteligente de Baño, 7 Indicadores Corporales, 8 Perfiles de Usuario, Alta Precisión y Capacidad de hasta 180 kg, Pantalla LED, BR2600V0",
+   "image": "https://m.media-amazon.com/images/I/31pYH5kuhYL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0GR4J46V6": {
+   "status": "ok",
+   "title": "Motswedi Botella Agua 1l, Con Paja, Botella Agua Gimnasio, A Prueba de Fugas, Cantimplora, con Marcador de Tiempo, Cantimplora Deporte, para Oficina, Camping, Viajes, Bicicleta - Azul&Violeta",
+   "image": "https://m.media-amazon.com/images/I/513z+75moML._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0GT17132Z": {
+   "status": "ok",
+   "title": "PORTENTUM Pedales estaticos Personas Mayores con Base Mejorada y Esterilla Antideslizante – Plegable con Pantalla LCD – Pedaleador Brazos y piernas con Resistencia Ajustable para Ejercicio en casa",
+   "image": "https://m.media-amazon.com/images/I/41Yp43KEDAL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
   "B0GT9B61X4": {
    "status": "ok",
    "title": "Hometro Cinta de Correr Plegable,Cinta de Andar Plegable con Inclinación 7% | Motor Silencioso 3.0 CV, Velocidad hasta 12 KM/H, Pantalla Dual, Soporta hasta 120kg, para Hogar/Oficina",
@@ -1615,6 +4101,72 @@
    "merchant": "Spanish Aosom, S.L. (EU)",
    "checkedAt": "2026-11-26"
   },
+  "B0GTQ72VR1": {
+   "status": "ok",
+   "title": "Motswedi Botella agua 1 litro, con Pajita, Cantimplora, a Prueba de Fugas, Botellas Agua Deporte, Incluye 6 Pajita, 1 Cepillo de Paja, Botella Gimnasio para Senderismo, Rosa claro & Rojo rosa.",
+   "image": "https://m.media-amazon.com/images/I/41coXa9TaBL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0GV4XJ5WD": {
+   "status": "ok",
+   "title": "Beurer MG 97 PowerReload pistola de masaje con 5 cabezales, silenciosa | masaje de puntos gatillo para relajación y regeneración, potente dispositivo de masaje muscular, 5 niveles de intensidad",
+   "image": "https://m.media-amazon.com/images/I/413FaeP9UzL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0GVT4W9WG": {
+   "status": "ok",
+   "title": "GRIFEMA GA5006-3, Set de 2 Mancuernas de 3 kg, Morado | Antideslizantes, Núcleo de Hierro y Recubrimiento de Neopreno – Antirrodadura, Ergonómicas",
+   "image": "https://m.media-amazon.com/images/I/31TPWE5qDuL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0GXKCV7KZ": {
+   "status": "ok",
+   "title": "Shaker de Proteinas 600ml con Compartimentos Sport Live de Drasanvi Gym | Con Rejilla Antigrumos y Bola Mezcladora, Libre de BPA, Antigoteo, Ideal para Llevar al Gimnasio, Shaker Proteina Whey",
+   "image": "https://m.media-amazon.com/images/I/31zGXeXLOWL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0GY4VZFCJ": {
+   "status": "ok",
+   "title": "Grupo Erik Botella agua acero inoxidable Flores - Botella termica 500ml | Termo agua con asa negra para gimnasio u oficina, Water bottle doble pared frío/calor, Regalo mujer, Regalo original mujer",
+   "image": "https://m.media-amazon.com/images/I/41gYnVFc6YL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0GYD7JD2J": {
+   "status": "ok",
+   "title": "VEVOR Chaleco Lastrado de 11,46 kg, Chaleco de Entrenamiento con Peso | Con Arena de Hierro, Hebilla Ajustable, Tira Reflectante para Entrenamiento de Fuerza, Correr, Fitness, Desarrollo Muscular",
+   "image": "https://m.media-amazon.com/images/I/41OF-4MRvUL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
   "B0H2HHKF7G": {
    "status": "ok",
    "title": "Neezee Cinta de Correr 20% Inclinación,1-18 km/h,6.0 CV,Carga 150 kg | Cinta de Correr Plegable con Pantalla LED,Sensor Pulso,App-Compatible,36 Programas,Soporte tablet,para Casa y Oficina",
@@ -1625,6 +4177,17 @@
    },
    "merchant": "BAISHATU",
    "checkedAt": "2026-11-26"
+  },
+  "B0H2ZD5DLC": {
+   "status": "ok",
+   "title": "Pilates Reformer Board – Tabla de pilates para casa, kit de pilates + desafío 28J de regalo",
+   "image": "https://m.media-amazon.com/images/I/41YysztzaXL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
   },
   "B0H6FCLGX3": {
    "status": "ok",
@@ -1650,7 +4213,7 @@
   },
   "B0H71BHPLW": {
    "status": "no-accesible",
-   "checkedAt": "2026-11-26"
+   "checkedAt": "2026-12-15"
   },
   "B0H87SKKFV": {
    "status": "ok",
@@ -1663,6 +4226,17 @@
    "merchant": "MERACH Direct EU",
    "checkedAt": "2026-11-26"
   },
+  "B0H93Y497R": {
+   "status": "ok",
+   "title": "Garmin CIRQA, Banda Inteligente para Actividad y Bienestar, L/XL, Negro | Control de la salud 24/7, Funciones avanzadas de bienestar, Detección automática de actividades, Hasta 10 días de autonomía",
+   "image": "https://m.media-amazon.com/images/I/41-YijPBmoL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
   "B0H9QYR49N": {
    "status": "ok",
    "title": "CURSOR Cinta de Correr Plegable con Inclinación,1-10KM/H | Caminadora Electrica Para Casa Equipado con Motor Silencioso 3,0 HP y Pantalla LED,130CM Manillar Extendido,Máxima 159 kg",
@@ -1673,6 +4247,171 @@
    },
    "merchant": "CURSOR EU",
    "checkedAt": "2026-11-26"
+  },
+  "B0HCP489NV": {
+   "status": "ok",
+   "title": "Relaxdays Kettlebell ajustable hasta 20 kg, ABS/nylon/aleación de aluminio | negro, agarre ergonómico, 36x26x26 cm",
+   "image": "https://m.media-amazon.com/images/I/412bnHxVSpL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0HCP9TZDS": {
+   "status": "ok",
+   "title": "Bulk Pure Whey Protein+, Vainilla, 900g | 24 g de proteína, Mezcla de proteína de suero, leche y colágeno, Sin azúcares añadidos, Mezcla fácil",
+   "image": "https://m.media-amazon.com/images/I/31UWLaWBpbL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0HJGS2KSH": {
+   "status": "ok",
+   "title": "Bulk Daily Whey Proteína en Polvo, Vainilla, 900g",
+   "image": "https://m.media-amazon.com/images/I/31FZQWBkodL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0HK7N423Z": {
+   "status": "ok",
+   "title": "Mobiclinic®, Silla Romana, Ajustable en 5 Alturas, Máx 270 kg | Banco de Hiperextensión, Base Antideslizante, Almohadilla Acolchada, Rodillos de Espuma, Abdominales y Espalda, Romanfit",
+   "image": "https://m.media-amazon.com/images/I/31xvJdhN7AL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0HLSD36WN": {
+   "status": "ok",
+   "title": "VEVOR Máquina de Pilates Reformer Plegable 1,97 m, Estructura de Hierro | Para Uso Doméstico y Entrenamiento en Gimnasio, Carga hasta 181,4 kg, con Resortes, para Usuarios Avanzados y Principiantes",
+   "image": "https://m.media-amazon.com/images/I/41ToKXZ5i8L._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0HM54LBH6": {
+   "status": "ok",
+   "title": "GRUNDIG Auriculares deportivos con micrófono - Diseño de gancho para la oreja para un ajuste seguro - Conector jack de 3,5 mm - Incluye funda de viaje - Función manos libres - Longitud del cable 1,2 m",
+   "image": "https://m.media-amazon.com/images/I/41SKeCNQnbL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0HPJR7K9Y": {
+   "status": "ok",
+   "title": "SHINLEA Botella Agua Deportiva 1 Litro Plastico Sin BPA, Antifugas con Filtro y Marcador de Tiempo, Boquilla Directa de Apertura Fácil para Gimnasio, Escuela, Oficina y Yoga, Amarillo + naranja",
+   "image": "https://m.media-amazon.com/images/I/41SGC-DR-LL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0HPKK5Q5H": {
+   "status": "ok",
+   "title": "THERMOSPORT - Termo Café 1 Litro - Botella Térmica Acero Inoxidable 1 Litro | Termo Agua - Termo Café para Llevar - Termo Agua Fría - Cantimplora Térmica - Termos",
+   "image": "https://m.media-amazon.com/images/I/41nsIMaqUIL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0HPKKDLL7": {
+   "status": "ok",
+   "title": "THERMOSPORT - Termo Café 500ml - Botella Térmica Acero Inoxidable 500ml | Termo Agua - Termo Café para Llevar - Termo Agua Fría - Cantimplora Térmica - Termos",
+   "image": "https://m.media-amazon.com/images/I/41nsIMaqUIL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0HPNFGWWS": {
+   "status": "ok",
+   "title": "SHINLEA Botella Agua Deportiva 500ml Plastico Sin BPA, Antifugas con Filtro, Marcador de Tiempo y Pajita, Boquilla de Silicona Suave para Gimnasio, Escuela, Oficina, Yoga y Viaje, Rosa-rojo-azul",
+   "image": "https://m.media-amazon.com/images/I/415XtbQbSaL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0HPP6XNJT": {
+   "status": "ok",
+   "title": "SHINLEA Botella de Agua Motivacional 1000 ML (1 Litro) con Marcas de Tiempo y Pajita, Sin BPA y Antifugas, con Cepillo Limpiador para Pajita y Botella, para Deporte, Oficina y Viajes",
+   "image": "https://m.media-amazon.com/images/I/41rbCQIrurL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0HRKR91MR": {
+   "status": "ok",
+   "title": "DF-5C Botella Térmica Inox con Pajita, 700 ml, Rosa Claro Fucsia | Doble pared al vacío, acero inoxidable 18/8, protección de silicona y asa de transporte para el día a día y el deporte",
+   "image": "https://m.media-amazon.com/images/I/31gxyVyRoUL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0HSHY85DF": {
+   "status": "ok",
+   "title": "Yaheetech Pesa Rusa Suave 6kg Rosa, Kettlebell PVC Relleno Arena Acero Casa",
+   "image": "https://m.media-amazon.com/images/I/31SLkQfCJuL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0HSJ3LK9W": {
+   "status": "ok",
+   "title": "Yaheetech Pesa Rusa Suave 8kg Azul, Kettlebell PVC Relleno Arena Acero Casa",
+   "image": "https://m.media-amazon.com/images/I/31ui2LppvbL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK_SCARCE",
+    "message": "Sólo queda(n) 2 en stock."
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
+  },
+  "B0HSY5PPPF": {
+   "status": "ok",
+   "title": "Botella Agua Deportiva 500ml con Pajita, Cantimplora Motivadora, Botella Agua Gimnasio a Prueba de Fugas, Cantimplora con Filtro y Marcador de Tiempo, para Cámping, Viaje, Exterior, Azul oscuro",
+   "image": "https://m.media-amazon.com/images/I/31q91iu8ITL._SL500_.jpg",
+   "availability": {
+    "type": "IN_STOCK",
+    "message": "En stock"
+   },
+   "merchant": "Amazon",
+   "checkedAt": "2026-12-15"
   }
  }
 }

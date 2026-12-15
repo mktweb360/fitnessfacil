@@ -194,6 +194,8 @@ export const FEATURED_PRODUCT_SLUGS = new Set<string>([
   "amazon-basics-esterilla-yoga-extragruesa-183x61",
   "amazon-basics-rodillo-espuma-moteada-60cm-negro",
   "amazon-basics-minipelota-pilates-22-9cm-aguamarina",
+  "amazon-basics-tablero-de-equilibrio-de-madera-oscilante-negro",
+  "sveltus-anillo-de-pilates-para-adulto-unisex-negro-y-gris-diametro-apr",
 ]);
 
 export const isFeaturedProduct = (slug: string) => FEATURED_PRODUCT_SLUGS.has(slug);
