@@ -28,7 +28,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     openGraph: {
       title: `${product.name} — Ficha y opciones de compra`,
       description: product.shortDescription,
-      images: [{ url: product.image ? `https://www.fitnessfacil.es${product.image}` : `https://www.fitnessfacil.es/images/products/${product.categorySlug}.jpg` }],
+      images: [{ url: product.image ? (product.image.startsWith("http") ? product.image : `https://www.fitnessfacil.es${product.image}`) : `https://www.fitnessfacil.es/images/products/${product.categorySlug}.jpg` }],
     },
   };
 }
