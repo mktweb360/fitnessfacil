@@ -1,7 +1,69 @@
 {
-  "emprendedigital": ["webcam 1080p", "auriculares con microfono trabajo", "silla ergonomica oficina", "microfono usb", "escritorio regulable en altura"],
-  "guiadelpiscina": ["robot limpiafondos piscina", "depuradora de arena piscina", "cloro piscina tabletas", "manta solar piscina"],
-  "cuidatumascota": ["fuente de agua para gatos", "arnes antitirones perro", "arenero cerrado gatos", "comedero antivoracidad"],
-  "juguetestem": ["juego de mesa cooperativo ninos", "kit experimentos ciencia ninos", "construccion magnetica ninos", "robot programable ninos"],
-  "fitnessfacil": ["esterilla yoga", "bandas elasticas resistencia", "mancuernas ajustables", "rueda abdominal"]
+ "emprendedigital": [
+  "webcam 1080p",
+  "auriculares con microfono trabajo",
+  "silla ergonomica oficina",
+  "microfono usb",
+  "escritorio regulable en altura"
+ ],
+ "guiadelpiscina": [
+  "robot limpiafondos piscina",
+  "depuradora de arena piscina",
+  "cloro piscina tabletas",
+  "manta solar piscina"
+ ],
+ "cuidatumascota": [
+  "fuente de agua para gatos",
+  "arnes antitirones perro",
+  "arenero cerrado gatos",
+  "comedero antivoracidad"
+ ],
+ "juguetestem": [
+  "juego de mesa cooperativo ninos",
+  "kit experimentos ciencia ninos",
+  "construccion magnetica ninos",
+  "robot programable ninos"
+ ],
+ "fitnessfacil": [
+  "esterilla yoga",
+  "bandas elasticas resistencia",
+  "mancuernas ajustables",
+  "rueda abdominal",
+  "kettlebell",
+  "banco de pesas",
+  "barra de dominadas",
+  "comba de saltar",
+  "cuerda de saltar crossfit",
+  "foam roller",
+  "pelota de pilates fitball",
+  "pilates reformer ring",
+  "TRX suspension entrenamiento",
+  "steppers cardio",
+  "mini bicicleta pedalier",
+  "cinta de andar plegable",
+  "cinta de correr",
+  "bicicleta estatica",
+  "bicicleta spinning",
+  "eliptica",
+  "maquina de remo",
+  "pulsometro banda frecuencia cardiaca",
+  "reloj deportivo gps",
+  "pulsera de actividad",
+  "discos y barra olimpica",
+  "soporte rack sentadillas",
+  "guantes gimnasio",
+  "munequeras levantamiento",
+  "cinturon lumbar gimnasio",
+  "bolsa deporte gimnasio",
+  "botella deportiva",
+  "proteina whey",
+  "creatina monohidrato",
+  "coctelera shaker",
+  "balance board tabla equilibrio",
+  "pistola masaje muscular",
+  "rodillera deportiva",
+  "zapatillas running",
+  "bastones trekking",
+  "mochila senderismo"
+ ]
 }
