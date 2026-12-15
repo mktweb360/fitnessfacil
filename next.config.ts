@@ -22,6 +22,11 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      { source: "/tienda/pesas-mancuernas/lullax-neo36-mancuernas-ajustables", destination: "/tienda/pesas-mancuernas/jupplies-mancuernas-15-niveles-24kg", permanent: true },
+      { source: "/tienda/pesas-mancuernas/jowy-kettlebell-pvc-16kg", destination: "/tienda/pesas-mancuernas/amazon-basics-kettlebell-hierro-fundido-16kg", permanent: true },
+      { source: "/tienda/suplementos-proteinas/myprotein-impact-whey-1kg-galletas", destination: "/tienda/suplementos-proteinas/optimum-nutrition-gold-standard-whey-226kg", permanent: true },
+      { source: "/tienda/bicicletas-estaticas/cursor-bicicleta-spinning-16-niveles", destination: "/tienda/bicicletas-estaticas/cecotec-drumfit-indoor-bicicleta-estatica", permanent: true },
+      { source: "/tienda/pesas-mancuernas/ultrasport-power-rack-jalon-polea", destination: "/tienda/pesas-mancuernas/yaheetech-soporte-sentadillas-250kg", permanent: true },
       { source: "/tienda/bicicletas-estaticas/sportstech-x150-ergometro-plegable", destination: "/tienda/bicicletas-estaticas/merach-bicicleta-plegable-resistencia-magnetica", permanent: true },
       { source: "/tienda/cintas-correr/nordictrack-t65s-cinta-correr", destination: "/tienda/cintas-correr/walkingpad-r1-pro-cinta-plegable", permanent: true },
       { source: "/tienda/suplementos-proteinas/myprotein-impact-whey-2-5kg", destination: "/tienda/suplementos-proteinas/optimum-nutrition-gold-standard-whey-226kg", permanent: true },
@@ -36,7 +41,7 @@ const nextConfig: NextConfig = {
       { source: "/tienda/bicicletas-estaticas/kettler-avior-m-bicicleta-estatica", destination: "/tienda/bicicletas-estaticas/merach-bicicleta-plegable-resistencia-magnetica", permanent: true },
       { source: "/tienda/bicicletas-estaticas/sportstech-sx400-bicicleta-indoor", destination: "/tienda/bicicletas-estaticas/merach-bicicleta-plegable-resistencia-magnetica", permanent: true },
       { source: "/tienda/bicicletas-estaticas/sportstech-sx600-bicicleta-indoor", destination: "/tienda/bicicletas-estaticas/merach-bicicleta-plegable-resistencia-magnetica", permanent: true },
-      { source: "/tienda/pesas-mancuernas/bowflex-selecttech-552-mancuernas", destination: "/tienda/pesas-mancuernas/lullax-neo36-mancuernas-ajustables", permanent: true },
+      { source: "/tienda/pesas-mancuernas/bowflex-selecttech-552-mancuernas", destination: "/tienda/pesas-mancuernas/jupplies-mancuernas-15-niveles-24kg", permanent: true },
       { source: "/tienda/bandas-resistencia/bandas-elasticas-loop-set-5-niveles", destination: "/tienda/bandas-resistencia/theraband-banda-elastica-roja-25m", permanent: true },
       { source: "/tienda/bandas-resistencia/bandas-resistencia-piernas-gluteos-set", destination: "/tienda/bandas-resistencia/theraband-banda-elastica-roja-25m", permanent: true },
       { source: "/tienda/suplementos-proteinas/myprotein-alpha-pre-workout-manzana-acida", destination: "/tienda/suplementos-proteinas", permanent: true },
