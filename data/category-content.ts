@@ -385,4 +385,94 @@ export const categoryContent: Record<string, CategoryContent> = {
       "Que los datos de salud se presenten como orientativos",
     ],
   },
+  "ciclismo-indoor-accesorios": {
+    guide: {
+      intro:
+        "Una bicicleta estática o un rodillo rinden más con los accesorios adecuados: una alfombrilla que proteja el suelo y amortigüe el ruido, un sillín cómodo, unos pedales compatibles o un ventilador para las sesiones largas.",
+      middle:
+        "Antes de comprar, comprueba la compatibilidad: el tipo de rosca de los pedales, el ancho y la sujeción del sillín, y las medidas de tu bicicleta o rodillo. Un sensor de cadencia solo sirve si tu app o ciclocomputador lo reconoce.",
+      conclusion:
+        "Empieza por lo que más molesta en tus sesiones, normalmente el sillín o el ruido, y deja los sensores para cuando ya entrenes con constancia.",
+    },
+    fit: "Encaja si ya tienes bicicleta estática o rodillo y quieres entrenar con más comodidad.",
+    check: [
+      "Compatibilidad con tu bicicleta o rodillo",
+      "Medidas y rosca de los pedales",
+      "Comodidad del sillín en sesiones largas",
+      "Protección del suelo y ruido",
+      "Compatibilidad del sensor con tu app",
+    ],
+  },
+  "natacion": {
+    guide: {
+      intro:
+        "El material de natación se divide en protección (gorro, tapones), ayudas de técnica (pull buoy, tabla) y herramientas de resistencia (palas, aletas). No hace falta todo desde el primer día.",
+      middle:
+        "Elige la talla con cuidado en aletas y palas, porque un ajuste malo cambia el movimiento y puede dar molestias. El gorro de silicona aguanta más y es más cómodo con pelo largo; el de látex o tela es más ligero. Las aletas cortas de entrenamiento son más adecuadas para mejorar la técnica que las largas de buceo.",
+      conclusion:
+        "Empieza por gorro y una tabla o un pull buoy; añade palas y aletas cuando domines la técnica básica.",
+    },
+    fit: "Encaja si nadas con regularidad en piscina y quieres trabajar técnica o resistencia.",
+    check: [
+      "Talla y ajuste",
+      "Material (silicona o látex) y posibles alergias",
+      "Para qué parte de la técnica sirve cada pieza",
+      "Comodidad en la mano o el pie",
+      "Facilidad para secarlo y guardarlo",
+    ],
+  },
+  "futbol-entrenamiento": {
+    guide: {
+      intro:
+        "El material para entrenar fútbol va desde lo básico, un balón y unos conos, hasta ayudas de agilidad como escaleras o porterías plegables para practicar en el jardín o el parque.",
+      middle:
+        "Fíjate en la talla del balón según la edad del jugador, en la estabilidad de la portería frente al viento y en la protección de las espinilleras. Las espinilleras deben cubrir bien la espinilla y sujetarse sin molestar al correr.",
+      conclusion:
+        "Un balón adecuado a la edad y unos conos permiten montar muchos ejercicios; el resto depende del espacio que tengas.",
+    },
+    fit: "Encaja si entrenas por tu cuenta o con niños y quieres ejercicios de control, agilidad y tiro.",
+    check: [
+      "Talla del balón según la edad",
+      "Estabilidad y montaje de la portería",
+      "Protección y ajuste de las espinilleras",
+      "Resistencia al uso en exterior",
+      "Facilidad para transportarlo",
+    ],
+  },
+  "padel-tenis": {
+    guide: {
+      intro:
+        "En pádel y tenis el material cambia mucho el resultado: la pala o la raqueta, las pelotas y los accesorios de agarre. No hace falta el modelo más caro para empezar a jugar.",
+      middle:
+        "En una pala de pádel mira el peso, el balance y la forma; las redondas dan control y las de diamante, potencia. En una raqueta de tenis, fíjate en el tamaño del grip y el peso. Los overgrips y los protectores alargan la vida del material y mejoran el agarre.",
+      conclusion:
+        "Para empezar, elige una pala o raqueta cómoda y ligera; el nivel de juego decide si luego conviene cambiar.",
+    },
+    fit: "Encaja si juegas de forma habitual o estás empezando y quieres material adecuado a tu nivel.",
+    check: [
+      "Peso y balance",
+      "Tamaño del grip",
+      "Forma de la pala o tamaño de la cabeza",
+      "Tipo de pelota según la pista",
+      "Protección del marco y agarre",
+    ],
+  },
+  "escalada-entrenamiento": {
+    guide: {
+      intro:
+        "Fuera de la pared, la escalada se entrena con magnesio, regletas y cepillos. Este material mejora el agarre y la fuerza de dedos, pero no sustituye al equipo de seguridad, que no está en esta tienda.",
+      middle:
+        "El magnesio se usa en polvo, en bola o líquido, según el entorno; la bolsa debe cerrarse bien. Las regletas exigen una progresión muy gradual, porque los tendones de los dedos se adaptan más despacio que el músculo. Si tienes dolor en los dedos, para y consulta con un fisioterapeuta.",
+      conclusion:
+        "Empieza por magnesio y cepillo; usa la regleta solo con calentamiento y progresión conservadora, y pide consejo a un entrenador si eres principiante.",
+    },
+    fit: "Encaja si ya escalas y quieres complementar el entrenamiento en casa.",
+    check: [
+      "Formato del magnesio y cierre de la bolsa",
+      "Agarres y dimensiones de la regleta",
+      "Anclaje seguro en la pared o el marco",
+      "Cerdas del cepillo",
+      "Nivel de experiencia necesario",
+    ],
+  },
 };
