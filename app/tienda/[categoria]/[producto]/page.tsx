@@ -7,6 +7,7 @@ import { offersOf, offerUrl, STORE_NAME } from "@/lib/affiliate";
 import SupplementDisclaimer from "@/components/SupplementDisclaimer";
 import ProductCard from "@/components/ProductCard";
 import { syncedImage } from "@/lib/amazon-sync";
+import { categoryContent } from "@/data/category-content";
 import { productTitle, productTitleUnique, relatedInCategory, publicDescription } from "@/lib/seo";
 import { isFeaturedProduct } from "@/lib/indexable";
 
@@ -88,7 +89,10 @@ export default async function ProductPage({ params }: Props) {
   const cat = categories.find((c) => c.slug === categoria);
   const related = relatedInCategory(getProductsByCategory(categoria), producto, 3);
   const relatedGuides = (product.relatedPosts ?? []).map((s) => getPostBySlug(s)).filter(Boolean);
-  const analisis = publicDescription(product.fullDescription);
+  const contenidoCategoria = categoryContent[categoria];
+  // Las fichas de carga masiva guardan el texto de Amazon: no se muestra tal cual, se sustituye por contenido propio.
+  const descripcionCopiada = /^Según la ficha de Amazon/i.test(product.fullDescription ?? "");
+  const analisis = descripcionCopiada ? "" : publicDescription(product.fullDescription);
   const especificaciones = Object.entries(product.specs).map(([k, v]) => `${k}: ${v}`).join("; ");
   const clavesComparativa = Object.keys(product.specs).slice(0, 3);
   // Preguntas propias de la ficha (datos reales del producto) antes de las de la categoría.
@@ -264,10 +268,24 @@ export default async function ProductPage({ params }: Props) {
           </section>
         )}
 
+        {contenidoCategoria && (
+          <section className="mb-8">
+            <h2 className="text-xl font-extrabold text-gray-900 mb-3">Para quién encaja y qué revisar antes de comprar</h2>
+            <p className="text-gray-700 text-sm leading-relaxed mb-3">{contenidoCategoria.fit}</p>
+            <ul className="list-disc pl-5 space-y-1 text-sm text-gray-700">
+              {contenidoCategoria.check.map((c) => (<li key={c}>{c}</li>))}
+            </ul>
+            <p className="text-sm text-gray-600 mt-3">
+              Más contexto en la <Link href={`/tienda/${categoria}`} className="text-green-700 underline">guía de compra de {cat?.name.toLowerCase()}</Link>.
+            </p>
+          </section>
+        )}
+
         {/* ══════════════════════════════════════════
             SECCIÓN: Pros & Cons
         ══════════════════════════════════════════ */}
-        <div className="grid md:grid-cols-2 gap-4 mb-8">
+        <div className={`grid ${product.pros.length > 0 ? "md:grid-cols-2" : ""} gap-4 mb-8`}>
+          {product.pros.length > 0 && (
           <div className="bg-green-50 border border-green-100 rounded-2xl p-6">
             <h2 className="font-extrabold text-green-800 mb-4 flex items-center gap-2">
               <span className="w-6 h-6 rounded-full bg-green-600 text-white text-sm flex items-center justify-center font-bold">✓</span>
@@ -282,6 +300,7 @@ export default async function ProductPage({ params }: Props) {
               ))}
             </ul>
           </div>
+          )}
           <div className="bg-red-50 border border-red-100 rounded-2xl p-6">
             <h2 className="font-extrabold text-red-800 mb-4 flex items-center gap-2">
               <span className="w-6 h-6 rounded-full bg-red-400 text-white text-sm flex items-center justify-center font-bold">!</span>

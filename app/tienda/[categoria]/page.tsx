@@ -5,6 +5,8 @@ import { notFound } from "next/navigation";
 import { categories, getProductsByCategory, products } from "@/data/products";
 import { posts } from "@/data/posts";
 import ProductCard from "@/components/ProductCard";
+import CategoryBanner from "@/components/CategoryBanner";
+import { categoryContent } from "@/data/category-content";
 
 export async function generateStaticParams() {
   return categories.map((cat) => ({ categoria: cat.slug }));
@@ -109,7 +111,7 @@ export default async function CategoryPage({ params }: Props) {
   if (!cat) notFound();
 
   const catProducts = getProductsByCategory(categoria);
-  const guide = buyingGuides[categoria];
+  const guide = buyingGuides[categoria] ?? categoryContent[categoria]?.guide;
   const relatedPosts = posts.filter((p) =>
     p.categoryCta?.href === `/tienda/${categoria}` ||
     p.relatedProducts?.some((rp) => catProducts.some((cp) => cp.slug === rp))
@@ -209,6 +211,8 @@ export default async function CategoryPage({ params }: Props) {
 
           {/* Main content */}
           <main className="flex-1 min-w-0">
+            <CategoryBanner slug={cat.slug} icon={cat.icon} name={cat.name} products={catProducts} />
+
             {/* Compact header */}
             <div className="mb-5">
               <nav className="text-gray-500 text-sm mb-3">
