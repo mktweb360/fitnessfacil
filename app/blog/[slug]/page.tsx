@@ -5215,6 +5215,426 @@ const articleContent: Record<string, {
         }
       ]
     },
+  "pistola-de-masaje-muscular-como-elegir-cabezales-ruido-bateria": {
+      "intro": "Las pistolas de masaje se han convertido en el accesorio de recuperación más buscado, pero se compran muchas veces por el número de velocidades y no por lo que se va a usar de verdad. Esta guía va de lo contrario: qué características cambian la experiencia de uso (cabezales, ruido, batería, peso) y en qué casos un rodillo de espuma, más barato y sin batería, hace el mismo trabajo. Es material de confort para después de entrenar: no trata lesiones ni sustituye a un fisioterapeuta.",
+      "quickPicks": [
+        {
+          "productSlug": "jupplies-pistola-de-masaje-muscular-con-30-velocidades-6-cabezales-sil",
+          "text": "6 cabezales, menos de 55 dB, batería de 2600 mAh con USB-C, 0,63 kg y estuche, según la ficha."
+        },
+        {
+          "productSlug": "aqxong-mini-pistola-de-masaje-muscular-99-velocidades-pistola-de-masaj",
+          "text": "Formato mini de 480 g, motor sin escobillas de 24 W y pantalla LCD, según la ficha."
+        },
+        {
+          "productSlug": "ovianor-set-de-foam-roller-4-en-1-on-bolsa-de-almacenamiento",
+          "text": "Set de rodillos de espuma EPP con bolsa: la alternativa sin batería."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Qué es y qué no es una pistola de masaje",
+          "body": "Es un aparato de percusión que se pasa por el músculo para aliviar la sensación de tensión después de entrenar. Los fabricantes la presentan como ayuda de recuperación y confort; no es un tratamiento médico. Si tienes dolor persistente, una lesión reciente, varices, problemas de circulación o tomas anticoagulantes, consulta antes con un médico o fisioterapeuta, y no la apliques sobre articulaciones, huesos ni zonas inflamadas."
+        },
+        {
+          "heading": "Cabezales: cuántos hacen falta",
+          "body": "Más cabezales no significa mejor masaje. La ficha de la JUPPLIES describe seis intercambiables (esférico, de horquilla, plano, bala, pala y media luna). El esférico y el plano cubren casi todo el cuerpo; la horquilla sirve para flanquear la columna sin pasar por encima y la bala para puntos concretos. Con dos o tres que uses de verdad es suficiente.",
+          "productSlug": "jupplies-pistola-de-masaje-muscular-con-30-velocidades-6-cabezales-sil"
+        },
+        {
+          "heading": "Ruido, batería y peso: lo que se nota en casa",
+          "body": "La ficha de la JUPPLIES indica menos de 55 dB, una batería de 2600 mAh con hasta 5 horas de uso continuo según el fabricante, carga por USB-C y 0,63 kg con estuche de transporte. La AQXONG mini apuesta por el tamaño: 480 g, que se sujetan con una mano, y un motor sin escobillas de 24 W. Son datos del vendedor, que no hemos medido nosotros: el ruido real y la autonomía dependen de la presión que apliques y de la velocidad elegida.",
+          "productSlug": "aqxong-mini-pistola-de-masaje-muscular-99-velocidades-pistola-de-masaj"
+        },
+        {
+          "heading": "Velocidades: 30, 99… ¿importa?",
+          "body": "Las cifras de velocidades (30 en un modelo, 99 en otro) son sobre todo marketing. En la práctica se usan dos o tres niveles: uno bajo para empezar y calentar la zona, uno medio para el trabajo principal. Lo relevante es que el ajuste sea cómodo de manejar y que la velocidad más baja no resulte brusca."
+        },
+        {
+          "heading": "Cuándo basta un rodillo de espuma",
+          "body": "Si lo que buscas es soltar piernas y espalda tras entrenar, un rodillo de espuma hace un trabajo parecido sin batería ni ruido, con la ventaja de que usas tu propio peso para regular la presión. El set de OVIANOR de la tienda lleva espuma EPP de alta densidad, antideslizante y sin olor según la ficha, y viene con bolsa de almacenamiento. La pistola gana en comodidad para zonas difíciles de alcanzar con el rodillo y en portabilidad; el rodillo gana en precio y simplicidad. Para aprender a usarlo, tienes la guía del [rodillo de espuma](/blog/rodillo-espuma-foam-roller-como-usar).",
+          "productSlug": "ovianor-set-de-foam-roller-4-en-1-on-bolsa-de-almacenamiento"
+        },
+        {
+          "heading": "Cómo usarla con criterio",
+          "body": "Pásala despacio sobre el vientre muscular, sin presionar de más, durante el tiempo que indique el manual del fabricante, y evita insistir en el mismo punto. No sustituye el descanso ni el sueño: si te notas cansado de forma continuada, mira nuestra guía sobre [sobreentrenamiento](/blog/sobreentrenamiento-sintomas-como-recuperarte)."
+        }
+      ],
+      "conclusionHeading": "Qué elegir",
+      "conclusion": "Para uso doméstico y para llevarla al gimnasio, una pistola con pocos cabezales útiles, batería recargable por USB-C y un peso manejable es suficiente. Si tu presupuesto es ajustado o no quieres batería, un rodillo de espuma cubre gran parte de lo mismo. Las dos pistolas y el set de rodillos de esta guía los venden terceros en Amazon.es, así que conviene revisar las condiciones de envío y devolución en la ficha antes de comprar.",
+      "faqsHeading": "Preguntas frecuentes",
+      "faqs": [
+        {
+          "q": "¿Una pistola de masaje sirve para curar una lesión?",
+          "a": "No. Es material de confort y recuperación tras el ejercicio. Si hay dolor persistente o una lesión, hay que consultar con un médico o fisioterapeuta."
+        },
+        {
+          "q": "¿Cuántos cabezales necesito?",
+          "a": "Con dos o tres que uses de verdad es suficiente. Un cabezal esférico o plano cubre la mayoría de zonas."
+        },
+        {
+          "q": "¿Es mejor una pistola de masaje o un rodillo de espuma?",
+          "a": "Depende del uso. El rodillo es más barato, no necesita batería y permite regular la presión con tu peso; la pistola es más cómoda para zonas difíciles de alcanzar y más fácil de llevar."
+        }
+      ]
+    },
+  "pedaleador-electrico-personas-mayores-como-elegir": {
+      "intro": "Un pedaleador permite mover piernas (o brazos) desde una silla o un sofá, sin subirse a una bicicleta. Para personas mayores o con poca movilidad es una forma suave de mantenerse activo en casa. Esta guía explica qué conviene comprobar antes de comprar, compara tres modelos con los datos que da cada ficha y recuerda que es un complemento: no sustituye una pauta de ejercicio ni el consejo médico.",
+      "quickPicks": [
+        {
+          "productSlug": "ortoprime-pedales-estaticos-personas-mayores-brazos-y-piernas-pedalead",
+          "text": "Manual, con mando de rosca para la resistencia; sirve para piernas y para brazos sobre una mesa."
+        },
+        {
+          "productSlug": "sweet-pedales-estaticos-para-personas-mayores-pedaleador-electrico-sil",
+          "text": "Eléctrico, 12 niveles de velocidad, 6 programas y panel LCD con mando a distancia."
+        },
+        {
+          "productSlug": "jupplies-mini-eliptica-electrica-para-personas-mayores-con-12-velocida",
+          "text": "Eléctrico, 12 niveles y 12 programas, cambio de sentido de pedaleo y mando a distancia."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Qué recomienda la OMS para mayores",
+          "body": "Las directrices de la OMS de 2020 recomiendan que las personas de 65 o más años hagan actividad física multicomponente que ponga énfasis en el equilibrio funcional y el entrenamiento de fuerza, a intensidad moderada o mayor, tres o más días a la semana, para mejorar la capacidad funcional y prevenir caídas. Un pedaleador trabaja sobre todo la movilidad de piernas y la circulación: puede formar parte de esa rutina, pero no cubre el equilibrio ni la fuerza por sí solo. Antes de empezar, conviene consultar con el médico, sobre todo si hay problemas cardiacos, de tensión o de articulaciones."
+        },
+        {
+          "heading": "Manual o eléctrico",
+          "body": "El modelo manual obliga a hacer fuerza para mover los pedales y se regula con un mando de rosca, como el de OrtoPrime, que además permite colocar el aparato sobre una mesa estable para trabajar los brazos. Los eléctricos, como Sweet o JUPPLIES, mueven los pedales por ti con un motor y sirven para una movilización pasiva o asistida; la ficha de JUPPLIES indica que se usa exclusivamente sentado. Son opciones distintas: el manual implica más esfuerzo y el eléctrico más pasividad.",
+          "productSlug": "ortoprime-pedales-estaticos-personas-mayores-brazos-y-piernas-pedalead"
+        },
+        {
+          "heading": "Pantalla, mando y programas",
+          "body": "Los dos eléctricos llevan mando a distancia para no agacharse y una pantalla con tiempo, velocidad, distancia y calorías. El de Sweet ofrece 6 programas automáticos y el de JUPPLIES 12, además de un botón para cambiar el sentido de pedaleo. El contador de OrtoPrime muestra tiempo, distancia, vueltas de la sesión, vueltas acumuladas y calorías estimadas. Las calorías que muestran estos aparatos son una estimación orientativa.",
+          "productSlug": "sweet-pedales-estaticos-para-personas-mayores-pedaleador-electrico-sil"
+        },
+        {
+          "heading": "Espacio, peso y estabilidad",
+          "body": "Los tres son compactos. La ficha de JUPPLIES indica que cabe bajo la mesa y lleva asa integrada para moverlo entre estancias, y la de Sweet que cabe bajo el escritorio o junto al sofá. Colócalo sobre una superficie antideslizante, comprueba que la silla no se desplaza y que los pies no resbalan de los pedales.",
+          "productSlug": "jupplies-mini-eliptica-electrica-para-personas-mayores-con-12-velocida"
+        }
+      ],
+      "comparisonHeading": "Comparativa rápida",
+      "comparison": {
+        "headers": [
+          "Modelo",
+          "Tipo",
+          "Programas y niveles",
+          "Pantalla",
+          "Mando"
+        ],
+        "rows": [
+          [
+            "OrtoPrime",
+            "Manual",
+            "Resistencia con mando de rosca",
+            "Tiempo, distancia, vueltas y calorías",
+            "No indicado en la ficha"
+          ],
+          [
+            "Sweet",
+            "Eléctrico",
+            "12 niveles y 6 programas",
+            "LCD: tiempo, velocidad, distancia y calorías",
+            "Sí"
+          ],
+          [
+            "JUPPLIES",
+            "Eléctrico",
+            "12 niveles y 12 programas",
+            "Tiempo, distancia, velocidad y calorías",
+            "Sí"
+          ]
+        ]
+      },
+      "conclusionHeading": "Qué elegir",
+      "conclusion": "Si quieres que el esfuerzo lo ponga la persona, el manual con resistencia regulable es la opción más directa. Si lo que se busca es movilizar las piernas con poco esfuerzo, uno eléctrico con mando resulta más cómodo. En cualquier caso, es un complemento de una rutina más completa. Los tres modelos los venden terceros en Amazon.es: conviene revisar las condiciones de envío y devolución.",
+      "faqsHeading": "Preguntas frecuentes",
+      "sources": [
+        {
+          "label": "OMS — Directrices sobre actividad física y hábitos sedentarios (2020)",
+          "url": "https://www.who.int/publications/i/item/9789240015128"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "¿Un pedaleador sustituye al paseo diario?",
+          "a": "No. Es un complemento para mover piernas o brazos en casa. La OMS recomienda para mayores una actividad que incluya equilibrio y fuerza además del movimiento."
+        },
+        {
+          "q": "¿Es mejor manual o eléctrico?",
+          "a": "Depende del objetivo. El manual exige más esfuerzo y se regula con un mando; el eléctrico mueve los pedales con un motor y es más pasivo."
+        },
+        {
+          "q": "¿Hay que consultar al médico antes de usarlo?",
+          "a": "Sí, sobre todo si hay problemas cardiacos, de tensión arterial o de articulaciones."
+        }
+      ]
+    },
+  "boxeo-en-casa-saco-guantes-vendas-que-comprar": {
+      "intro": "Golpear un saco en casa es una forma intensa y divertida de entrenar, pero el orden de compra importa: primero protección para las manos y las muñecas, después el saco y, solo si vas a hacer contacto con otras personas, el resto de protecciones. Esta guía te da ese orden y tres productos de la tienda como ejemplo, con los datos que aparecen en sus fichas.",
+      "quickPicks": [
+        {
+          "productSlug": "shark-boxing-vendas-boxeo-5-metros-vendas-de-boxeo-vendas-para-muay-th",
+          "text": "Vendas de 5 metros con pasa pulgar y cierre de velcro; lavables, según la ficha."
+        },
+        {
+          "productSlug": "venum-contender-1-5-xt-guantes-de-boxeo-negro-dorado-16-oz",
+          "text": "Guantes de 16 oz de semipiel con espuma multidensidad, vendidos y enviados por Amazon."
+        },
+        {
+          "productSlug": "tectake-saco-de-boxeo-con-suspension-de-cadena-cierre-giratorio-para-e",
+          "text": "Saco de suspensión con cadena de acero, mosquetones y saco de arena de 25 kg."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "1. Vendas: lo más barato y lo que más protege",
+          "body": "Las vendas sujetan la muñeca y los huesos de la mano. Las de SHARK BOXING miden 5 metros, llevan un pasa pulgar para colocarlas bien y un cierre de velcro, y la ficha indica que se pueden lavar a máquina o a mano con agua fría y dejar secar al aire. Aprende a colocarlas con calma: una venda mal puesta molesta más de lo que ayuda.",
+          "productSlug": "shark-boxing-vendas-boxeo-5-metros-vendas-de-boxeo-vendas-para-muay-th"
+        },
+        {
+          "heading": "2. Guantes: peso y uso",
+          "body": "El peso en onzas se elige según tu peso corporal y el uso: más onzas protegen más y pesan más. Los Venum Contender 1.5 XT de 16 oz son, según la ficha, un guante de nivel de entrada de semipiel con espuma multidensidad para absorber impactos, indicado para uso regular de 3 a 4 veces por semana y para boxeo, muay thai y kickboxing. Comprueba la talla y que el cierre ajuste bien la muñeca.",
+          "productSlug": "venum-contender-1-5-xt-guantes-de-boxeo-negro-dorado-16-oz"
+        },
+        {
+          "heading": "3. El saco: anclaje y espacio",
+          "body": "Un saco colgado exige un anclaje en techo o soporte que aguante el peso y los golpes. El modelo de tectake se suspende con cadena de acero y mosquetones y, según la ficha, incluye un saco de arena de 25 kg. Si no puedes taladrar, considera un saco de pie con base; si vives en un piso, ten en cuenta ruido y vibración.",
+          "productSlug": "tectake-saco-de-boxeo-con-suspension-de-cadena-cierre-giratorio-para-e"
+        },
+        {
+          "heading": "Seguridad y técnica",
+          "body": "Calienta antes (tienes una [guía de calentamiento](/blog/calentamiento-vuelta-calma-entrenar-casa)), empieza con ritmos suaves y no golpees con intensidad si no sabes colocar la muñeca. Para sparring con otra persona hacen falta casco, protector bucal y supervisión de un monitor. Si buscas cardio, el saco combina bien con intervalos como los de nuestro artículo de [HIIT en casa](/blog/hiit-en-casa-principiantes)."
+        }
+      ],
+      "conclusionHeading": "Qué comprar primero",
+      "conclusion": "Vendas y guantes primero; saco después, cuando tengas claro dónde lo vas a colgar. Todo lo de esta guía lo venden terceros en Amazon.es salvo los guantes Venum, que vende y envía Amazon; revisa en cada ficha las condiciones de envío y devolución.",
+      "faqsHeading": "Preguntas frecuentes",
+      "faqs": [
+        {
+          "q": "¿Necesito vendas si uso guantes?",
+          "a": "Se recomiendan: sujetan la muñeca y la mano. Aprende antes a colocarlas bien."
+        },
+        {
+          "q": "¿Cuántas onzas elegir?",
+          "a": "Depende de tu peso y del uso (saco o sparring). Los Venum de esta guía son de 16 oz; un entrenador puede orientarte sobre tu caso."
+        },
+        {
+          "q": "¿Puedo colgar un saco en un piso?",
+          "a": "Solo si el anclaje del techo aguanta el peso y los golpes; en caso de duda, usa un saco de pie con base."
+        }
+      ]
+    },
+  "kettlebell-hierro-fundido-o-neopreno-que-material-elegir": {
+      "intro": "Ya sabes que quieres una kettlebell. La duda que viene después es de qué material: hierro fundido sin recubrir, hierro con revestimiento de neopreno o vinilo. No cambia el entrenamiento, pero sí el agarre, el cuidado del suelo y la comodidad. Aquí comparamos cuatro modelos de la tienda con los datos de sus fichas. Para decidir el peso, tienes antes la guía de [kettlebell para empezar](/blog/kettlebell-para-empezar-peso).",
+      "quickPicks": [
+        {
+          "productSlug": "unycos-pesa-rusa-kettlebell-de-hierro-fundido-16-kg-negro",
+          "text": "Hierro fundido de una sola pieza sin soldaduras, mango ligeramente áspero para el agarre."
+        },
+        {
+          "productSlug": "kettlebell-hierro-fundido-16kg-viok-sport",
+          "text": "Hierro fundido con base plana y asa amplia para una o dos manos; disponible en varios pesos."
+        },
+        {
+          "productSlug": "bsfit-pesa-rusa-kettlebell-fabricada-en-espana-agarre-ergonomico-base",
+          "text": "Fabricada en España, con asa ergonómica y base estable."
+        },
+        {
+          "productSlug": "proiron-kettlebell-neopreno-12kg",
+          "text": "Hierro con revestimiento de neopreno de 12 kg, más amable con el suelo."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Hierro fundido: la opción clásica",
+          "body": "La unycos de 16 kg está moldeada, según la ficha, en una sola pieza de fundición sin soldaduras, con mango amplio de ligera aspereza para sujetar con firmeza, con o sin guantes. La Viok Sport de 16 kg se describe como fabricada íntegramente en hierro fundido, con base plana para apoyarla sin que ruede y asa amplia y ergonómica adecuada para uno o dos manos. El hierro sin recubrir es resistente, pero puede marcar un suelo delicado y, si el mango es muy áspero, irritar las manos en series largas.",
+          "productSlug": "kettlebell-hierro-fundido-16kg-viok-sport"
+        },
+        {
+          "heading": "Fabricada en España y base estable",
+          "body": "La BSFIT se presenta como diseñada y fabricada en España. Su ficha destaca el asa ergonómica para swings, sentadillas, zancadas, peso muerto o press y una base plana para apoyarla entre series. El peso de esta variante es de 12 kg según el modelo que aparece en la tienda; comprueba en la ficha el peso exacto de la variante antes de comprar.",
+          "productSlug": "bsfit-pesa-rusa-kettlebell-fabricada-en-espana-agarre-ergonomico-base"
+        },
+        {
+          "heading": "Neopreno: más cuidado para el suelo",
+          "body": "El revestimiento de neopreno amortigua los golpes contra el suelo y evita marcas, y suele resultar más agradable en la mano. Es lo que ofrece el modelo de PROIRON de 12 kg de la tienda, que vende un tercero. El revestimiento puede desgastarse con el tiempo, así que si vas a golpearla mucho contra superficies duras, el hierro desnudo envejece mejor.",
+          "productSlug": "proiron-kettlebell-neopreno-12kg"
+        },
+        {
+          "heading": "Cómo decidir",
+          "body": "Elige hierro fundido si priorizas durabilidad y vas a entrenar sobre un suelo protegido por una esterilla o losetas; elige neopreno si entrenas en un piso o sobre tarima y te importa el ruido y el suelo. En ambos casos, comprueba que el asa admita una y dos manos y que la base sea plana. Con una buena esterilla debajo, la diferencia de ruido se reduce mucho."
+        }
+      ],
+      "conclusionHeading": "Qué elegir",
+      "conclusion": "Para la mayoría, una kettlebell de hierro fundido con base plana y asa cómoda es la compra más duradera; el neopreno compensa si entrenas en un piso. Los modelos de esta guía los venden terceros en Amazon.es: revisa las condiciones de envío y devolución en cada ficha.",
+      "faqsHeading": "Preguntas frecuentes",
+      "faqs": [
+        {
+          "q": "¿Es mejor la kettlebell de hierro o la de neopreno?",
+          "a": "El hierro fundido es más duradero; el neopreno protege el suelo y la mano. Depende de dónde vayas a entrenar."
+        },
+        {
+          "q": "¿Marca el suelo una kettlebell de hierro?",
+          "a": "Puede marcar suelos delicados. Con una esterilla gruesa o losetas debajo se evita."
+        },
+        {
+          "q": "¿Qué peso me conviene?",
+          "a": "Depende de tu nivel y ejercicios; lo explicamos en la guía de kettlebell para empezar."
+        }
+      ]
+    },
+  "banco-de-pesas-o-rack-de-sentadillas-que-comprar-primero": {
+      "intro": "Un banco ajustable y un rack son las dos piezas que más cambian un gimnasio en casa, y suele haber sitio y presupuesto para una primero. La respuesta depende de qué ejercicios vas a hacer. Esta guía te da un criterio y tres productos de la tienda como ejemplo. Si quieres profundizar, tienes las guías de [banco de pesas](/blog/banco-de-pesas-casa-como-elegir) y de [rack o multipower](/blog/rack-o-multipower-casa-como-elegir).",
+      "quickPicks": [
+        {
+          "productSlug": "maniboom-banco-musculacion-plegable-con-8-posiciones-carga-250-kg-banc",
+          "text": "Banco plegable con 8 posiciones de respaldo y carga declarada de 250 kg."
+        },
+        {
+          "productSlug": "maniboom-soporte-barra-pesas-para-sentadillas-o-press-banca-estable-ma",
+          "text": "Soporte de barra ajustable a 13 alturas (85 a 135 cm) y carga máxima de 300 kg."
+        },
+        {
+          "productSlug": "tectake-soporte-barra-pesas-rack-musculacion-ajustable-soporte-sentadi",
+          "text": "Soporte de acero para press de banca, sentadillas o como organizador."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Primero, qué ejercicios vas a hacer",
+          "body": "Si tu base son mancuernas, un banco ajustable te da press inclinado, plano, remo apoyado y trabajo de hombros. Si vas a entrenar con barra (sentadilla, press de banca), necesitas un soporte donde colocarla con seguridad. Las directrices de la OMS recomiendan actividades de fortalecimiento muscular que impliquen todos los grandes grupos musculares al menos dos días a la semana en adultos; ambos equipos sirven para eso, pero cada uno desde un tipo de ejercicio distinto."
+        },
+        {
+          "heading": "El banco: versatilidad con mancuernas",
+          "body": "El modelo de ManiBoom tiene 8 posiciones de respaldo y una carga declarada de 250 kg, estructura de acero reforzado con almohadillas antideslizantes y un cojín predicador extraíble, e incluye 2 bandas elásticas con anclajes. Es plegable. Si compras un banco, mira primero cuánto pesa el conjunto de usuario más pesas que vas a poner encima y compáralo con la carga declarada.",
+          "productSlug": "maniboom-banco-musculacion-plegable-con-8-posiciones-carga-250-kg-banc"
+        },
+        {
+          "heading": "El rack o soporte de barra: seguridad con carga",
+          "body": "Un soporte ajustable evita tener que sacar la barra del suelo y te permite colocar la barra a la altura que necesitas. El soporte de ManiBoom se ajusta a 13 alturas entre 85 y 135 cm y declara una carga máxima de 300 kg; el de tectake es de acero y se puede usar para press de banca, sentadillas o como organizador. Ninguno sustituye unos seguros laterales o un compañero: si vas a levantar cerca de tu máximo, ten un plan para soltar la barra con seguridad.",
+          "productSlug": "maniboom-soporte-barra-pesas-para-sentadillas-o-press-banca-estable-ma"
+        },
+        {
+          "heading": "Qué comprar primero",
+          "body": "Si entrenas con mancuernas o vas a empezar, el banco es la compra más versátil y ocupa menos. Si ya tienes barra y discos y quieres sentadilla y press con carga, el soporte es la prioridad. Con espacio y presupuesto para ambos, banco y soporte se complementan: el banco sirve para el press de banca dentro del soporte.",
+          "productSlug": "tectake-soporte-barra-pesas-rack-musculacion-ajustable-soporte-sentadi"
+        },
+        {
+          "heading": "Antes de comprar: medidas y suelo",
+          "body": "Mide la altura del techo (sobre todo para press por encima de la cabeza), el hueco libre alrededor y el suelo. Una esterilla o loseta debajo reduce ruido y protege. Para la progresión de cargas, tienes la guía de [progresión de cargas para principiantes](/blog/progresion-cargas-principiantes-peso-repeticiones-descanso)."
+        }
+      ],
+      "conclusionHeading": "Qué elegir",
+      "conclusion": "Banco primero si empiezas o entrenas con mancuernas; soporte de barra primero si ya trabajas con barra. Los tres productos de esta guía los venden terceros en Amazon.es: revisa las condiciones de envío y devolución en cada ficha y comprueba medidas y carga antes de comprar.",
+      "faqsHeading": "Preguntas frecuentes",
+      "sources": [
+        {
+          "label": "OMS — Directrices sobre actividad física y hábitos sedentarios (2020)",
+          "url": "https://www.who.int/publications/i/item/9789240015128"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "¿Puedo hacer press de banca sin soporte?",
+          "a": "Con mancuernas sí. Con barra necesitas un soporte o un compañero para colocarla con seguridad."
+        },
+        {
+          "q": "¿Qué carga debo exigir?",
+          "a": "Una carga declarada claramente superior a tu peso más las pesas, con margen. Revisa también cómo se calcula en el manual."
+        },
+        {
+          "q": "¿Cuántos días a la semana debo entrenar fuerza?",
+          "a": "La OMS recomienda actividades de fortalecimiento muscular de los grandes grupos al menos dos días a la semana para adultos."
+        }
+      ]
+    },
+  "barra-de-dominadas-puerta-pared-o-techo-cual-instalar": {
+      "intro": "La barra de dominadas es una de las pocas piezas que trabaja espalda, bíceps y agarre a la vez con tu propio peso. Hay tres formas de instalarla —en el marco de la puerta, en la pared o en el techo— y cada una exige comprobar cosas distintas. Esta guía te ayuda a elegir y compara tres modelos de la tienda. Si todavía no llegas a una dominada, mira la [progresión con bandas de asistencia](/blog/primera-dominada-banda-asistencia-progresion).",
+      "quickPicks": [
+        {
+          "productSlug": "aurenza-barra-de-dominadas-para-puerta-62-100-cm-full-black",
+          "text": "Barra de puerta ajustable de 62 a 100 cm, con carga máxima de 100 kg según el manual."
+        },
+        {
+          "productSlug": "maniboom-barra-de-dominadas-de-pared-150kg-barra-dominadas-pared-atorn",
+          "text": "Barra de pared atornillada, de acero, con carga de 150 kg y 3 argollas."
+        },
+        {
+          "productSlug": "homcom-barra-de-dominadas-en-techo-carga-max-150-kg-105-5x28x49-cm-neg",
+          "text": "Barra de techo con varias posiciones de agarre y carga máxima de 150 kg."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Barra de puerta: la más fácil de instalar",
+          "body": "La de AURENZA se ajusta de 62 a 100 cm para marcos de puerta compatibles y admite una carga máxima de 100 kg según su manual; no requiere agujeros, aunque incluye soportes y tornillos opcionales para quien prefiera una fijación adicional. Las empuñaduras son acolchadas. Antes de usar cualquiera de este tipo, comprueba que el marco es sólido y sigue las instrucciones de montaje y sujeción del manual. Con 100 kg de carga máxima, calcula tu peso y los movimientos bruscos.",
+          "productSlug": "aurenza-barra-de-dominadas-para-puerta-62-100-cm-full-black"
+        },
+        {
+          "heading": "Barra de pared: más carga, pero con tornillos",
+          "body": "La de ManiBoom es de acero, se atornilla a la pared y declara una carga de 150 kg; añade 3 argollas para TRX y bandas. La pared debe ser capaz de aguantar el peso y los tirones: la ficha avisa de que hay que leer las instrucciones antes de montar. Si vives de alquiler, comprueba si puedes taladrar.",
+          "productSlug": "maniboom-barra-de-dominadas-de-pared-150kg-barra-dominadas-pared-atorn"
+        },
+        {
+          "heading": "Barra de techo: para techos sólidos",
+          "body": "La de HOMCOM se monta en el techo y, según la ficha, es apta para hormigón, cemento macizo, ladrillo rojo macizo o baldosa maciza, con varias posiciones de agarre acolchadas y 150 kg de carga máxima. Mide 105,5 × 28 × 49 cm. Necesita un techo sólido y una altura suficiente para que no golpees la cabeza al subir.",
+          "productSlug": "homcom-barra-de-dominadas-en-techo-carga-max-150-kg-105-5x28x49-cm-neg"
+        },
+        {
+          "heading": "Qué comprobar antes de comprar",
+          "body": "Primero, el soporte (marco, pared o techo): si no es sólido, ningún modelo es seguro. Después, la carga máxima frente a tu peso con margen, el tipo de agarre (neutro, ancho) y la altura libre para hacer el recorrido completo. Para empezar sin llegar a la dominada, usa bandas elásticas de asistencia o remos invertidos, y sube la dificultad poco a poco."
+        }
+      ],
+      "comparisonHeading": "Comparativa rápida",
+      "comparison": {
+        "headers": [
+          "Modelo",
+          "Instalación",
+          "Carga indicada",
+          "Detalle"
+        ],
+        "rows": [
+          [
+            "AURENZA",
+            "Marco de puerta de 62 a 100 cm",
+            "100 kg",
+            "Sin agujeros; tornillos opcionales"
+          ],
+          [
+            "ManiBoom",
+            "Pared, atornillada",
+            "150 kg",
+            "3 argollas para TRX y bandas"
+          ],
+          [
+            "HOMCOM",
+            "Techo sólido",
+            "150 kg",
+            "Varias posiciones de agarre acolchadas"
+          ]
+        ]
+      },
+      "conclusionHeading": "Qué elegir",
+      "conclusion": "La de puerta es la más sencilla y no estropea nada si el marco es sólido; la de pared o techo da más carga y estabilidad, pero exige taladrar y un soporte firme. Los tres modelos de esta guía los venden terceros en Amazon.es; revisa las condiciones de envío y devolución, y la carga en cada ficha.",
+      "faqsHeading": "Preguntas frecuentes",
+      "faqs": [
+        {
+          "q": "¿Es segura una barra de puerta?",
+          "a": "Si el marco es sólido y se instala según el manual, sí. Si tienes dudas, usa una de pared o de techo."
+        },
+        {
+          "q": "¿Qué hago si no puedo hacer ni una dominada?",
+          "a": "Empieza con bandas de asistencia o con remos invertidos y progresa de forma gradual."
+        },
+        {
+          "q": "¿Necesito taladrar?",
+          "a": "En las de pared y techo sí. Las de puerta suelen no necesitarlo."
+        }
+      ]
+    },
 };
 
 export default async function BlogPostPage({ params }: Props) {
