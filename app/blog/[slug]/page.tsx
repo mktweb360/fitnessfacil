@@ -5635,6 +5635,137 @@ const articleContent: Record<string, {
         }
       ]
     },
+  "accesorios-natacion-pull-buoy-tabla-aletas-que-comprar": {
+      "intro": "Pull buoy, tabla y aletas parecen intercambiables en la bolsa de la piscina, pero cada uno aísla una parte distinta del gesto: los brazos, las piernas o la posición del cuerpo. Esta guía ordena para qué sirve cada accesorio y qué fichas de la tienda encajan. Los datos son los que figuran en cada ficha de Amazon; no los hemos probado en el agua.",
+      "quickPicks": [
+        {
+          "productSlug": "arena-freeflow-pullbuoy-ii",
+          "text": "Pull buoy de Arena: la ficha lo describe como ayuda para mejorar la posición hidrodinámica."
+        },
+        {
+          "productSlug": "seac-pull-buoy-flotador-multicolor-unica",
+          "text": "Pull buoy de Seac pensado, según la ficha, para entrenar la parte superior del cuerpo."
+        },
+        {
+          "productSlug": "arena-kickboard-tabla-de-natacion-accesorio-de-entrenamiento-en-piscin",
+          "text": "Tabla de Arena para el trabajo técnico de la brazada o como apoyo a la flotabilidad."
+        },
+        {
+          "productSlug": "cressi-light-short-fins-aletas-cortas-de-entrenamiento-y-natacion-unis",
+          "text": "Aletas cortas de Cressi con aleteo progresivo, según la ficha."
+        },
+        {
+          "productSlug": "seac-atom-aletas-de-natacion-cortas-para-entrenamiento-en-piscina-y-ma",
+          "text": "Aletas cortas de Seac para días de entrenamiento intenso de piernas."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Pull buoy: brazos y posición",
+          "body": "Un pull buoy se coloca entre los muslos y sostiene las piernas en la superficie, de modo que el trabajo recae en los brazos. La ficha de Seac lo presenta como ideal para entrenar la parte superior del cuerpo, y la de Arena lo vincula con mejorar la posición hidrodinámica. Es el accesorio habitual para quien quiere concentrarse en la brazada sin patear.",
+          "productSlug": "arena-freeflow-pullbuoy-ii"
+        },
+        {
+          "heading": "Tabla: técnica de patada o de brazada",
+          "body": "La tabla se usa de dos maneras: sujeta con los brazos para trabajar la patada, o como apoyo a la flotabilidad. La ficha de la Arena Kickboard la describe para el entrenamiento técnico y el fortalecimiento de la brazada o como apoyo a la flotabilidad. Es el accesorio más sencillo para empezar si te cuesta mantener las piernas arriba.",
+          "productSlug": "arena-kickboard-tabla-de-natacion-accesorio-de-entrenamiento-en-piscin"
+        },
+        {
+          "heading": "Aletas cortas: piernas y sensación de deslizamiento",
+          "body": "Las aletas cortas dan propulsión extra sin cambiar tanto la técnica como las largas. La Cressi Light Short Fins se describe con un aleteo progresivo, y la Seac Atom se presenta para días de entrenamiento intenso de piernas. Conviene probar la talla antes de comprarlas: una aleta que roza acaba aparcada en el armario.",
+          "productSlug": "cressi-light-short-fins-aletas-cortas-de-entrenamiento-y-natacion-unis"
+        },
+        {
+          "heading": "Manoplas de dedos: tracción de brazada",
+          "body": "Las Arena Finger Paddle Elite se describen como tablas para mejorar la tracción en el agua durante las brazadas, tanto para fitness como para competición. Añaden resistencia al brazo, así que pide más a los hombros; mejor no abusar al principio.",
+          "productSlug": "arena-finger-paddle-elite-tabla-de-natacion-accesorio-de-entrenamiento"
+        },
+        {
+          "heading": "Cómo decidir",
+          "body": "Si entrenas solo y quieres un único accesorio, la tabla es el punto de partida más versátil. El pull buoy encaja cuando ya mantienes un ritmo de brazada y quieres afinarlo, y las aletas cuando buscas más trabajo de piernas. Añade el gorro cuando nades con regularidad: la ficha del Arena Classic de silicona lo describe como cómodo y duradero para nadadores de fitness."
+        }
+      ],
+      "conclusionHeading": "Qué comprar primero",
+      "conclusion": "Una tabla y un pull buoy cubren lo esencial del trabajo con material. Las aletas y las manoplas son un segundo paso. Varios de estos modelos los vende un tercero en Amazon.es; revisa envío y devolución en la ficha antes de comprar.",
+      "faqsHeading": "Preguntas frecuentes",
+      "faqs": [
+        {
+          "q": "¿Qué accesorio de natación conviene comprar primero?",
+          "a": "La tabla suele ser el más versátil para empezar. El pull buoy y las aletas llegan cuando ya hay algo de técnica."
+        },
+        {
+          "q": "¿El pull buoy sirve para principiantes?",
+          "a": "Sí, siempre que ya te desplaces con soltura; ayuda a aislar la brazada, pero no sustituye a una técnica básica."
+        },
+        {
+          "q": "¿Aletas cortas o largas?",
+          "a": "Las fichas de esta guía son de aletas cortas, pensadas para entrenamiento en piscina. Si dudas, mira la descripción de cada ficha."
+        }
+      ]
+    },
+  "correr-de-noche-visibilidad-hidratacion-que-llevar": {
+      "intro": "En diciembre se corre muchas veces con poca luz. Dos problemas se repiten: que te vean y llevar lo imprescindible sin que bote nada. Esta guía los separa y cita fichas de la tienda de cada tipo. Los datos son los de cada ficha de Amazon; los modelos no los hemos probado.",
+      "quickPicks": [
+        {
+          "productSlug": "salzmann-3m-chaleco-para-correr-de-alta-visibilidad-chaleco-deportivo",
+          "text": "Chaleco de alta visibilidad con material 3M, según la ficha, para el tráfico y la noche."
+        },
+        {
+          "productSlug": "samlior-led-chaleco-reflectante-5-colores-y-3-modos-de-luz-led-recarga",
+          "text": "Chaleco con luces LED y bandas reflectantes, con varios modos de luz."
+        },
+        {
+          "productSlug": "blukar-linterna-frontal-gen-2-1400mah-superbrillante-10-modos",
+          "text": "Linterna frontal con luz de haz puntual o amplio y regulación continua."
+        },
+        {
+          "productSlug": "marloar-cinturon-running-con-soft-flask-250-ml-incluido-2",
+          "text": "Cinturón con tres bolsillos y soft flask de 250 ml incluido."
+        },
+        {
+          "productSlug": "aonijie-2-unidades-170-250-ml-botellas-para-running-senderismo-maratho",
+          "text": "Dos botellas plegables de 170 a 250 ml que se encogen mientras bebes."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Que te vean: chaleco y luz",
+          "body": "Para correr con poca luz conviene combinar algo que refleje la luz de los coches con algo que emita la tuya. La ficha del chaleco Salzmann con material 3M lo presenta para la visibilidad en el tráfico y por la noche; el Samlior añade luces LED y varios modos de luz, según su ficha. Una frontal sirve para ver el firme: la Blukar Gen 2 se describe con haz puntual o amplio y regulación continua. Revisa en la ficha cómo se carga y cuánto dura antes de contar con ella.",
+          "productSlug": "salzmann-3m-chaleco-para-correr-de-alta-visibilidad-chaleco-deportivo"
+        },
+        {
+          "heading": "Llevar lo imprescindible: cinturón o riñonera",
+          "body": "Un cinturón o riñonera sostiene móvil, llaves y un gel sin ocupar las manos. La ficha del Marloar lo presenta con tres bolsillos y un soft flask de 250 ml, y destaca que no rebota; la Salomon Pulse se describe como una riñonera suave y minimalista, y el Compressport Free Belt como ultraligero y sin costuras. Si llevas el móvil, comprueba en la ficha que cabe el tuyo.",
+          "productSlug": "marloar-cinturon-running-con-soft-flask-250-ml-incluido-2"
+        },
+        {
+          "heading": "Hidratarte sin mochila",
+          "body": "Una botella plegable se encoge a medida que bebes, así que molesta menos al correr. Las Aonijie de 170 a 250 ml pesan 33 g según la ficha. Para salidas de menos de una hora suelen bastar; si sales a más, mira un soft flask de mayor capacidad.",
+          "productSlug": "aonijie-2-unidades-170-250-ml-botellas-para-running-senderismo-maratho"
+        },
+        {
+          "heading": "Cómo decidir",
+          "body": "Si corres por carretera o zona con tráfico, empieza por la visibilidad: chaleco y luz. Si salidas largas, añade cinturón y botella. Para trayectos cortos por un parque iluminado, un brazalete o un bolsillo bastan."
+        }
+      ],
+      "conclusionHeading": "Qué llevar primero",
+      "conclusion": "La visibilidad va antes que el resto: un chaleco reflectante y una luz cubren lo esencial. El cinturón y la botella se añaden cuando las salidas se alargan. Varios de estos modelos los vende un tercero en Amazon.es; revisa envío y devolución en la ficha.",
+      "faqsHeading": "Preguntas frecuentes",
+      "faqs": [
+        {
+          "q": "¿Hace falta chaleco reflectante para correr de noche?",
+          "a": "Si corres cerca de vías con tráfico, es lo más sencillo para que te vean. La normativa y las recomendaciones pueden variar; consulta la de tu ayuntamiento."
+        },
+        {
+          "q": "¿Frontal o chaleco con luces?",
+          "a": "Cumplen funciones distintas: la frontal te deja ver el suelo y el chaleco te hace visible. En zonas oscuras conviene tener ambas."
+        },
+        {
+          "q": "¿Cinturón o riñonera?",
+          "a": "Para móvil y llaves bastan ambos; elige el que no te bote y que admita el tamaño de tu móvil, según indica cada ficha."
+        }
+      ]
+    },
 };
 
 export default async function BlogPostPage({ params }: Props) {
