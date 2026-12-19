@@ -6091,6 +6091,74 @@ const articleContent: Record<string, {
         }
       ]
     },
+  "gorro-de-natacion-de-silicona-como-elegir": {
+      "intro": "Muchas piscinas piden gorro, y es lo primero que se compra para nadar con regularidad. La silicona es el material más habitual en las fichas del catálogo. Esta guía repasa cinco modelos según lo que dice su ficha de Amazon; no los hemos probado. Revisa en cada ficha las tallas y la edad recomendada.",
+      "quickPicks": [
+        {
+          "productSlug": "arena-classic-silicone-gorro-de-natacion-unisex-gorro-de-natacion-para",
+          "text": "Arena Classic de silicona: material suave y elástico, ajuste universal y borde reforzado, según la ficha."
+        },
+        {
+          "productSlug": "speedo-unisex-plain-moulded-silicone-swimming-cap",
+          "text": "Speedo Plain Moulded: diseño 3D ergonómico; la silicona no engancha ni tira del cabello, según la ficha."
+        },
+        {
+          "productSlug": "speedo-unisex-gorro-de-natacion-para-pelo-largo",
+          "text": "Speedo para pelo largo: con espacio extra para recoger el pelo, según la ficha."
+        },
+        {
+          "productSlug": "lahtak-gorro-natacion-3d-silicona-con-proteccion-de-oidos-mujer-y-homb",
+          "text": "Lahtak 3D con bolsillos para las orejas y sin látex, según la ficha."
+        },
+        {
+          "productSlug": "arena-classic-silicone-junior-gorro-de-natacion-unisex-para-ninos-y-ni",
+          "text": "Arena Classic Junior: la versión para jóvenes nadadores, según la ficha."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "El gorro básico de silicona",
+          "body": "El Arena Classic se describe como un gorro de silicona de material suave, duradero y elástico, con ajuste universal y un borde reforzado. El Speedo Plain Moulded tiene un diseño 3D ergonómico y, según su ficha, la silicona no engancha ni tira del cabello y ayuda a proteger el pelo del cloro. Ambos sirven para sesiones habituales de natación.",
+          "productSlug": "arena-classic-silicone-gorro-de-natacion-unisex-gorro-de-natacion-para"
+        },
+        {
+          "heading": "Si tienes el pelo largo",
+          "body": "La ficha del Speedo para pelo largo explica que tiene espacio extra para meter el pelo sin perder la forma hidrodinámica, que es de silicona ligera y libre de látex, y que es fácil de poner y quitar sin enganchar el pelo.",
+          "productSlug": "speedo-unisex-gorro-de-natacion-para-pelo-largo"
+        },
+        {
+          "heading": "Con bolsillos para las orejas",
+          "body": "El Lahtak 3D es de una sola pieza, sin costuras. Según su ficha, los bolsillos cubren las orejas y ayudan a que entre menos agua en los oídos. Para colocarlo, la ficha recomienda ponerlo desde la frente, meter cada oreja en su bolsillo y sacar el aire.",
+          "productSlug": "lahtak-gorro-natacion-3d-silicona-con-proteccion-de-oidos-mujer-y-homb"
+        },
+        {
+          "heading": "Para niños y jóvenes",
+          "body": "El Arena Classic Junior es la versión para jóvenes nadadores del Arena Classic, con la misma silicona suave y ajuste universal, según la ficha. Comprueba la edad recomendada antes de comprar.",
+          "productSlug": "arena-classic-silicone-junior-gorro-de-natacion-unisex-para-ninos-y-ni"
+        },
+        {
+          "heading": "Qué mirar antes de comprar",
+          "body": "Fíjate en la talla o el ajuste, en si el gorro está libre de látex si hay alergia, en el espacio para el pelo largo y en si la piscina pide algún tipo concreto. Aclara el gorro con agua dulce tras cada uso; la ficha de cada modelo puede dar más pautas de cuidado."
+        }
+      ],
+      "conclusionHeading": "Qué elegir",
+      "conclusion": "Para empezar basta un gorro de silicona sencillo; si tienes el pelo largo o quieres cubrir las orejas, hay modelos pensados para eso. Algunos de estos productos los vende un tercero en Amazon.es; revisa envío y devolución en cada ficha.",
+      "faqsHeading": "Preguntas frecuentes",
+      "faqs": [
+        {
+          "q": "¿Silicona o látex?",
+          "a": "Las fichas de estos modelos son de silicona; algunas indican que están libres de látex, útil si hay alergia."
+        },
+        {
+          "q": "¿Hace falta gorro en la piscina?",
+          "a": "Muchas piscinas lo exigen. Consulta las normas de la tuya."
+        },
+        {
+          "q": "¿Sirve un gorro de adulto para un niño?",
+          "a": "Mejor uno de talla junior; la ficha indica la edad recomendada."
+        }
+      ]
+    },
 };
 
 export default async function BlogPostPage({ params }: Props) {

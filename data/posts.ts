@@ -1340,6 +1340,18 @@ categoryCta: { href: "/tienda", text: "Ver toda la tienda →" },
     relatedPosts: ["calentamiento-vuelta-calma-entrenar-casa", "estiramientos-despues-ejercicio"],
     categoryCta: { href: "/tienda/escalada-entrenamiento", text: "Ver material de escalada →" },
   },
+  {
+    slug: "gorro-de-natacion-de-silicona-como-elegir",
+    title: "Gorro de natación de silicona: cómo elegir uno para piscina",
+    seoTitle: "Gorro de natación de silicona: cómo elegir",
+    excerpt: "Pelo largo, protección de oídos, gorro junior o el básico de siempre: qué ofrece cada gorro de silicona del catálogo según su ficha y qué mirar antes de comprar.",
+    date: "2026-12-19",
+    category: "Entrenamiento",
+    readTime: "5 min",
+    relatedProducts: ["arena-classic-silicone-gorro-de-natacion-unisex-gorro-de-natacion-para", "speedo-unisex-plain-moulded-silicone-swimming-cap", "speedo-unisex-gorro-de-natacion-para-pelo-largo", "lahtak-gorro-natacion-3d-silicona-con-proteccion-de-oidos-mujer-y-homb", "arena-classic-silicone-junior-gorro-de-natacion-unisex-para-ninos-y-ni"],
+    relatedPosts: ["accesorios-natacion-pull-buoy-tabla-aletas-que-comprar", "calentamiento-vuelta-calma-entrenar-casa"],
+    categoryCta: { href: "/tienda/natacion", text: "Ver material de natación →" },
+  },
 ];
 
 export function getPostBySlug(slug: string): Post | undefined {
