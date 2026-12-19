@@ -1328,6 +1328,18 @@ categoryCta: { href: "/tienda", text: "Ver toda la tienda →" },
     relatedPosts: ["calentamiento-vuelta-calma-entrenar-casa", "estiramientos-despues-ejercicio"],
     categoryCta: { href: "/tienda/futbol-entrenamiento", text: "Ver material de fútbol →" },
   },
+  {
+    slug: "magnesio-bolsa-y-cepillo-para-escalada-boulder-que-comprar",
+    title: "Magnesio, bolsa de tiza y cepillo para boulder: qué comprar para empezar",
+    seoTitle: "Magnesio, bolsa y cepillo para boulder",
+    excerpt: "Bloque de magnesio o líquido, bolsa de tiza y cepillo: qué hace cada cosa en una sesión de boulder o entrenamiento y qué modelos del catálogo encajan.",
+    date: "2026-12-19",
+    category: "Entrenamiento",
+    readTime: "5 min",
+    relatedProducts: ["montalmo-bloques-de-magnesio-para-escalada-crossfit-calistenia-haltero", "yacuna-magnesio-liquido-400ml-2", "deuter-gravity-chalk-bag-i-bolsa-de-magnesio", "alpidex-bolsa-de-magnesio-con-3-x-chalk-ball-35-g-escalada-pink-power", "mammut-cepillo-boulder-de-la-marca", "igoera-juego-de-accesorios-boulder-con-bolsa-de-tiza-en-marron"],
+    relatedPosts: ["calentamiento-vuelta-calma-entrenar-casa", "estiramientos-despues-ejercicio"],
+    categoryCta: { href: "/tienda/escalada-entrenamiento", text: "Ver material de escalada →" },
+  },
 ];
 
 export function getPostBySlug(slug: string): Post | undefined {

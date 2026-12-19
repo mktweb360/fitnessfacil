@@ -6028,6 +6028,69 @@ const articleContent: Record<string, {
         }
       ]
     },
+  "magnesio-bolsa-y-cepillo-para-escalada-boulder-que-comprar": {
+      "intro": "Para empezar a hacer boulder o entrenar en rocódromo no hace falta mucho material: magnesio para el agarre, una bolsa donde llevarlo y un cepillo para limpiar las presas. Esta guía resume lo que dicen las fichas de Amazon de varios modelos de la tienda; no los hemos probado. No incluye cuerdas ni arneses, que conviene comprar con asesoramiento.",
+      "quickPicks": [
+        {
+          "productSlug": "montalmo-bloques-de-magnesio-para-escalada-crossfit-calistenia-haltero",
+          "text": "Bloques de carbonato de magnesio para escalada, crossfit, calistenia y halterofilia, según la ficha."
+        },
+        {
+          "productSlug": "yacuna-magnesio-liquido-400ml-2",
+          "text": "Magnesio líquido de 400 ml para entrenamientos de alta intensidad."
+        },
+        {
+          "productSlug": "deuter-gravity-chalk-bag-i-bolsa-de-magnesio",
+          "text": "Bolsa de magnesio con forro polar interior fino y ligero, según la ficha."
+        },
+        {
+          "productSlug": "alpidex-bolsa-de-magnesio-con-3-x-chalk-ball-35-g-escalada-pink-power",
+          "text": "Bolsa de magnesio con 3 bolas de magnesio de 35 g, según la ficha."
+        },
+        {
+          "productSlug": "mammut-cepillo-boulder-de-la-marca",
+          "text": "Cepillo de boulder con cerdas más largas al frente para alargar su vida útil."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Magnesio: bloque, bolas o líquido",
+          "body": "El magnesio seca las manos y mejora el agarre. Un bloque de carbonato de magnesio es lo más tradicional; la ficha de Montalmo lo presenta como puro, útil también para crossfit, calistenia y halterofilia. El magnesio líquido, como el Yacuna de 400 ml, se describe para entrenos de alta intensidad con adherencia extrema. Si entrenas en un rocódromo, pregunta qué tipo de magnesio admiten.",
+          "productSlug": "montalmo-bloques-de-magnesio-para-escalada-crossfit-calistenia-haltero"
+        },
+        {
+          "heading": "Bolsa de magnesio",
+          "body": "La bolsa lleva el magnesio a la cintura. La Deuter Gravity Chalk Bag se presenta con forro polar interior fino y ligero, y la Alpidex trae la bolsa con 3 bolas de magnesio de 35 g, según su ficha.",
+          "productSlug": "deuter-gravity-chalk-bag-i-bolsa-de-magnesio"
+        },
+        {
+          "heading": "Cepillo para presas",
+          "body": "Después de varios intentos, las presas se llenan de magnesio y de sudor; un cepillo las limpia. La ficha del cepillo Mammut destaca que las cerdas más largas al frente extienden la vida del cepillo. Un pack de bolsa, cepillo y accesorios, como el Igoera, evita comprar cada pieza por separado.",
+          "productSlug": "mammut-cepillo-boulder-de-la-marca"
+        },
+        {
+          "heading": "Cómo decidir",
+          "body": "Para empezar, un bloque o bolas de magnesio, una bolsa y un cepillo bastan. Si entrenas en un rocódromo cubierto, mira antes qué tipo de magnesio admiten."
+        }
+      ],
+      "conclusionHeading": "Qué comprar",
+      "conclusion": "Magnesio, bolsa y cepillo son el kit básico de boulder. Varios de estos modelos los vende un tercero en Amazon.es; revisa envío y devolución en cada ficha. Para cuerdas, arneses o material de seguridad, consulta con tu rocódromo o un monitor.",
+      "faqsHeading": "Preguntas frecuentes",
+      "faqs": [
+        {
+          "q": "¿Qué magnesio es mejor, bloque o líquido?",
+          "a": "Depende del uso: el bloque es lo tradicional, y el líquido se presenta para entrenos intensos. Algunos rocódromos tienen preferencias; pregúntales."
+        },
+        {
+          "q": "¿Para qué sirve el cepillo?",
+          "a": "Para limpiar las presas de magnesio y suciedad, según las fichas."
+        },
+        {
+          "q": "¿Hace falta bolsa de magnesio?",
+          "a": "Es lo más cómodo para llevar el magnesio durante la escalada; las fichas ofrecen bolsas solas o con bolas."
+        }
+      ]
+    },
 };
 
 export default async function BlogPostPage({ params }: Props) {
