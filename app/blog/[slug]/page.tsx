@@ -5892,6 +5892,142 @@ const articleContent: Record<string, {
         }
       ]
     },
+  "esterilla-de-yoga-toalla-o-esterilla-de-viaje-que-elegir": {
+      "intro": "No todo el mundo necesita la misma esterilla. Para practicar en casa, viajar o evitar resbalar con el sudor, hay opciones distintas. Esta guía resume lo que dicen las fichas de Amazon de varios modelos de la tienda; no los hemos probado.",
+      "quickPicks": [
+        {
+          "productSlug": "yogati-esterilla-yoga-antideslizante-con-correa-esterilla-fitness-idea",
+          "text": "Esterilla de 6 mm que, según la ficha, amortigua el contacto con suelos duros y es cómoda para rodillas, manos y codos."
+        },
+        {
+          "productSlug": "funlife-esterilla-de-yoga-xxl-190-x-66-cm-10-mm-extragruesa-y-plegable",
+          "text": "Esterilla XXL de 190 x 66 cm y 10 mm, plegable en lugar de enrollable, según la ficha."
+        },
+        {
+          "productSlug": "inufysoul-esterilla-de-yoga-antideslizante-plegable-de-tpe-reciclable",
+          "text": "Esterilla plegable de TPE, descrita como no tóxica y sin olor."
+        },
+        {
+          "productSlug": "jooeer-esterilla-de-yoga-de-viaje-1-5mm-espesor-esterilla-plegable-ant",
+          "text": "Esterilla de viaje de 183 x 61 cm y 1,5 mm, fina y plegable."
+        },
+        {
+          "productSlug": "nirvanashape-toalla-de-yoga-antideslizante",
+          "text": "Toalla antideslizante con nódulos que la mantienen firme sobre la esterilla, según la ficha."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Para casa: grosor y comodidad",
+          "body": "Si practicas en el suelo de casa, el grosor importa para las rodillas y las manos. La ficha de la Yogati de 6 mm habla de amortiguar el contacto con suelos duros, y la FunLife es más gruesa, de 10 mm y 190 x 66 cm, y se pliega en lugar de enrollarse. Más grosor da más amortiguación, pero menos contacto con el suelo en posturas de equilibrio.",
+          "productSlug": "yogati-esterilla-yoga-antideslizante-con-correa-esterilla-fitness-idea"
+        },
+        {
+          "heading": "Material: TPE y plegables",
+          "body": "La InufySoul se presenta como esterilla plegable de TPE no tóxica y sin olor. Las plegables se guardan más fácilmente en un armario; las enrolladas, en cambio, quedan más planas al extenderlas. Mira el material en la ficha si te molesta el olor del PVC.",
+          "productSlug": "inufysoul-esterilla-de-yoga-antideslizante-plegable-de-tpe-reciclable"
+        },
+        {
+          "heading": "Para viajar: fina y plegable",
+          "body": "Una esterilla de viaje se pliega y cabe en la maleta. La Jooeer mide 183 x 61 cm con 1,5 mm de grosor, según la ficha, y la Lotuscrafts Arise Travel también se pliega. Son finas, así que pierden amortiguación: úsalas sobre una superficie blanda o como cubierta de otra esterilla.",
+          "productSlug": "jooeer-esterilla-de-yoga-de-viaje-1-5mm-espesor-esterilla-plegable-ant"
+        },
+        {
+          "heading": "Toalla antideslizante: agarre si sudas",
+          "body": "La toalla de yoga se coloca sobre la esterilla y absorbe el sudor. La ficha de la NirvanaShape habla de nódulos que la mantienen firme, y la de la Amazon Basics, de una superficie texturizada para un mejor agarre. Es una buena solución si practicas yoga caliente o resbalas.",
+          "productSlug": "nirvanashape-toalla-de-yoga-antideslizante"
+        },
+        {
+          "heading": "Cómo decidir",
+          "body": "Para casa, una esterilla de 6 mm es un punto de partida razonable; si necesitas más amortiguación, una más gruesa. Para viajar, una de 1,5 mm o una toalla. Si resbalas, la toalla antideslizante sobre la esterilla."
+        }
+      ],
+      "conclusionHeading": "Qué elegir",
+      "conclusion": "Una esterilla de grosor medio cubre la mayoría de usos en casa. La de viaje y la toalla son complementos. Muchos de estos modelos los vende un tercero en Amazon.es; revisa envío y devolución en cada ficha.",
+      "faqsHeading": "Preguntas frecuentes",
+      "faqs": [
+        {
+          "q": "¿Qué grosor de esterilla conviene?",
+          "a": "Las fichas de esta guía van de 1,5 mm (viaje) a 10 mm (extragruesa); 6 mm es un punto medio habitual para practicar en casa."
+        },
+        {
+          "q": "¿Para qué sirve la toalla de yoga?",
+          "a": "Para dar agarre y absorber el sudor encima de la esterilla; las fichas hablan de superficies texturizadas o con nódulos."
+        },
+        {
+          "q": "¿Esterilla enrollable o plegable?",
+          "a": "La plegable se guarda mejor y se lleva a viajar; la enrollable queda más plana al extenderla."
+        }
+      ]
+    },
+  "porteria-de-futbol-plegable-para-ninos-jardin-como-elegir": {
+      "intro": "Para jugar o entrenar al fútbol en el jardín, la terraza o el parque, una portería plegable es la compra más práctica. Cambian el tamaño, el número de porterías por set y la forma de montarlas. Estos datos son los de cada ficha de Amazon; los modelos no se han probado.",
+      "quickPicks": [
+        {
+          "productSlug": "happy-jump-porteria-de-futbol-pop-up-plegable",
+          "text": "Portería pop-up plegable de 5' x 3'6\", según la ficha más grande que la de 1 metro habitual."
+        },
+        {
+          "productSlug": "umbro-porteria-de-futbol-50-x-44-x-44-cm-plegable-para-ninos-y-adultos",
+          "text": "Portería de 50 x 44 x 44 cm, plegable, pensada para niños."
+        },
+        {
+          "productSlug": "hudora-conjunto-de-2-porterias-de-futbol-plegables-i-set-de-porterias",
+          "text": "Set de 2 porterías plegables, fáciles de llevar al jardín, parque o playa, según la ficha."
+        },
+        {
+          "productSlug": "naycache-porteria-futbol-ninos-120x90-cm-juego-de-2-porterias-plegable",
+          "text": "Juego de 2 porterías de 120 x 90 cm que se pliegan sin herramientas y caben en una bolsa."
+        },
+        {
+          "productSlug": "hudora-porteria-de-futbol-pro-tect-240-gran-porteria-de-futbol-para-ni",
+          "text": "Portería de montaje por clic, en 3 tamaños, según la ficha."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Pop-up: rápidas de montar",
+          "body": "Las porterías pop-up se despliegan solas y se recogen en un círculo plano. La Happy Jump se describe como de 5' x 3'6\", más grande que la portería de 1 metro habitual, y es plegable. Son cómodas para llevar al parque.",
+          "productSlug": "happy-jump-porteria-de-futbol-pop-up-plegable"
+        },
+        {
+          "heading": "Sets de dos porterías",
+          "body": "Un set de dos permite jugar partidos en vez de solo tirar a puerta. La Hudora de dos porterías plegables se presenta como ideal para jardín, parque, patio o playa, y la Naycache de 120 x 90 cm, como un juego de dos que se pliega en segundos sin herramientas y cabe en su bolsa de transporte.",
+          "productSlug": "hudora-conjunto-de-2-porterias-de-futbol-plegables-i-set-de-porterias"
+        },
+        {
+          "heading": "Más grande y con montaje por clic",
+          "body": "Para los niños mayores, la Hudora Pro Tect 240 es una portería de montaje por clic que, según la ficha, existe en 3 tamaños. Es más estable que las ligeras, pero también más voluminosa para guardar.",
+          "productSlug": "hudora-porteria-de-futbol-pro-tect-240-gran-porteria-de-futbol-para-ni"
+        },
+        {
+          "heading": "Con diana para practicar la puntería",
+          "body": "La Kidodo tiene una cara abierta y otra con diana y zonas de tiro, para variar el juego.",
+          "productSlug": "kidodo-porteria-de-futbol-para-ninos-plegable-y-portatil-con-diana-par"
+        },
+        {
+          "heading": "Cómo decidir",
+          "body": "Mide el espacio disponible, decide si quieres una o dos porterías y piensa dónde vas a guardarlas. Para niños pequeños, las pequeñas bastan; para entrenar con balón del número 5, mira un tamaño mayor. Y si juegas sobre hierba o césped, comprueba que la ficha incluya piquetas o sujeción."
+        }
+      ],
+      "conclusionHeading": "Qué comprar",
+      "conclusion": "Para el jardín, un set de dos porterías plegables es lo más versátil; para entrenar la puntería, una con diana. Varios modelos los vende un tercero en Amazon.es; revisa envío y devolución en la ficha.",
+      "faqsHeading": "Preguntas frecuentes",
+      "faqs": [
+        {
+          "q": "¿Qué tamaño de portería conviene para niños?",
+          "a": "Depende de la edad y del espacio. Las fichas de la tienda van de 50 cm a más de 1,5 m de ancho; mira las medidas concretas antes de comprar."
+        },
+        {
+          "q": "¿Una portería o dos?",
+          "a": "Dos permiten jugar partidos; una sola vale para practicar tiros y paradas."
+        },
+        {
+          "q": "¿Se pueden guardar fácilmente?",
+          "a": "Las fichas indican que las plegables caben en una bolsa o se recogen a un tamaño compacto."
+        }
+      ]
+    },
 };
 
 export default async function BlogPostPage({ params }: Props) {
