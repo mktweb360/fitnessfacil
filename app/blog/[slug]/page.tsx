@@ -5766,6 +5766,132 @@ const articleContent: Record<string, {
         }
       ]
     },
+  "rodillo-bicicleta-casa-accesorios-ventilador-soporte-sensor": {
+      "intro": "Un rodillo convierte tu bicicleta en una máquina de entrenar en casa, pero el rodillo solo es la mitad de la compra: sin ventilación ni algo que mirar, las sesiones se hacen largas. Esta guía repasa qué mirar en el rodillo y qué accesorios encajan. Los datos son los de cada ficha de Amazon; no hemos probado estos modelos.",
+      "quickPicks": [
+        {
+          "productSlug": "relaxdays-rodillo-bicicleta-6-cambios-rueda-26-28-pulgadas-entrenamien",
+          "text": "Rodillo de acero con cierre rápido, para ruedas de 26 a 28 pulgadas, según la ficha."
+        },
+        {
+          "productSlug": "m-wave-yoke-n-roll-65-rodillo-de-entrenamiento-de-bicicleta-unisex-adu",
+          "text": "Rodillo para 26\"-29\" con longitud ajustable sin herramientas y funcionamiento silencioso, según la ficha."
+        },
+        {
+          "productSlug": "wahoo-fitness-kickr-headwind-ventilatore-bluetooth-unisex-adulto-nero",
+          "text": "Ventilador de flujo dirigido con velocidad de aire superior a 48 km/h, según la ficha."
+        },
+        {
+          "productSlug": "cycplus-ventilador-ciclismo-indoor-motor-bldc-5-velocidades-silencioso",
+          "text": "Ventilador con 5 velocidades y vientos de hasta 50 km/h, según la ficha."
+        },
+        {
+          "productSlug": "tendak-soporte-tablet-bicicleta-estatica-rotacion-360-soporte-tablets",
+          "text": "Soporte de tablet con abrazadera para tubos de 15 a 56 mm."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "El rodillo: compatibilidad antes que nada",
+          "body": "Antes de elegir, comprueba que tu bicicleta cabe. La ficha del Relaxdays indica ruedas de 26 a 28 pulgadas y pide un eje hueco para montarlo; el M-Wave Yoke'n'Roll se presenta para 26\"-29\" y con longitud ajustable a la distancia entre ejes sin herramientas. Si tu bici tiene eje pasante, revisa que el modelo lo admita en la ficha antes de pedir.",
+          "productSlug": "relaxdays-rodillo-bicicleta-6-cambios-rueda-26-28-pulgadas-entrenamien"
+        },
+        {
+          "heading": "Ventilador: la diferencia en sesiones largas",
+          "body": "En casa no hay viento de cara, y se nota en el calor. Wahoo describe su Kickr Headwind como un ventilador de flujo dirigido, con velocidad de aire superior a 48 km/h. El Cycplus anuncia vientos de hasta 50 km/h y cinco velocidades. Cualquier ventilador doméstico sirve para empezar; estos son los pensados para el ciclismo indoor.",
+          "productSlug": "wahoo-fitness-kickr-headwind-ventilatore-bluetooth-unisex-adulto-nero"
+        },
+        {
+          "heading": "Soporte de tablet: algo que mirar",
+          "body": "Un soporte de tablet convierte la sesión en una serie o una clase en vídeo. La ficha del Tendak lo describe con abrazadera para tubos de 15 a 56 mm y superficies planas de hasta 50 mm, y la del Cenawin como un soporte giratorio de 360°. Mide el manillar o el tubo donde lo vas a sujetar antes de comprar.",
+          "productSlug": "tendak-soporte-tablet-bicicleta-estatica-rotacion-360-soporte-tablets"
+        },
+        {
+          "heading": "Sensor de velocidad y cadencia",
+          "body": "Si quieres datos sin comprar un rodillo inteligente, un sensor de cadencia envía la información por Bluetooth o ANT+ a una app. La ficha del Cycplus lo presenta compatible con equipos y aplicaciones que recogen velocidad o cadencia por esos protocolos. Comprueba que tu app o reloj usa el mismo protocolo.",
+          "productSlug": "sensor-de-velocidad-y-cadencia-de-ciclismo-cycplus-bluetooth-ant-senso"
+        },
+        {
+          "heading": "Cómo decidir",
+          "body": "Primero el rodillo, con la compatibilidad de tu bici confirmada. Después el ventilador, que es el accesorio que más se echa de menos, y el soporte de tablet. El sensor es opcional y solo compensa si vas a usar una app de entrenamiento."
+        }
+      ],
+      "conclusionHeading": "Qué comprar y en qué orden",
+      "conclusion": "Rodillo y ventilador forman el núcleo; el soporte y el sensor son comodidad y datos. Varios de estos modelos los vende un tercero en Amazon.es; revisa envío y devolución en cada ficha antes de comprar.",
+      "faqsHeading": "Preguntas frecuentes",
+      "faqs": [
+        {
+          "q": "¿Qué necesito para usar mi bicicleta en un rodillo?",
+          "a": "Un rodillo compatible con el tamaño de tu rueda y con tu eje. Cada ficha indica las medidas admitidas."
+        },
+        {
+          "q": "¿Hace falta ventilador?",
+          "a": "No es obligatorio, pero sin ventilación en casa se pasa calor enseguida; por eso es el accesorio más habitual."
+        },
+        {
+          "q": "¿Para qué sirve un sensor de cadencia?",
+          "a": "Para registrar velocidad o cadencia en una app o reloj compatible; no cambia la dureza del entrenamiento."
+        }
+      ]
+    },
+  "pelotas-de-padel-y-tenis-como-elegir": {
+      "intro": "Las pelotas de pádel y de tenis se parecen, pero no son la misma. Elegir bien depende del deporte, de la superficie y de si juegas partidos o entrenas. Aquí resumimos lo que dicen las fichas de Amazon de varios modelos de la tienda; no los hemos probado.",
+      "quickPicks": [
+        {
+          "productSlug": "dunlop-pelotas-de-padel-team-padel-3-pelotas",
+          "text": "Dunlop Team Padel: construcción específica para un rendimiento controlable en pádel, según la ficha."
+        },
+        {
+          "productSlug": "head-padel-one-balls",
+          "text": "Head Padel One: velocidad equilibrada y buen control, según la ficha."
+        },
+        {
+          "productSlug": "wilson-premier-padel-speed-3-ball-can",
+          "text": "Wilson Premier Padel Speed: pensada para intercambios rápidos y dinámicos."
+        },
+        {
+          "productSlug": "palbea-pro-padel-pelotas-de-padel-aprobadas-por-la-fip-1-tubo-x-3-pelo",
+          "text": "Palbea Pro Padel: aprobadas por la Federación Internacional de Padel, según la ficha."
+        },
+        {
+          "productSlug": "dunlop-pelotas-de-tenis-stage-1-green-3-pelotas",
+          "text": "Dunlop Stage 1 Green: pelota de aprendizaje para juniors y principiantes."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Pelotas de pádel",
+          "body": "La ficha de las Dunlop Team Padel habla de una construcción específica para el pádel; la de Head Padel One, de velocidad equilibrada y control, y la de Wilson Premier Padel Speed, de un juego más rápido. La Palbea Pro indica aprobación de la FIP para torneos internacionales, un dato útil si juegas en competición. Para partidos de club, cualquiera de estas encaja; mira el número de pelotas por tubo.",
+          "productSlug": "dunlop-pelotas-de-padel-team-padel-3-pelotas"
+        },
+        {
+          "heading": "Pelotas de tenis",
+          "body": "Las Dunlop ATP Championship se presentan como fiables para partidos y entrenamiento de jugadores de club y ocio, y las Wilson Tour Slam como válidas para todo tipo de superficie, en entrenamiento o competición. Para quien empieza, la Dunlop Stage 1 Green es una pelota de aprendizaje para juniors y principiantes desde unos 8 años en pista completa.",
+          "productSlug": "dunlop-pelotas-de-tenis-atp-championship-8-pelotas-2-x-4"
+        },
+        {
+          "heading": "Cómo decidir",
+          "body": "Compra la pelota del deporte que juegas: las fichas distinguen entre pádel y tenis. Si juegas torneos, comprueba la homologación; para entrenar, un lote grande ahorra viajes a la tienda. Si dudas, elige un tubo pequeño antes de comprar muchos."
+        }
+      ],
+      "conclusionHeading": "Qué comprar",
+      "conclusion": "Para empezar, un tubo del deporte que juegas basta. Las pelotas con aprobación de federación solo importan si compites. Revisa en cada ficha cuántas pelotas trae el tubo o pack y quién vende; algunos modelos los vende un tercero en Amazon.es.",
+      "faqsHeading": "Preguntas frecuentes",
+      "faqs": [
+        {
+          "q": "¿Puedo usar pelotas de tenis para jugar al pádel?",
+          "a": "Las fichas distinguen pelotas de pádel y de tenis. Para pádel, lo más seguro es comprar las que el fabricante indica para ese deporte."
+        },
+        {
+          "q": "¿Qué significa que una pelota esté aprobada por la FIP?",
+          "a": "Que la Federación Internacional de Padel la ha homologado, según indica la ficha de Palbea. Solo importa si juegas torneos."
+        },
+        {
+          "q": "¿Qué pelota de tenis es mejor para principiantes?",
+          "a": "Las fichas de aprendizaje, como la Dunlop Stage 1 Green, están pensadas para niños y quienes empiezan."
+        }
+      ]
+    },
 };
 
 export default async function BlogPostPage({ params }: Props) {
