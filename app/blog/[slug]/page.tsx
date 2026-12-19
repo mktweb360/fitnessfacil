@@ -6159,6 +6159,78 @@ const articleContent: Record<string, {
         }
       ]
     },
+  "cinturon-de-running-con-botella-que-elegir": {
+      "intro": "Para salidas largas hace falta llevar móvil, llaves y agua sin que nada rebote en la cintura. Hay tres soluciones habituales: cinturones con bolsillos, cinturones con botella blanda incluida y botellas blandas sueltas. Esta guía repasa seis productos según sus fichas de Amazon; no los hemos probado. Revisa en cada ficha las tallas y las medidas.",
+      "quickPicks": [
+        {
+          "productSlug": "marloar-cinturon-running-con-soft-flask-250-ml-incluido-2",
+          "text": "Cinturón Marloar con 3 bolsillos y soft flask de 250 ml incluida, según la ficha."
+        },
+        {
+          "productSlug": "salomon-pulse-cinturon-unisexo-trail-running-senderismo-mtb-ajuste-2",
+          "text": "Salomon Pulse: riñonera minimalista con dos bolsillos elásticos para botellas de 500 ml, según la ficha."
+        },
+        {
+          "productSlug": "hanker-rinonera-running-unisex-con-cinturon-porta-movil-geles-y-llaves",
+          "text": "Riñonera Hanker con compartimento trasero para botellas de hasta 500 ml, según la ficha."
+        },
+        {
+          "productSlug": "compressport-free-belt-cinturon-para-correr-ciclismo-y-escalada-m-l",
+          "text": "Compressport Free Belt: cinturón ultraligero y sin costuras, según la ficha."
+        },
+        {
+          "productSlug": "shapeheart-soft-flask-running-300-ml-botella-blanda-plegable-sin-bpa",
+          "text": "Shapeheart Soft Flask de 300 ml, que pesa 30 g vacía, según la ficha."
+        },
+        {
+          "productSlug": "aonijie-2-unidades-170-250-ml-botellas-para-running-senderismo-maratho",
+          "text": "Aonijie: dos botellas plegables de 170 y 250 ml, de 33 g, según la ficha."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Cinturón con botella incluida",
+          "body": "Si quieres una solución cerrada, el cinturón de Marloar trae, según su ficha, dos bolsillos delanteros para móvil, llaves o tarjetas, un bolsillo trasero amplio y una soft flask de 250 ml. Se presenta como una alternativa a la mochila para running y trail.",
+          "productSlug": "marloar-cinturon-running-con-soft-flask-250-ml-incluido-2"
+        },
+        {
+          "heading": "Riñonera para botellas de 500 ml",
+          "body": "La Salomon Pulse es, según su ficha, una riñonera minimalista de tejido ligero y elástico en 4 direcciones, con dos bolsillos horizontales para botellas de 500 ml. La Hanker tiene un compartimento trasero para botellas de hasta 500 ml y compartimentos para móvil, llaves y geles.",
+          "productSlug": "salomon-pulse-cinturon-unisexo-trail-running-senderismo-mtb-ajuste-2"
+        },
+        {
+          "heading": "Cinturón sin botella",
+          "body": "Si solo necesitas llevar el móvil y las llaves, el Compressport Free Belt se describe como ultraligero y sin costuras, con un compartimento alrededor de la cintura y bolsillos estructurados para que no se muevan ni giren.",
+          "productSlug": "compressport-free-belt-cinturon-para-correr-ciclismo-y-escalada-m-l"
+        },
+        {
+          "heading": "Botellas blandas sueltas",
+          "body": "Una soft flask se encoge al beber y se guarda plegada. La Shapeheart tiene 300 ml, pesa 30 g vacía y, según su ficha, ocupa 7 x 19 cm plegada. El pack de Aonijie son dos botellas de 170 y 250 ml de 33 g, que según su ficha caben en la mayoría de chalecos, cinturones o bolsillos de mochila.",
+          "productSlug": "shapeheart-soft-flask-running-300-ml-botella-blanda-plegable-sin-bpa"
+        },
+        {
+          "heading": "Qué mirar antes de comprar",
+          "body": "Mide el contorno de cintura y compara con la talla de la ficha. Comprueba la capacidad de los bolsillos para tu móvil, si la botella entra en el bolsillo (por ejemplo, de 500 ml) y si se ofrece cinturón con botella o solo cinturón. Prueba en casa con las llaves y el móvil para ver si rebota."
+        }
+      ],
+      "conclusionHeading": "Qué elegir",
+      "conclusion": "Para un primer cinturón, uno con botella incluida resuelve de golpe la hidratación; la riñonera con bolsillos para 500 ml da más margen para distancias largas. Algunos de estos productos los vende un tercero en Amazon.es; revisa envío y devolución en cada ficha.",
+      "faqsHeading": "Preguntas frecuentes",
+      "faqs": [
+        {
+          "q": "¿Riñonera o cinturón con botella?",
+          "a": "La riñonera lleva más cosas; el cinturón con botella es más compacto. Depende de la distancia y de lo que quieras llevar."
+        },
+        {
+          "q": "¿Qué es una soft flask?",
+          "a": "Una botella blanda y plegable que se encoge al beber, según las fichas."
+        },
+        {
+          "q": "¿Rebotan estos cinturones?",
+          "a": "Las fichas hablan de ajuste firme y poco rebote, pero depende de la talla y de lo que lleves dentro."
+        }
+      ]
+    },
 };
 
 export default async function BlogPostPage({ params }: Props) {

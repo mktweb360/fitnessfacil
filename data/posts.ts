@@ -1352,6 +1352,18 @@ categoryCta: { href: "/tienda", text: "Ver toda la tienda →" },
     relatedPosts: ["accesorios-natacion-pull-buoy-tabla-aletas-que-comprar", "calentamiento-vuelta-calma-entrenar-casa"],
     categoryCta: { href: "/tienda/natacion", text: "Ver material de natación →" },
   },
+  {
+    slug: "cinturon-de-running-con-botella-que-elegir",
+    title: "Cinturón de running con botella: riñonera, soft flask y qué llevar",
+    seoTitle: "Cinturón de running con botella: qué elegir",
+    excerpt: "Riñonera para móvil y llaves, cinturón con soft flask incluida o botella blanda por separado: qué ofrece cada opción del catálogo según su ficha y qué mirar antes de comprar.",
+    date: "2026-12-19",
+    category: "Running",
+    readTime: "5 min",
+    relatedProducts: ["marloar-cinturon-running-con-soft-flask-250-ml-incluido-2", "salomon-pulse-cinturon-unisexo-trail-running-senderismo-mtb-ajuste-2", "hanker-rinonera-running-unisex-con-cinturon-porta-movil-geles-y-llaves", "compressport-free-belt-cinturon-para-correr-ciclismo-y-escalada-m-l", "shapeheart-soft-flask-running-300-ml-botella-blanda-plegable-sin-bpa", "aonijie-2-unidades-170-250-ml-botellas-para-running-senderismo-maratho"],
+    relatedPosts: ["correr-de-noche-visibilidad-hidratacion-que-llevar", "accesorios-natacion-pull-buoy-tabla-aletas-que-comprar"],
+    categoryCta: { href: "/tienda/running", text: "Ver material de running →" },
+  },
 ];
 
 export function getPostBySlug(slug: string): Post | undefined {
