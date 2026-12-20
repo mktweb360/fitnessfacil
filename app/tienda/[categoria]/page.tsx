@@ -6,6 +6,7 @@ import { categories, getProductsByCategory, products } from "@/data/products";
 import { posts } from "@/data/posts";
 import ProductCard from "@/components/ProductCard";
 import CategoryBanner from "@/components/CategoryBanner";
+import InfiniteGrid from "@/components/InfiniteGrid";
 import { postImage } from "@/lib/postImage";
 import { categoryContent } from "@/data/category-content";
 
@@ -256,11 +257,11 @@ export default async function CategoryPage({ params }: Props) {
               </p>
             </div>
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-5">
+            <InfiniteGrid>
               {catProducts.map((p) => (
                 <ProductCard key={p.slug} product={p} />
               ))}
-            </div>
+            </InfiniteGrid>
 
             {guide && (
               <div className="mt-10">
