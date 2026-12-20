@@ -1,3 +1,4 @@
+import { productImage } from "@/lib/productImage";
 import Link from "next/link";
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
@@ -6450,7 +6451,7 @@ export default async function BlogPostPage({ params }: Props) {
   ];
   const promo = pickPromo(slug);
   const promoHref = promoUrl(promo, "fitnessfacil.es", slug);
-  const sidebarProducts = relatedProducts.map((p) => p && ({ slug: p.slug, name: p.name, href: `/tienda/${p.categorySlug}/${p.slug}`, image: p.image })).filter(Boolean) as { slug: string; name: string; href: string; image?: string }[];
+  const sidebarProducts = relatedProducts.map((p) => p && ({ slug: p.slug, name: p.name, href: `/tienda/${p.categorySlug}/${p.slug}`, image: productImage(p) })).filter(Boolean) as { slug: string; name: string; href: string; image?: string }[];
   const relatedSlugs = new Set([post.slug, ...relatedPosts.map((p) => p!.slug)]);
   // Ventana circular desde la posición del artículo: así todos los artículos de la categoría reciben enlaces entrantes (antes todos enlazaban a los mismos 6).
   const postIdx = posts.findIndex((p) => p.slug === post.slug);
