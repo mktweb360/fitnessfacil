@@ -34,6 +34,9 @@ export default function Header() {
             <Link href="/tienda" className="text-gray-700 hover:text-green-700 font-medium transition-colors">
               Tienda
             </Link>
+            <Link href="/#destacados" className="text-gray-700 hover:text-green-700 font-medium transition-colors">
+              Destacados
+            </Link>
             <Link href="/blog" className="text-gray-700 hover:text-green-700 font-medium transition-colors">
               Blog
             </Link>
@@ -66,6 +69,7 @@ export default function Header() {
         {menuOpen && (
           <div className="md:hidden py-4 border-t border-gray-100 flex flex-col gap-4">
             <Link href="/tienda" className="text-gray-700 font-medium" onClick={() => setMenuOpen(false)}>Tienda</Link>
+            <Link href="/#destacados" className="text-gray-700 font-medium" onClick={() => setMenuOpen(false)}>Destacados</Link>
             <Link href="/blog" className="text-gray-700 font-medium" onClick={() => setMenuOpen(false)}>Blog</Link>
             <Link href="/sobre-nosotros" className="text-gray-700 font-medium" onClick={() => setMenuOpen(false)}>Sobre nosotros</Link>
             <Link href="/contacto" className="text-gray-700 font-medium" onClick={() => setMenuOpen(false)}>Contacto</Link>
