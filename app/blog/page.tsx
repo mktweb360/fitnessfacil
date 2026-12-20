@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { posts } from "@/data/posts";
+import { postImage } from "@/lib/postImage";
 
 export const metadata: Metadata = {
   title: "Blog de fitness en casa: rutinas y guías",
@@ -48,10 +49,10 @@ export default function BlogPage() {
               href={`/blog/${post.slug}`}
               className="group bg-white border border-gray-200 hover:border-green-300 hover:shadow-md rounded-xl overflow-hidden transition-all"
             >
-              {post.image && (
+              {postImage(post) && (
                 <div className="overflow-hidden bg-gray-100">
                   <img
-                    src={post.image}
+                    src={postImage(post)}
                     alt={post.title}
                     className="w-full h-44 object-cover group-hover:scale-105 transition-transform duration-300"
                     loading="lazy"

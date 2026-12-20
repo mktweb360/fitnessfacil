@@ -36,7 +36,7 @@ export default function OffersSlider({ slides, intervalMs = 4000 }: Props) {
 
   return (
     <div
-      className="relative w-full h-full min-h-[360px] md:min-h-[420px] rounded-2xl overflow-hidden shadow-md group"
+      className="relative w-full aspect-[16/9] md:aspect-[2/1] rounded-2xl overflow-hidden shadow-md group"
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}
     >

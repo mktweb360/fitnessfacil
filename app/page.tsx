@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { categories, getFeaturedProducts, getProductsByCategory } from "@/data/products";
 import { getLatestPosts } from "@/data/posts";
+import { postImage } from "@/lib/postImage";
 import ProductCard from "@/components/ProductCard";
 import HeroBackground from "@/components/HeroBackground";
 import EmailCaptureSection from "@/components/EmailCaptureSection";
@@ -126,26 +127,22 @@ export default function HomePage() {
           {/* Slider de ofertas destacadas — 75% */}
           <div className="w-full md:w-3/4">
             <OffersSlider slides={offerSlides} intervalMs={4000} />
-          </div>
-        </div>
-      </section>
-
-      {/* FEATURED PRODUCTS */}
-      <section className="bg-gray-50 py-16">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex items-end justify-between mb-8">
-            <div>
-              <h2 className="text-3xl font-extrabold text-gray-900">Productos destacados</h2>
-              <p className="text-gray-600 mt-1">Una selección de nuestro catálogo</p>
+            <div className="mt-8">
+              <div className="flex items-end justify-between mb-4">
+                <div>
+                  <h2 className="text-2xl font-extrabold text-gray-900">Productos destacados</h2>
+                  <p className="text-gray-600 text-sm mt-1">Una selección de nuestro catálogo</p>
+                </div>
+                <Link href="/tienda" className="text-green-700 hover:text-green-900 font-semibold text-sm hidden sm:block">
+                  Ver todo →
+                </Link>
+              </div>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                {featured.map((p) => (
+                  <ProductCard key={p.slug} product={p} />
+                ))}
+              </div>
             </div>
-            <Link href="/tienda" className="text-green-700 hover:text-green-900 font-semibold text-sm hidden sm:block">
-              Ver todo →
-            </Link>
-          </div>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-            {featured.map((p) => (
-              <ProductCard key={p.slug} product={p} />
-            ))}
           </div>
         </div>
       </section>
@@ -166,21 +163,33 @@ export default function HomePage() {
             <Link
               key={post.slug}
               href={`/blog/${post.slug}`}
-              className="group bg-white border border-gray-200 hover:border-green-300 hover:shadow-md rounded-xl p-6 transition-all"
+              className="group flex gap-4 bg-white border border-gray-200 hover:border-green-300 hover:shadow-md rounded-xl p-4 sm:p-5 transition-all"
             >
-              <span className="text-xs font-semibold text-green-700 bg-green-50 px-2 py-0.5 rounded-full">
-                {post.category}
-              </span>
-              <h3 className="font-bold text-gray-900 mt-3 mb-2 group-hover:text-green-700 transition-colors leading-snug">
-                {post.title}
-              </h3>
-              <p className="text-sm text-gray-600 line-clamp-2">{post.excerpt}</p>
-              <div className="flex items-center gap-3 mt-4 text-xs text-gray-400">
-                <time dateTime={post.date}>
-                  {new Date(post.date).toLocaleDateString("es-ES", { year: "numeric", month: "long", day: "numeric" })}
-                </time>
-                <span>·</span>
-                <span>{post.readTime} de lectura</span>
+              {postImage(post) && (
+                <img
+                  src={postImage(post)}
+                  alt=""
+                  width={128}
+                  height={128}
+                  loading="lazy"
+                  className="h-24 w-24 sm:h-32 sm:w-32 shrink-0 rounded-lg object-cover bg-gray-100"
+                />
+              )}
+              <div className="min-w-0">
+                <span className="text-xs font-semibold text-green-700 bg-green-50 px-2 py-0.5 rounded-full">
+                  {post.category}
+                </span>
+                <h3 className="font-bold text-gray-900 mt-2 mb-1 group-hover:text-green-700 transition-colors leading-snug line-clamp-3">
+                  {post.title}
+                </h3>
+                <p className="text-sm text-gray-600 line-clamp-2 hidden sm:block">{post.excerpt}</p>
+                <div className="flex items-center gap-3 mt-3 text-xs text-gray-400">
+                  <time dateTime={post.date}>
+                    {new Date(post.date).toLocaleDateString("es-ES", { year: "numeric", month: "long", day: "numeric" })}
+                  </time>
+                  <span>·</span>
+                  <span>{post.readTime} de lectura</span>
+                </div>
               </div>
             </Link>
           ))}
