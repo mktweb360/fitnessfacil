@@ -1364,6 +1364,18 @@ categoryCta: { href: "/tienda", text: "Ver toda la tienda →" },
     relatedPosts: ["correr-de-noche-visibilidad-hidratacion-que-llevar", "accesorios-natacion-pull-buoy-tabla-aletas-que-comprar"],
     categoryCta: { href: "/tienda/running", text: "Ver material de running →" },
   },
+  {
+    slug: "red-de-rebote-y-conos-para-entrenar-futbol-solo",
+    title: "Entrenar fútbol solo: red de rebote, conos y escalera de agilidad",
+    seoTitle: "Entrenar fútbol solo: red de rebote y conos",
+    excerpt: "Una red de rebote para pasar y controlar sin compañero, conos para marcar slalom y una escalera de agilidad: qué ofrece cada opción del catálogo según su ficha.",
+    date: "2026-12-20",
+    category: "Entrenamiento",
+    readTime: "5 min",
+    relatedProducts: ["homcom-red-de-rebote-futbol-plegable-5-angulos-ajustables-96x80x96-cm", "quickplay-red-de-reboteador-de-futbol-1-5-x-1-m-multideporte-con-aplic", "wayout-sports-red-de-rebote-ajustable-para-futbol", "racetex-reboteador-de-futbol-con-diseno-robusto", "jonami-20uds-conos-entrenamiento-futbol-marcadores-slalom-accesorios-d", "vfandv-juego-de-conos-de-futbol-50-piezas-conos-entrenamiento-conos-de", "surpop-juego-de-entrenamiento-de-escalera-de-agilidad-de-6-m-con-conos"],
+    relatedPosts: ["porteria-de-futbol-plegable-para-ninos-jardin-como-elegir", "calentamiento-vuelta-calma-entrenar-casa"],
+    categoryCta: { href: "/tienda/futbol-entrenamiento", text: "Ver material de fútbol →" },
+  },
 ];
 
 export function getPostBySlug(slug: string): Post | undefined {
