@@ -1,5 +1,6 @@
 "use client";
 
+import { useEffect, useRef } from "react";
 import AdSenseAd from "@/components/AdSenseAd";
 import ArticleToc, { type TocItem } from "@/components/ArticleToc";
 import type { Promo } from "@/lib/promo";
@@ -26,9 +27,29 @@ export default function BlogSidebar({
   ctaHref?: string;
   ctaText?: string;
 }) {
+  const ref = useRef<HTMLDivElement>(null);
+
+  // Sticky sin scroll interno: si la barra es más alta que la pantalla, se queda fija hasta que
+  // el final de la barra entra en pantalla (top negativo) y desde ahí acompaña al artículo.
+  useEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+    const ajustar = () => {
+      el.style.top = `${Math.min(24, window.innerHeight - el.offsetHeight - 24)}px`;
+    };
+    ajustar();
+    const ro = new ResizeObserver(ajustar);
+    ro.observe(el);
+    window.addEventListener("resize", ajustar);
+    return () => {
+      ro.disconnect();
+      window.removeEventListener("resize", ajustar);
+    };
+  }, []);
+
   return (
     <aside className="hidden lg:block">
-      <div className="sticky top-6 space-y-5 max-h-[calc(100vh-3rem)] overflow-y-auto pr-1">
+      <div ref={ref} className="sticky top-6 space-y-5">
         <ArticleToc items={toc} variant="side" />
 
         {products.length > 0 && (
