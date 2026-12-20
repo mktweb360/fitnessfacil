@@ -6302,6 +6302,133 @@ const articleContent: Record<string, {
         }
       ]
     },
+  "bolsa-para-esterilla-de-yoga-que-elegir": {
+      "intro": "Una bolsa para la esterilla evita llevarla enrollada bajo el brazo y, según el modelo, deja sitio para la toalla, la botella o el móvil. Esta guía describe cinco bolsas del catálogo según sus fichas de Amazon; no las hemos probado. Antes de comprar, mide tu esterilla enrollada y compárala con las medidas de la ficha.",
+      "quickPicks": [
+        {
+          "productSlug": "alomejor-bolsa-yoga-ligera-red-malla-nailon-30x70cm-esterilla-transpor",
+          "text": "Alomejor: bolsa ligera de malla de nailon de 30 x 70 cm con cierre de cordón y correa ajustable, según la ficha."
+        },
+        {
+          "productSlug": "thermikoa-bolsa-para-esterilla-de-yoga",
+          "text": "Thermikoa: bolsa de 70 x 30 cm con bolsillo exterior para móvil, llaves o cartera, según la ficha."
+        },
+        {
+          "productSlug": "sportsnew-bolsa-esterilla-yoga-con-compartimento-humedo-funda-esterill",
+          "text": "Sportsnew: bolsa con cierre de cremallera completa, compartimento húmedo inferior y bolsillos laterales, según la ficha."
+        },
+        {
+          "productSlug": "doja-barcelona-bolsa-esterilla-yoga-grande-xxl-mochila-yoga-de-diseno",
+          "text": "DOJA Barcelona: bolsa XXL de poliéster con asas y correa de hombro ajustable, según la ficha."
+        },
+        {
+          "productSlug": "gonex-bolsa-esterilla-yoga-para-mujer-funda-esterilla-gimnasio-pilates",
+          "text": "Gonex: bolsa de lona de algodón con frontal desplegable y varios bolsillos, según la ficha."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Bolsa de malla, la opción ligera",
+          "body": "La bolsa de Alomejor es de malla de nailon, mide 30 x 70 cm, se cierra con cordón y lleva una correa ajustable, según su ficha. La malla deja respirar la esterilla. Solo está pensada para llevarla, sin bolsillos para más cosas.",
+          "productSlug": "alomejor-bolsa-yoga-ligera-red-malla-nailon-30x70cm-esterilla-transpor"
+        },
+        {
+          "heading": "Bolsa con bolsillo para lo pequeño",
+          "body": "La Thermikoa mide 70 x 30 cm y lleva un compartimento exterior para el móvil, las llaves o la cartera, según su ficha. La propia ficha avisa de que si la esterilla es muy gruesa conviene comprobar antes el diámetro enrollado.",
+          "productSlug": "thermikoa-bolsa-para-esterilla-de-yoga"
+        },
+        {
+          "heading": "Mochila con compartimento húmedo",
+          "body": "La bolsa de Sportsnew se cierra con cremallera completa y, según su ficha, tiene un compartimento húmedo separado en la parte inferior para toallas o ropa mojada, además de bolsillo para la botella y bolsillo lateral con cremallera.",
+          "productSlug": "sportsnew-bolsa-esterilla-yoga-con-compartimento-humedo-funda-esterill"
+        },
+        {
+          "heading": "Bolsas grandes de tela",
+          "body": "La DOJA Barcelona es de poliéster, con asas y correa de hombro ajustable, y se presenta con espacio para la esterilla y accesorios. La Gonex es de lona de algodón y su frontal se puede desplegar para meter la esterilla con más facilidad, según su ficha.",
+          "productSlug": "doja-barcelona-bolsa-esterilla-yoga-grande-xxl-mochila-yoga-de-diseno"
+        },
+        {
+          "heading": "Qué mirar antes de comprar",
+          "body": "Enrolla la esterilla y mide su largo y su diámetro: las esterillas gruesas no siempre caben en bolsas estrechas. Decide si quieres solo una funda o una bolsa con bolsillos y compartimento húmedo, y si prefieres asas, correa de hombro o mochila. Las cinco bolsas las venden terceros en Amazon.es, así que conviene revisar envío y devoluciones."
+        }
+      ],
+      "conclusionHeading": "Qué elegir",
+      "conclusion": "Para ir ligero basta una funda de malla. Si llevas toalla o ropa para después de la clase, sirve más una bolsa con compartimentos. Con una esterilla gruesa, la medida del diámetro es lo que decide.",
+      "faqsHeading": "Preguntas frecuentes",
+      "faqs": [
+        {
+          "q": "¿Cómo sé si mi esterilla cabe en la bolsa?",
+          "a": "Enrolla la esterilla, mide su largo y su diámetro y compáralos con las medidas de la ficha."
+        },
+        {
+          "q": "¿Qué bolsa lleva compartimento para la ropa mojada?",
+          "a": "La de Sportsnew, según su ficha."
+        },
+        {
+          "q": "¿Sirven para esterillas de pilates?",
+          "a": "Algunas fichas las mencionan para yoga y pilates; comprueba la medida de tu esterilla."
+        }
+      ]
+    },
+  "botella-blanda-soft-flask-para-correr-que-elegir": {
+      "intro": "Una botella blanda se comprime a medida que bebes, ocupa poco cuando está vacía y bota menos que una botella rígida en el cinturón. Esta guía describe cuatro modelos del catálogo según sus fichas de Amazon; no los hemos probado. Antes de comprar, mira la capacidad, si se puede llevar en tu cinturón o chaleco y cómo se bebe.",
+      "quickPicks": [
+        {
+          "productSlug": "aonijie-2-unidades-170-250-ml-botellas-para-running-senderismo-maratho",
+          "text": "Aonijie: pack de 2 botellas plegables de 170/250 ml, de unos 33 g, de cuello ancho y compatibles con chalecos, según la ficha."
+        },
+        {
+          "productSlug": "triwonder-botella-de-agua-deportiva-plegable-soft-flask-250ml-2-piezas",
+          "text": "Triwonder: soft flask de 250 ml en pack de 2, de TPU libre de BPA y PVC, según la ficha."
+        },
+        {
+          "productSlug": "shapeheart-soft-flask-running-300-ml-botella-blanda-plegable-sin-bpa",
+          "text": "Shapeheart: 300 ml y unos 30 g vacía, con válvula que se cierra sola y cinta de mano, según la ficha."
+        },
+        {
+          "productSlug": "ph-pro-heat-botella-plegable-de-agua",
+          "text": "Ph Pro Heat: pack de 2 botellas plegables de 500 ml libres de BPA, según la ficha."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Para carreras cortas: 170 a 300 ml",
+          "body": "El pack de Aonijie incluye dos botellas plegables de 170/250 ml que pesan unos 33 g, con cuello ancho para llenarlas con facilidad y compatibles con la mayoría de chalecos de hidratación, cinturones o bolsillos de mochila, según su ficha. La Shapeheart tiene 300 ml, pesa unos 30 g vacía y se bebe apretando la válvula con los dientes, que luego se cierra sola; la ficha menciona una cinta de mano para sujetarla.",
+          "productSlug": "aonijie-2-unidades-170-250-ml-botellas-para-running-senderismo-maratho"
+        },
+        {
+          "heading": "Botellas en pack de dos",
+          "body": "La Triwonder viene en pack de 2 de 250 ml, de TPU libre de BPA y PVC, según su ficha, que indica que se puede beber con pajita directamente. Llevar dos botellas permite repartir el peso en el cinturón o el chaleco.",
+          "productSlug": "triwonder-botella-de-agua-deportiva-plegable-soft-flask-250ml-2-piezas"
+        },
+        {
+          "heading": "Para salidas largas: 500 ml",
+          "body": "El pack de Ph Pro Heat incluye dos botellas plegables de 500 ml libres de BPA, según su ficha, que las presenta pensadas para entrenamientos y competiciones. Con más capacidad, pesan más cuando van llenas.",
+          "productSlug": "ph-pro-heat-botella-plegable-de-agua"
+        },
+        {
+          "heading": "Qué mirar antes de comprar",
+          "body": "Mira cuánta agua necesitas para tu salida y si la botella cabe en tu cinturón o chaleco: mide el hueco antes de comprar. Comprueba la boquilla (válvula o pajita), la boca de llenado y si es fácil de limpiar. Las cuatro las venden terceros en Amazon.es, así que conviene revisar envío y devoluciones. Para salidas largas o con calor, las recomendaciones de hidratación deben ser las de tu médico o tu entrenador."
+        }
+      ],
+      "conclusionHeading": "Qué elegir",
+      "conclusion": "Para salidas cortas basta una botella de 170 a 300 ml. Si sales más tiempo, mira las de 500 ml o lleva dos. Lo que decide es que quepa en tu cinturón o chaleco y que sea fácil de beber en marcha.",
+      "faqsHeading": "Preguntas frecuentes",
+      "faqs": [
+        {
+          "q": "¿Qué ventaja tiene una botella blanda frente a una rígida?",
+          "a": "Según las fichas, se comprime al beber y se pliega cuando está vacía, así que bota menos y ocupa menos."
+        },
+        {
+          "q": "¿Qué capacidad elijo?",
+          "a": "Depende de la duración de tu salida; las fichas van de 170 a 500 ml."
+        },
+        {
+          "q": "¿Cómo se limpian?",
+          "a": "Mira las indicaciones de cada ficha; el cuello ancho facilita llenarla y limpiarla."
+        }
+      ]
+    },
 };
 
 export default async function BlogPostPage({ params }: Props) {
