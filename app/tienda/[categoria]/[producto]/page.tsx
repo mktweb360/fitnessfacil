@@ -6,7 +6,7 @@ import { getPostBySlug } from "@/data/posts";
 import { offersOf, offerUrl, STORE_NAME } from "@/lib/affiliate";
 import SupplementDisclaimer from "@/components/SupplementDisclaimer";
 import ProductCard from "@/components/ProductCard";
-import { syncedImage } from "@/lib/amazon-sync";
+import { productImage } from "@/lib/productImage";
 import { categoryContent } from "@/data/category-content";
 import { productTitle, productTitleUnique, relatedInCategory, publicDescription } from "@/lib/seo";
 import { isFeaturedProduct } from "@/lib/indexable";
@@ -29,7 +29,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     openGraph: {
       title: `${product.name} — Ficha y opciones de compra`,
       description: product.shortDescription,
-      images: [{ url: product.image ? (product.image.startsWith("http") ? product.image : `https://www.fitnessfacil.es${product.image}`) : `https://www.fitnessfacil.es/images/products/${product.categorySlug}.jpg` }],
+      images: [{ url: (() => { const im = productImage(product); return im ? (im.startsWith("http") ? im : `https://www.fitnessfacil.es${im}`) : `https://www.fitnessfacil.es/images/products/${product.categorySlug}.jpg`; })() }],
     },
   };
 }
@@ -163,12 +163,16 @@ export default async function ProductPage({ params }: Props) {
           {/* Imagen */}
           <div className="relative">
             <div className="rounded-2xl overflow-hidden bg-gradient-to-br from-green-50 to-gray-50 border border-gray-100 aspect-square flex items-center justify-center">
-              <img
-                src={product.image ?? syncedImage(product) ?? `/images/products/${product.categorySlug}.jpg`}
-                alt={product.name}
-                className="w-full h-full object-cover"
-                loading="eager"
-              />
+              {productImage(product) ? (
+                <img
+                  src={productImage(product)}
+                  alt={product.name}
+                  className="w-full h-full object-cover"
+                  loading="eager"
+                />
+              ) : (
+                <span className="text-sm text-gray-400">Foto no disponible</span>
+              )}
             </div>
             {/* Badge overlay producto */}
             {product.badge && (

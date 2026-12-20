@@ -1,5 +1,5 @@
 import type { Product } from "@/data/products";
-import { syncedImage } from "@/lib/amazon-sync";
+import { productImage } from "@/lib/productImage";
 
 const FALLBACK: Record<string, string> = {
   "cintas-correr": "/images/products/cintas-correr.jpg",
@@ -28,7 +28,7 @@ export default function CategoryBanner({
   const fotos: string[] = [];
   for (const p of products) {
     if (p.unavailable) continue;
-    const src = p.image ?? syncedImage(p);
+    const src = productImage(p);
     if (src && !fotos.includes(src)) fotos.push(src);
     if (fotos.length === 4) break;
   }
