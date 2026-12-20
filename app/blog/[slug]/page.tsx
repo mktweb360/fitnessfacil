@@ -6231,6 +6231,77 @@ const articleContent: Record<string, {
         }
       ]
     },
+  "red-de-rebote-y-conos-para-entrenar-futbol-solo": {
+      "intro": "Entrenar pase, control y conducción sin compañeros es posible con poco material: una red de rebote que devuelve el balón, unos conos para marcar recorridos y, si hay espacio, una escalera de agilidad. Esta guía repasa siete productos del catálogo según sus fichas de Amazon; no los hemos probado. Revisa las medidas en cada ficha y el espacio disponible.",
+      "quickPicks": [
+        {
+          "productSlug": "homcom-red-de-rebote-futbol-plegable-5-angulos-ajustables-96x80x96-cm",
+          "text": "HOMCOM: red de rebote plegable de 5 ángulos, de hierro con red de PE y 4 estacas, según la ficha."
+        },
+        {
+          "productSlug": "quickplay-red-de-reboteador-de-futbol-1-5-x-1-m-multideporte-con-aplic",
+          "text": "Quickplay Spot de 1,5 x 1 m, con tecnología Flexi-Post que absorbe el impacto, según la ficha."
+        },
+        {
+          "productSlug": "wayout-sports-red-de-rebote-ajustable-para-futbol",
+          "text": "Wayout Sports: red de 100 x 100 x 72 cm con ángulo ajustable, según la ficha."
+        },
+        {
+          "productSlug": "racetex-reboteador-de-futbol-con-diseno-robusto",
+          "text": "Racetex: reboteador totalmente ajustable para pase, control y remate, según la ficha."
+        },
+        {
+          "productSlug": "jonami-20uds-conos-entrenamiento-futbol-marcadores-slalom-accesorios-d",
+          "text": "Jonami: 20 conos de PE apilables para interior y exterior, según la ficha."
+        },
+        {
+          "productSlug": "vfandv-juego-de-conos-de-futbol-50-piezas-conos-entrenamiento-conos-de",
+          "text": "VFANDV: 50 conos planos de 19 cm de diámetro con bolsa de malla, según la ficha."
+        },
+        {
+          "productSlug": "surpop-juego-de-entrenamiento-de-escalera-de-agilidad-de-6-m-con-conos",
+          "text": "Surpop: escalera de coordinación de 6 m con 12 peldaños y 12 platos marcadores, según la ficha."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Red de rebote",
+          "body": "Una red de rebote devuelve el balón y permite practicar pases y controles solo. La HOMCOM se describe con marco de hierro, red de PE resistente a la intemperie y 4 estacas, con 5 ángulos ajustables. La Wayout Sports mide 100 x 100 x 72 cm y permite configurar el ángulo del rebote, según su ficha. La Quickplay Spot, de 1,5 x 1 m, lleva Flexi-Post para absorber el impacto, y la Racetex es un reboteador ajustable para pase, control y remate.",
+          "productSlug": "homcom-red-de-rebote-futbol-plegable-5-angulos-ajustables-96x80x96-cm"
+        },
+        {
+          "heading": "Conos para marcar recorridos",
+          "body": "Los conos sirven para slalom, conducciones y zonas de juego. El set Jonami trae 20 conos de PE apilables y de colores. El de VFANDV incluye 50 conos planos de 19 cm de diámetro y 5 cm de altura, con bolsa de malla y soporte, según su ficha.",
+          "productSlug": "jonami-20uds-conos-entrenamiento-futbol-marcadores-slalom-accesorios-d"
+        },
+        {
+          "heading": "Escalera de agilidad",
+          "body": "Si hay espacio, la escalera de coordinación de Surpop mide 6 m, tiene 12 peldaños fijos de 42 cm de ancho e incluye 12 platos marcadores, según la ficha; sirve para fútbol y otros deportes.",
+          "productSlug": "surpop-juego-de-entrenamiento-de-escalera-de-agilidad-de-6-m-con-conos"
+        },
+        {
+          "heading": "Qué mirar antes de comprar",
+          "body": "Mide el espacio donde vas a montarla, comprueba si la red se ancla al suelo (hay modelos con estacas) y si se pliega para guardarla. Para los conos, elige el número que vayas a usar y un material apto para exterior. Si entrenan niños, revisa la edad indicada en la ficha."
+        }
+      ],
+      "conclusionHeading": "Qué elegir",
+      "conclusion": "Para empezar, una red de rebote y unos 20 conos dan para trabajar pase, control y conducción. La escalera de agilidad es un extra si tienes espacio. Algunos de estos productos los vende un tercero en Amazon.es; revisa envío y devolución en cada ficha.",
+      "faqsHeading": "Preguntas frecuentes",
+      "faqs": [
+        {
+          "q": "¿Para qué sirve una red de rebote?",
+          "a": "Para devolver el balón y practicar pase, control y remate sin compañero, según las fichas."
+        },
+        {
+          "q": "¿Cuántos conos hacen falta?",
+          "a": "Con unos 20 se monta un slalom; los sets de 50 sirven para circuitos más largos."
+        },
+        {
+          "q": "¿Se pueden usar en interior?",
+          "a": "Los conos de Jonami se describen como aptos para interior y exterior; para las redes, comprueba cada ficha."
+        }
+      ]
+    },
 };
 
 export default async function BlogPostPage({ params }: Props) {
