@@ -6,6 +6,9 @@ import { categories, getProductsByCategory, products } from "@/data/products";
 import { posts } from "@/data/posts";
 import ProductCard from "@/components/ProductCard";
 import CategoryBanner from "@/components/CategoryBanner";
+import ProductCarousel, { type CarouselItem } from "@/components/ProductCarousel";
+import { offerUrl, primaryOffer, STORE_NAME } from "@/lib/affiliate";
+import { syncedImage } from "@/lib/amazon-sync";
 import { categoryContent } from "@/data/category-content";
 
 export async function generateStaticParams() {
@@ -118,6 +121,17 @@ export default async function CategoryPage({ params }: Props) {
   );
   const hasSupplement = catProducts.some((p) => p.isSupplement);
 
+  // Carrusel: solo productos vigentes con foto propia; el enlace sale siempre de offerUrl().
+  const carouselItems: CarouselItem[] = [];
+  for (const p of catProducts) {
+    if (carouselItems.length >= 14) break;
+    if (p.unavailable) continue;
+    const offer = primaryOffer(p);
+    const image = p.image ?? syncedImage(p);
+    if (!offer || !image) continue;
+    carouselItems.push({ href: offerUrl(offer), image, name: p.name, store: STORE_NAME[offer.store] });
+  }
+
   const itemListSchema = {
     "@context": "https://schema.org",
     "@type": "ItemList",
@@ -137,6 +151,8 @@ export default async function CategoryPage({ params }: Props) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListSchema) }}
       />
+
+      <ProductCarousel items={carouselItems} />
 
       {/* Mobile: category pills with active state */}
       <div className="md:hidden bg-white border-b border-gray-200 px-4 py-3 overflow-x-auto">
