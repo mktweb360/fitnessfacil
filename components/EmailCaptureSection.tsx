@@ -34,10 +34,10 @@ export default function EmailCaptureSection() {
       <section className="bg-green-900 py-16 px-4">
         <div className="max-w-2xl mx-auto text-center">
           <div className="text-5xl mb-4">✅</div>
-          <h3 className="text-2xl font-bold text-white mb-2">¡Ya casi está!</h3>
+          <h3 className="text-2xl font-bold text-white mb-2">¡Gracias!</h3>
           <p className="text-white/70 text-base">
-            Te hemos enviado un email de confirmación. Revisa tu bandeja (y el spam, por si acaso).
-            Recibirás tu descarga en breve.
+            Hemos recibido tu email. El plan de 4 semanas está en preparación y te escribiremos
+            cuando esté listo.
           </p>
         </div>
       </section>
@@ -52,18 +52,17 @@ export default function EmailCaptureSection() {
           <div>
             <div className="text-5xl mb-5">💪</div>
             <p className="text-sm font-bold uppercase tracking-widest text-orange-300 mb-2">
-              Descarga gratuita
+              Plan gratuito en preparación
             </p>
             <h2 className="text-3xl md:text-4xl font-extrabold text-white leading-tight mb-3">
               ¿Sin tiempo para el gimnasio?
             </h2>
             <p className="text-xl font-semibold text-orange-300 mb-4">
-              Plan gratuito: 4 semanas de entrenamiento en casa
+              Plan de 4 semanas de entrenamiento en casa
             </p>
             <p className="text-white/70 text-base mb-6">
               Rutinas diarias de 30 minutos, sin equipamiento, para todos los niveles. Diseñado para quien empieza y para quien quiere retomar el hábito.
             </p>
-            <p className="text-white/40 text-sm">⭐ +4.800 personas ya entrenan con este plan</p>
           </div>
 
           {/* Form */}
@@ -102,7 +101,7 @@ export default function EmailCaptureSection() {
                 disabled={status === "loading"}
                 className="w-full bg-orange-500 hover:bg-orange-400 text-white font-bold py-3.5 px-6 rounded-xl transition-colors text-sm disabled:opacity-60"
               >
-                {status === "loading" ? "Enviando…" : "Quiero mi plan gratis →"}
+                {status === "loading" ? "Enviando…" : "Avísame cuando esté listo →"}
               </button>
               <p className="text-white/35 text-xs text-center leading-relaxed">
                 Sin spam. Solo contenido útil relacionado con el blog.
