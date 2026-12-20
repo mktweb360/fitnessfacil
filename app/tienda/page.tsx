@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { categories, getFeaturedProducts, products } from "@/data/products";
 import ProductCard from "@/components/ProductCard";
+import InfiniteGrid from "@/components/InfiniteGrid";
 
 export const metadata: Metadata = {
   title: "Material de fitness para entrenar en casa",
@@ -20,7 +21,7 @@ const collectionSchema = {
 };
 
 export default function TiendaPage() {
-  const featured = getFeaturedProducts(6);
+  const featured = getFeaturedProducts(300);
 
   return (
     <>
@@ -101,11 +102,9 @@ export default function TiendaPage() {
               </p>
             </div>
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-5">
-              {featured.map((p) => (
-                <ProductCard key={p.slug} product={p} />
-              ))}
-            </div>
+            <InfiniteGrid>
+              {featured.map((p) => (<ProductCard key={p.slug} product={p} />))}
+            </InfiniteGrid>
 
             <p className="text-xs text-gray-400 mt-8 pl-3 border-l-2 border-gray-200">
               Enlace de afiliado. Recibimos una comisión sin coste adicional para ti.
