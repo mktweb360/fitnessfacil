@@ -127,7 +127,7 @@ export default function HomePage() {
           {/* Slider de ofertas destacadas — 75% */}
           <div className="w-full md:w-3/4">
             <OffersSlider slides={offerSlides} intervalMs={4000} />
-            <div className="mt-8">
+            <div id="destacados" className="mt-8 scroll-mt-24">
               <div className="flex items-end justify-between mb-4">
                 <div>
                   <h2 className="text-2xl font-extrabold text-gray-900">Productos destacados</h2>
