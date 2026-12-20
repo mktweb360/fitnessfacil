@@ -1,25 +1,17 @@
 import Link from "next/link";
 import { Product } from "@/data/products";
-import { syncedImage } from "@/lib/amazon-sync";
-
-const CATEGORY_IMAGES: Record<string, string> = {
-  "cintas-correr": "/images/products/cintas-correr.jpg",
-  "bicicletas-estaticas": "/images/products/bicicletas-estaticas.jpg",
-  "pesas-mancuernas": "/images/products/pesas-mancuernas.jpg",
-  "esterillas-yoga": "/images/products/esterillas-yoga.jpg",
-  "suplementos-proteinas": "/images/products/suplementos-proteinas.jpg",
-  "elipticas": "/images/products/elipticas.jpg",
-  "bandas-resistencia": "/images/products/bandas-resistencia.jpg",
-  "running": "/images/products/running.jpg",
-  "senderismo": "/images/products/senderismo.jpg",
-};
+import { productImage } from "@/lib/productImage";
 
 export default function ProductCard({ product }: { product: Product }) {
-  const imgSrc = product.image ?? syncedImage(product) ?? CATEGORY_IMAGES[product.categorySlug] ?? "/images/products/cintas-correr.jpg";
+  const imgSrc = productImage(product);
   return (
     <div className="bg-white border border-gray-200 rounded-xl overflow-hidden hover:shadow-md transition-shadow flex flex-col">
       <Link href={`/tienda/${product.categorySlug}/${product.slug}`} className="block overflow-hidden bg-gray-50">
-        <img src={imgSrc} alt={product.name} className="w-full h-44 object-cover hover:scale-105 transition-transform duration-300" loading="lazy" />
+        {imgSrc ? (
+          <img src={imgSrc} alt={product.name} className="w-full h-44 object-cover hover:scale-105 transition-transform duration-300" loading="lazy" />
+        ) : (
+          <div className="flex h-44 w-full items-center justify-center bg-gray-100 text-xs text-gray-400">Foto no disponible</div>
+        )}
       </Link>
       <div className="p-5 flex flex-col flex-1">
         {product.badge && (
