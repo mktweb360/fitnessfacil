@@ -7,6 +7,7 @@ import { posts } from "@/data/posts";
 import ProductCard from "@/components/ProductCard";
 import CategoryBanner from "@/components/CategoryBanner";
 import InfiniteGrid from "@/components/InfiniteGrid";
+import { postImage } from "@/lib/postImage";
 import { categoryContent } from "@/data/category-content";
 
 export async function generateStaticParams() {
@@ -285,8 +286,12 @@ export default async function CategoryPage({ params }: Props) {
                     <Link
                       key={post.slug}
                       href={`/blog/${post.slug}`}
-                      className="group bg-white border border-gray-200 hover:border-green-300 rounded-xl p-4 transition-all"
+                      className="group flex gap-3 bg-white border border-gray-200 hover:border-green-300 rounded-xl p-4 transition-all"
                     >
+                      {postImage(post) && (
+                        <img src={postImage(post)} alt="" width={80} height={80} loading="lazy" className="h-20 w-20 shrink-0 rounded-lg object-cover bg-gray-50" />
+                      )}
+                      <div className="min-w-0">
                       <span className="text-xs font-semibold text-green-700 bg-green-50 px-2 py-0.5 rounded-full">
                         {post.category}
                       </span>
@@ -294,6 +299,7 @@ export default async function CategoryPage({ params }: Props) {
                         {post.title}
                       </h3>
                       <p className="text-xs text-gray-500 mt-1">{post.readTime} de lectura</p>
+                      </div>
                     </Link>
                   ))}
                 </div>

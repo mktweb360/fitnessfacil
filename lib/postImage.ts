@@ -1,4 +1,5 @@
 import { products } from "@/data/products";
+import { productImage } from "@/lib/productImage";
 import type { Post } from "@/data/posts";
 
 const productBySlug = new Map(products.map((p) => [p.slug, p]));
@@ -11,7 +12,8 @@ export function postImage(post: Post): string | undefined {
   if (post.image) return post.image;
   for (const slug of post.relatedProducts ?? []) {
     const p = productBySlug.get(slug);
-    if (p?.image && !p.unavailable) return p.image;
+    const img = p && !p.unavailable ? productImage(p) : undefined;
+    if (img) return img;
   }
   return undefined;
 }
