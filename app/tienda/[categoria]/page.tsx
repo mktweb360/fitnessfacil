@@ -6,6 +6,11 @@ import { categories, getProductsByCategory, products } from "@/data/products";
 import { posts } from "@/data/posts";
 import ProductCard from "@/components/ProductCard";
 import CategoryBanner from "@/components/CategoryBanner";
+import ProductCarousel, { type CarouselItem } from "@/components/ProductCarousel";
+import { offerUrl, primaryOffer, STORE_NAME } from "@/lib/affiliate";
+import { productImage } from "@/lib/productImage";
+import InfiniteGrid from "@/components/InfiniteGrid";
+import { postImage } from "@/lib/postImage";
 import { categoryContent } from "@/data/category-content";
 
 export async function generateStaticParams() {
@@ -118,6 +123,17 @@ export default async function CategoryPage({ params }: Props) {
   );
   const hasSupplement = catProducts.some((p) => p.isSupplement);
 
+  // Carrusel: solo productos vigentes con foto propia; el enlace sale siempre de offerUrl().
+  const carouselItems: CarouselItem[] = [];
+  for (const p of catProducts) {
+    if (carouselItems.length >= 14) break;
+    if (p.unavailable) continue;
+    const offer = primaryOffer(p);
+    const image = productImage(p);
+    if (!offer || !image) continue;
+    carouselItems.push({ href: offerUrl(offer), image, name: p.name, store: STORE_NAME[offer.store] });
+  }
+
   const itemListSchema = {
     "@context": "https://schema.org",
     "@type": "ItemList",
@@ -137,6 +153,8 @@ export default async function CategoryPage({ params }: Props) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListSchema) }}
       />
+
+      <ProductCarousel items={carouselItems} />
 
       {/* Mobile: category pills with active state */}
       <div className="md:hidden bg-white border-b border-gray-200 px-4 py-3 overflow-x-auto">
@@ -255,11 +273,11 @@ export default async function CategoryPage({ params }: Props) {
               </p>
             </div>
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-5">
+            <InfiniteGrid>
               {catProducts.map((p) => (
                 <ProductCard key={p.slug} product={p} />
               ))}
-            </div>
+            </InfiniteGrid>
 
             {guide && (
               <div className="mt-10">
@@ -284,8 +302,12 @@ export default async function CategoryPage({ params }: Props) {
                     <Link
                       key={post.slug}
                       href={`/blog/${post.slug}`}
-                      className="group bg-white border border-gray-200 hover:border-green-300 rounded-xl p-4 transition-all"
+                      className="group flex gap-3 bg-white border border-gray-200 hover:border-green-300 rounded-xl p-4 transition-all"
                     >
+                      {postImage(post) && (
+                        <img src={postImage(post)} alt="" width={80} height={80} loading="lazy" className="h-20 w-20 shrink-0 rounded-lg object-cover bg-gray-50" />
+                      )}
+                      <div className="min-w-0">
                       <span className="text-xs font-semibold text-green-700 bg-green-50 px-2 py-0.5 rounded-full">
                         {post.category}
                       </span>
@@ -293,6 +315,7 @@ export default async function CategoryPage({ params }: Props) {
                         {post.title}
                       </h3>
                       <p className="text-xs text-gray-500 mt-1">{post.readTime} de lectura</p>
+                      </div>
                     </Link>
                   ))}
                 </div>
