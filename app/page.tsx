@@ -1,11 +1,14 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import { categories, getFeaturedProducts, getProductsByCategory } from "@/data/products";
+import { categories, getFeaturedProducts, getProductsByCategory, products } from "@/data/products";
 import { getLatestPosts } from "@/data/posts";
 import { postImage } from "@/lib/postImage";
 import ProductCard from "@/components/ProductCard";
 import HeroBackground from "@/components/HeroBackground";
 import EmailCaptureSection from "@/components/EmailCaptureSection";
+import ProductCarousel, { type CarouselItem } from "@/components/ProductCarousel";
+import { offerUrl, primaryOffer, STORE_NAME } from "@/lib/affiliate";
+import { productImage } from "@/lib/productImage";
 import OffersSlider, { type OfferSlide } from "@/components/OffersSlider";
 
 // Ofertas destacadas del slider — productos reales del catálogo con imagen y badge verificados
@@ -47,6 +50,29 @@ export default function HomePage() {
     ...cat,
     count: getProductsByCategory(cat.slug).length,
   }));
+
+  // Carrusel de la portada: hasta 24 productos vigentes con foto oficial, de uno en uno por categoría
+  // para que haya variedad; el enlace sale siempre de offerUrl().
+  const byCategory = categories.map((c) => products.filter((p) => p.categorySlug === c.slug));
+  const carouselItems: CarouselItem[] = [];
+  const seen = new Set<string>();
+  for (let round = 0; round < 6 && carouselItems.length < 24; round++) {
+    for (const list of byCategory) {
+      if (carouselItems.length >= 24) break;
+      let n = -1;
+      for (const p of list) {
+        if (p.unavailable || seen.has(p.slug)) continue;
+        const offer = primaryOffer(p);
+        const image = productImage(p);
+        if (!offer || !image) continue;
+        n++;
+        if (n < 0) continue;
+        seen.add(p.slug);
+        carouselItems.push({ href: offerUrl(offer), image, name: p.name, store: STORE_NAME[offer.store] });
+        break;
+      }
+    }
+  }
 
   return (
     <>
@@ -96,6 +122,9 @@ export default function HomePage() {
         </div>
       </section>
 
+
+      {/* CARRUSEL DE PRODUCTOS */}
+      <ProductCarousel items={carouselItems} />
 
       {/* CATEGORIES + OFERTAS DESTACADAS */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
