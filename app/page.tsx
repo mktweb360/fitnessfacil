@@ -5,6 +5,7 @@ import { getLatestPosts } from "@/data/posts";
 import { postImage } from "@/lib/postImage";
 import ProductCard from "@/components/ProductCard";
 import HeroBackground from "@/components/HeroBackground";
+import HeroSlider, { type HeroSlide } from "@/components/HeroSlider";
 import EmailCaptureSection from "@/components/EmailCaptureSection";
 import ProductCarousel, { type CarouselItem } from "@/components/ProductCarousel";
 import { offerUrl, primaryOffer, STORE_NAME } from "@/lib/affiliate";
@@ -74,39 +75,50 @@ export default function HomePage() {
     }
   }
 
+  // Diapositivas de la cabecera: la primera es el mensaje principal; las demás llevan a las categorías
+  // con más búsquedas y muestran la foto oficial de un producto vigente de esa categoría.
+  const heroPhoto = (slug: string) => {
+    const p = products.find((x) => x.categorySlug === slug && !x.unavailable && productImage(x));
+    return p ? { src: productImage(p) as string, alt: p.name } : undefined;
+  };
+  const heroSlides: HeroSlide[] = [
+    {
+      badge: "Fitness en casa 🏠",
+      title: (<>Ponte en forma en casa,{" "}<span className="text-orange-400">sin gimnasio</span></>),
+      text: "Análisis honestos del mejor equipamiento fitness para entrenar en casa. Cintas de correr, bicicletas, pesas y suplementos. Todo probado y comparado para ayudarte a elegir.",
+      cta: { label: "Ver equipamiento →", href: "/tienda" },
+      cta2: { label: "Guías y consejos", href: "/blog" },
+    },
+    {
+      badge: "Cardio en casa",
+      title: (<>Cintas de correr para{" "}<span className="text-orange-400">tu casa</span></>),
+      text: "Guías y fichas para elegir cinta de correr para casa, con lo que conviene mirar antes de comprar.",
+      cta: { label: "Ver cintas de correr →", href: "/tienda/cintas-correr" },
+      image: heroPhoto("cintas-correr"),
+    },
+    {
+      badge: "Bicicletas",
+      title: (<>Bicicletas estáticas{" "}<span className="text-orange-400">sin salir de casa</span></>),
+      text: "Fichas y guías para elegir bicicleta estática para entrenar en casa.",
+      cta: { label: "Ver bicicletas →", href: "/tienda/bicicletas-estaticas" },
+      image: heroPhoto("bicicletas-estaticas"),
+    },
+    {
+      badge: "Fuerza",
+      title: (<>Pesas y mancuernas{" "}<span className="text-orange-400">para entrenar fuerte</span></>),
+      text: "Mancuernas y material de fuerza para entrenar en casa, con guías para elegir.",
+      cta: { label: "Ver pesas →", href: "/tienda/pesas-mancuernas" },
+      image: heroPhoto("pesas-mancuernas"),
+    },
+  ];
+
   return (
     <>
-      {/* HERO */}
-      <section className="relative overflow-hidden text-white py-24 px-4" style={{minHeight: "520px"}}>
-        <HeroBackground overlay="from-green-900/50 via-green-800/35 to-green-900/45" />
-        <div className="relative z-10 max-w-4xl mx-auto text-center">
-          <span className="inline-block bg-orange-500 text-white text-xs font-bold px-3 py-1 rounded-full mb-4 uppercase tracking-wide">
-            Fitness en casa 🏠
-          </span>
-          <h1 className="text-4xl md:text-5xl font-extrabold mb-5 leading-tight [text-shadow:0_2px_12px_rgba(0,0,0,0.55)]">
-            Ponte en forma en casa,{" "}
-            <span className="text-orange-400">sin gimnasio</span>
-          </h1>
-          <p className="text-lg md:text-xl text-green-100 mb-8 max-w-2xl mx-auto [text-shadow:0_2px_10px_rgba(0,0,0,0.55)]">
-            Análisis honestos del mejor equipamiento fitness para entrenar en casa. Cintas de correr,
-            bicicletas, pesas y suplementos. Todo probado y comparado para ayudarte a elegir.
-          </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Link
-              href="/tienda"
-              className="bg-orange-500 hover:bg-orange-400 text-white font-bold px-8 py-3.5 rounded-xl transition-colors text-lg"
-            >
-              Ver equipamiento →
-            </Link>
-            <Link
-              href="/blog"
-              className="border-2 border-white text-white hover:bg-white hover:text-green-700 font-bold px-8 py-3.5 rounded-xl transition-colors text-lg"
-            >
-              Guías y consejos
-            </Link>
-          </div>
-        </div>
-      </section>
+      {/* HERO: varias diapositivas; la primera lleva el H1 */}
+      <HeroSlider
+        slides={heroSlides}
+        background={<HeroBackground overlay="from-green-900/50 via-green-800/35 to-green-900/45" />}
+      />
 
       {/* Campaña de temporada: enlaza desde la portada la guía de Navidad y Reyes (10/12/2026; Black Friday ya pasó) */}
       <section aria-label="Campaña de temporada" className="bg-emerald-50 border-y border-emerald-100 py-8 px-4">
