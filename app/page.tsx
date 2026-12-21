@@ -10,6 +10,7 @@ import EmailCaptureSection from "@/components/EmailCaptureSection";
 import ProductCarousel, { type CarouselItem } from "@/components/ProductCarousel";
 import { offerUrl, primaryOffer, STORE_NAME } from "@/lib/affiliate";
 import { productImage } from "@/lib/productImage";
+import { TOP_DEMAND_SLUGS } from "@/lib/demand";
 import OffersSlider, { type OfferSlide } from "@/components/OffersSlider";
 
 // Ofertas destacadas del slider — productos reales del catálogo con imagen y badge verificados
@@ -52,35 +53,48 @@ export default function HomePage() {
     count: getProductsByCategory(cat.slug).length,
   }));
 
-  // Carrusel de la portada: hasta 24 productos vigentes con foto oficial, de uno en uno por categoría
-  // para que haya variedad; el enlace sale siempre de offerUrl().
-  const byCategory = categories.map((c) => products.filter((p) => p.categorySlug === c.slug));
+  // Carrusel de la portada: primero los productos con más demanda (lib/demand.ts); después se completa
+  // con uno por categoría hasta 24. Solo vigentes con foto oficial; el enlace sale siempre de offerUrl().
   const carouselItems: CarouselItem[] = [];
   const seen = new Set<string>();
+  const addItem = (p: (typeof products)[number]) => {
+    if (carouselItems.length >= 24 || seen.has(p.slug) || p.unavailable) return;
+    const offer = primaryOffer(p);
+    const image = productImage(p);
+    if (!offer || !image) return;
+    seen.add(p.slug);
+    carouselItems.push({ href: offerUrl(offer), image, name: p.name, store: STORE_NAME[offer.store] });
+  };
+  for (const slug of TOP_DEMAND_SLUGS) {
+    const p = products.find((x) => x.slug === slug);
+    if (p) addItem(p);
+  }
+  const byCategory = categories.map((c) => products.filter((p) => p.categorySlug === c.slug));
   for (let round = 0; round < 6 && carouselItems.length < 24; round++) {
     for (const list of byCategory) {
-      if (carouselItems.length >= 24) break;
-      let n = -1;
-      for (const p of list) {
-        if (p.unavailable || seen.has(p.slug)) continue;
-        const offer = primaryOffer(p);
-        const image = productImage(p);
-        if (!offer || !image) continue;
-        n++;
-        if (n < 0) continue;
-        seen.add(p.slug);
-        carouselItems.push({ href: offerUrl(offer), image, name: p.name, store: STORE_NAME[offer.store] });
-        break;
-      }
+      const p = list.filter((x) => !seen.has(x.slug) && !x.unavailable && primaryOffer(x) && productImage(x))[0];
+      if (p) addItem(p);
     }
   }
 
-  // Diapositivas de la cabecera: la primera es el mensaje principal; las demás llevan a las categorías
-  // con más búsquedas y muestran la foto oficial de un producto vigente de esa categoría.
-  const heroPhoto = (slug: string) => {
-    const p = products.find((x) => x.categorySlug === slug && !x.unavailable && productImage(x));
-    return p ? { src: productImage(p) as string, alt: p.name } : undefined;
-  };
+  // Cabecera: la primera diapositiva es el mensaje principal; las demás destacan los tres productos
+  // con más demanda (lib/demand.ts) con su foto oficial y enlazan a su ficha, nunca a un enlace de afiliado.
+  const starSlides: HeroSlide[] = [];
+  for (const slug of TOP_DEMAND_SLUGS) {
+    if (starSlides.length >= 3) break;
+    const p = products.find((x) => x.slug === slug);
+    const img = p && !p.unavailable ? productImage(p) : undefined;
+    if (!p || !img) continue;
+    starSlides.push({
+      badge: "Lo más buscado",
+      title: p.name,
+      text: "Mira su ficha: para quién es, pros y contras, y dónde comprarlo.",
+      cta: { label: "Ver la ficha →", href: `/tienda/${p.categorySlug}/${p.slug}` },
+      cta2: { label: "Ver la categoría", href: `/tienda/${p.categorySlug}` },
+      image: { src: img, alt: p.name },
+      star: true,
+    });
+  }
   const heroSlides: HeroSlide[] = [
     {
       badge: "Fitness en casa 🏠",
@@ -89,27 +103,7 @@ export default function HomePage() {
       cta: { label: "Ver equipamiento →", href: "/tienda" },
       cta2: { label: "Guías y consejos", href: "/blog" },
     },
-    {
-      badge: "Cardio en casa",
-      title: (<>Cintas de correr para{" "}<span className="text-orange-400">tu casa</span></>),
-      text: "Guías y fichas para elegir cinta de correr para casa, con lo que conviene mirar antes de comprar.",
-      cta: { label: "Ver cintas de correr →", href: "/tienda/cintas-correr" },
-      image: heroPhoto("cintas-correr"),
-    },
-    {
-      badge: "Bicicletas",
-      title: (<>Bicicletas estáticas{" "}<span className="text-orange-400">sin salir de casa</span></>),
-      text: "Fichas y guías para elegir bicicleta estática para entrenar en casa.",
-      cta: { label: "Ver bicicletas →", href: "/tienda/bicicletas-estaticas" },
-      image: heroPhoto("bicicletas-estaticas"),
-    },
-    {
-      badge: "Fuerza",
-      title: (<>Pesas y mancuernas{" "}<span className="text-orange-400">para entrenar fuerte</span></>),
-      text: "Mancuernas y material de fuerza para entrenar en casa, con guías para elegir.",
-      cta: { label: "Ver pesas →", href: "/tienda/pesas-mancuernas" },
-      image: heroPhoto("pesas-mancuernas"),
-    },
+    ...starSlides,
   ];
 
   return (
