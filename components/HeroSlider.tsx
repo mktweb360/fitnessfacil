@@ -8,7 +8,8 @@ export interface HeroSlide {
   text: string;
   cta: { label: string; href: string };
   cta2?: { label: string; href: string };
-  image?: { src: string; alt: string }; // foto de producto a la derecha (solo en pantallas medianas y grandes)
+  image?: { src: string; alt: string }; // foto de producto
+  star?: boolean; // diapositiva de producto estrella: fondo oscuro con acento naranja
 }
 
 interface Props {
@@ -53,17 +54,21 @@ export default function HeroSlider({ slides, background, intervalMs = 6000 }: Pr
             <div
               key={i}
               aria-hidden={!on}
-              className={`relative col-start-1 row-start-1 flex items-center px-4 py-24 transition-opacity duration-700 ease-in-out ${on ? "opacity-100 z-10" : "opacity-0 z-0 pointer-events-none"}`}
+              className={`relative col-start-1 row-start-1 flex items-center overflow-hidden px-4 py-24 transition-opacity duration-700 ease-in-out ${on ? "opacity-100 z-10" : "opacity-0 z-0 pointer-events-none"}`}
             >
               {i === 0 ? (
                 background
               ) : (
-                <div className="absolute inset-0 bg-gradient-to-br from-green-900 via-green-800 to-emerald-700" aria-hidden="true" />
+                <div className="absolute inset-0 overflow-hidden bg-slate-950" aria-hidden="true">
+                  <div className="absolute -right-24 -top-24 h-[520px] w-[520px] rounded-full bg-orange-500/90" />
+                  <div className="absolute -right-10 bottom-[-180px] h-[360px] w-[360px] rounded-full bg-orange-400/30" />
+                  <div className="absolute inset-y-0 left-0 w-2/3 bg-gradient-to-r from-slate-950 via-slate-950/95 to-transparent" />
+                </div>
               )}
-              <div className={`relative z-10 mx-auto w-full max-w-5xl px-8 sm:px-12 ${s.image ? "md:grid md:grid-cols-[1.2fr_1fr] md:items-center md:gap-10" : "text-center"}`}>
+              <div className={`relative z-10 mx-auto w-full max-w-5xl px-8 sm:px-12 ${s.image ? "flex flex-col-reverse items-center gap-6 md:grid md:grid-cols-[1.1fr_1fr] md:gap-10" : "text-center"}`}>
                 <div className={s.image ? "text-center md:text-left" : ""}>
                   <span className="inline-block bg-orange-500 text-white text-xs font-bold px-3 py-1 rounded-full mb-4 uppercase tracking-wide">{s.badge}</span>
-                  <Title className="text-4xl md:text-5xl font-extrabold mb-5 leading-tight [text-shadow:0_2px_12px_rgba(0,0,0,0.55)]">{s.title}</Title>
+                  <Title className={`font-extrabold mb-5 leading-tight [text-shadow:0_2px_12px_rgba(0,0,0,0.55)] ${s.star ? (typeof s.title === "string" && s.title.length > 45 ? "text-2xl md:text-4xl" : "text-3xl md:text-5xl") : "text-4xl md:text-5xl"}`}>{s.title}</Title>
                   <p className={`text-lg md:text-xl text-green-100 mb-8 [text-shadow:0_2px_10px_rgba(0,0,0,0.55)] ${s.image ? "" : "max-w-2xl mx-auto"}`}>{s.text}</p>
                   <div className={`flex flex-col sm:flex-row gap-4 ${s.image ? "justify-center md:justify-start" : "justify-center"}`}>
                     <Link href={s.cta.href} tabIndex={on ? undefined : -1} className="bg-orange-500 hover:bg-orange-400 text-white font-bold px-8 py-3.5 rounded-xl transition-colors text-lg">{s.cta.label}</Link>
@@ -73,9 +78,9 @@ export default function HeroSlider({ slides, background, intervalMs = 6000 }: Pr
                   </div>
                 </div>
                 {s.image && (
-                  <div className="hidden md:block">
-                    <div className="aspect-square max-h-[340px] mx-auto rounded-2xl bg-white p-4 shadow-xl">
-                      <img src={s.image.src} alt={s.image.alt} className="h-full w-full object-contain" loading={i === 0 ? "eager" : "lazy"} />
+                  <div className="w-full">
+                    <div className="aspect-square max-h-[200px] md:max-h-[380px] mx-auto rounded-3xl bg-white p-4 shadow-2xl ring-4 ring-white/10 md:rotate-2">
+                      <img src={s.image.src} alt={s.image.alt} className="h-full w-full object-contain" loading="lazy" />
                     </div>
                   </div>
                 )}
