@@ -10,6 +10,9 @@ const base = (process.argv[2] || "").replace(/\/$/, "");
 if (!base) { console.error("Falta la URL base."); process.exit(2); }
 const max = Number((process.argv.find((a) => a.startsWith("--max=")) || "").split("=")[1]) || Infinity;
 const TAG = "cclaserdepi01-21";
+// Rutas con excepción documentada de precios (scripts/compliance-allow.json): la misma lista que usa verify-build.
+let permitidas = [];
+try { permitidas = JSON.parse(readFileSync(new URL("../scripts/compliance-allow.json", import.meta.url), "utf8")).paths || []; } catch {}
 const ga = (readFileSync("components/Analytics.tsx", "utf8").match(/GA_ID = "(G-[A-Z0-9]+)"/) || [])[1];
 if (!ga) { console.error("No encuentro GA_ID en components/Analytics.tsx"); process.exit(2); }
 
@@ -35,7 +38,7 @@ for (const u of urls) {
   const canonical = (h.match(/<link[^>]+rel="canonical"[^>]+href="([^"]+)"/) || h.match(/<link[^>]+href="([^"]+)"[^>]+rel="canonical"/) || [])[1];
   if (!canonical || !/^https:\/\//.test(canonical)) fallos.push(`${u}  sin canonical absoluto`);
   if (!h.includes(ga)) fallos.push(`${u}  sin GA4 ${ga}`);
-  if (/\d+[,.]\d{2}\s?€/.test(h)) fallos.push(`${u}  precio en euros escrito`);
+  if (/\d+[,.]\d{2}\s?€/.test(h) && !permitidas.includes(new URL(u).pathname.replace(/\/$/, "") || "/")) fallos.push(`${u}  precio en euros escrito`);
   for (const m of h.matchAll(/href="(https?:\/\/(?:www\.)?amazon\.es[^"]*)"/g)) {
     // Solo enlaces de producto o busqueda (/dp/, /gp/product, /s?): las paginas de ayuda de Amazon no llevan tag
     if (/amazon\.es\/(?:[^"]*\/)?(?:dp|gp\/product)\/|amazon\.es\/s[?\/]/.test(m[1]) && !m[1].includes(`tag=${TAG}`)) { fallos.push(`${u}  enlace a amazon.es sin tag: ${m[1].slice(0, 80)}`); break; }
