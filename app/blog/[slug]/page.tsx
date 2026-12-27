@@ -6232,6 +6232,87 @@ const articleContent: Record<string, {
         }
       ]
     },
+  "zapatillas-kiprun-carretera-que-elegir": {
+    "intro": "Kiprun es la marca de running de Decathlon y su gama de carretera se reparte en cuatro familias: Kipride para el día a día, Kipride Max con más amortiguación, Kipstorm para entrenar rápido y Kipcore WP para el asfalto mojado. Esta guía resume siete modelos según su ficha en decathlon.es, leída el 27/12/2026; no los hemos probado. Los pesos de la ficha se dan en una talla concreta (38 en mujer, 42 en hombre), así que no son comparables entre sí si las tallas difieren.",
+    "quickPicks": [
+      {
+        "productSlug": "kiprun-kipride-zapatillas-running-hombre",
+        "text": "Kipride hombre: espuma Fastech, drop de 6 mm y 243 g en talla 42, según la ficha."
+      },
+      {
+        "productSlug": "kiprun-kipride-zapatillas-running-mujer",
+        "text": "Kipride mujer: la misma familia, con 202 g en talla 38, según la ficha."
+      },
+      {
+        "productSlug": "kiprun-kipride-max-zapatillas-running-mujer",
+        "text": "Kipride Max mujer: espuma Softech+ con un 69 % de retorno de energía y 226 g en talla 38, según la ficha."
+      },
+      {
+        "productSlug": "kiprun-kipride-max-zapatillas-running-hombre",
+        "text": "Kipride Max hombre: 271 g en talla 42 y la misma espuma Softech+, según la ficha."
+      },
+      {
+        "productSlug": "kiprun-kipstorm-tempo-zapatillas-running-mujer",
+        "text": "Kipstorm Tempo mujer: espuma Fastech+, drop de 8 mm y 190 g en talla 38, según la ficha."
+      },
+      {
+        "productSlug": "kiprun-kipstorm-challenger-zapatillas-running-placa-carbono-hombre",
+        "text": "Kipstorm Challenger hombre: placa de carbono y 195 g en talla 42, según la ficha."
+      },
+      {
+        "productSlug": "kiprun-kipcore-wp-zapatillas-running-hombre",
+        "text": "Kipcore WP hombre: repelente al agua y 295 g en talla 42, según la ficha."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Kipride: para el día a día",
+        "body": "La ficha presenta la Kipride como una zapatilla cómoda, amortiguadora y ligera para todas las sesiones diarias. Usa espuma Fastech, tiene un drop de 6 mm, amortiguación máxima, cordones y plantilla extraíble. En hombre pesa 243 g en talla 42 y en mujer 202 g en talla 38; las tallas de mujer van del 36 al 42 el día de la comprobación.",
+        "productSlug": "kiprun-kipride-zapatillas-running-hombre"
+      },
+      {
+        "heading": "Kipride Max: más amortiguación",
+        "body": "La Max usa espuma Softech+, que según la ficha devuelve un 69 % de la energía, y añade mesh ventilado, lengüeta 3D knit y cuello reforzado. El drop sigue en 6 mm. Pesa 226 g en talla 38 (mujer) y 271 g en talla 42 (hombre).",
+        "productSlug": "kiprun-kipride-max-zapatillas-running-mujer"
+      },
+      {
+        "heading": "Kipstorm Tempo: entrenamientos rápidos",
+        "body": "La Kipstorm Tempo de mujer lleva espuma Fastech+ y suela CMEVA ultraligera, con drop de 8 mm. La ficha la describe como un diseño minimalista para entrenamientos rápidos y le asigna máximo dinamismo; pesa 190 g en talla 38. La versión de hombre que miramos no tenía botón de compra el día de la comprobación, por eso no está en esta guía.",
+        "productSlug": "kiprun-kipstorm-tempo-zapatillas-running-mujer"
+      },
+      {
+        "heading": "Kipstorm Challenger: con placa de carbono",
+        "body": "La Challenger es el modelo con placa de carbono de esta lista. La ficha destaca la espuma Fastech+ por el retorno de energía y una amortiguación pensada para distintas distancias en carretera. Pesa 195 g en talla 42 y tiene un drop de 8 mm.",
+        "productSlug": "kiprun-kipstorm-challenger-zapatillas-running-placa-carbono-hombre"
+      },
+      {
+        "heading": "Kipcore WP: asfalto mojado",
+        "body": "La Kipcore WP es repelente al agua, con espuma Softech y una suela diseñada para agarrar en asfalto mojado. Tiene un drop de 8 mm, dinamismo regular y pesa 295 g en talla 42, el modelo más pesado de la lista. La ficha indica que es repelente, no impermeable.",
+        "productSlug": "kiprun-kipcore-wp-zapatillas-running-hombre"
+      },
+      {
+        "heading": "Qué mirar antes de comprar",
+        "body": "Compara el drop y la amortiguación que declara cada ficha con lo que ya usas, porque cambiar mucho de uno a otro puede notarse. No compares pesos de tallas distintas. Revisa la guía de tallas de Decathlon y las tallas disponibles, que cambian con el stock. En la ficha, Decathlon indica 2 años de garantía y un plazo de devolución ampliado para sus marcas propias. Si tienes molestias o una pisada particular, consulta a un podólogo."
+      }
+    ],
+    "conclusionHeading": "Qué elegir",
+    "conclusion": "Para rodar a diario, la Kipride es el punto de partida de la gama; si buscas más amortiguación, la Kipride Max. La Kipstorm Tempo y la Challenger están pensadas para ir rápido, y la Kipcore WP para quien corre con asfalto mojado. Todas se compran en Decathlon; revisa talla y stock en la ficha.",
+    "faqsHeading": "Preguntas frecuentes",
+    "faqs": [
+      {
+        "q": "¿Qué significa el drop?",
+        "a": "Es la diferencia de altura entre el talón y la punta de la zapatilla. Estas fichas indican 6 mm en la Kipride y 8 mm en la Kipstorm y la Kipcore."
+      },
+      {
+        "q": "¿Las Kipride y las Kipride Max son lo mismo?",
+        "a": "No. Según las fichas, la Max usa espuma Softech+ y la Kipride usa Fastech; ambas tienen drop de 6 mm."
+      },
+      {
+        "q": "¿Alguna es impermeable?",
+        "a": "Ninguna. La Kipcore WP es repelente al agua y el resto figura como no impermeable en la ficha."
+      }
+    ]
+  },
   "red-de-rebote-y-conos-para-entrenar-futbol-solo": {
       "intro": "Entrenar pase, control y conducción sin compañeros es posible con poco material: una red de rebote que devuelve el balón, unos conos para marcar recorridos y, si hay espacio, una escalera de agilidad. Esta guía repasa siete productos del catálogo según sus fichas de Amazon; no los hemos probado. Revisa las medidas en cada ficha y el espacio disponible.",
       "quickPicks": [
