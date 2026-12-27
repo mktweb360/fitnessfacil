@@ -49,6 +49,11 @@ Las excepciones justificadas van en `scripts/compliance-allow.json`, con el moti
   - Prohibido usar enlaces de Decathlon en SEM, Google Shopping, display, email o pujas de marca.
   - decathlon.es corta con Cloudflare si se le hacen muchas peticiones seguidas: espaciarlas y no forzar la verificación.
   - En redes, nunca un enlace de afiliado directo: siempre la URL de la guía con UTM.
+- **Excepción `/outlet` (desde el 27/12/2026, acordada con José):**
+  - La página `/outlet` muestra precios de Decathlon (nunca de Amazon), tomados del feed oficial de producto (feed 107 del panel de afiliados) y siempre con la fecha de lectura. Está en `scripts/compliance-allow.json` con su motivo.
+  - Los precios salen de `data/decathlon-prices.json`, que genera `node scripts/sync-decathlon-prices.mjs <feed.xml> [fecha]`. El feed se descarga con la URL del panel, que lleva un token: nunca se guarda en el repo.
+  - El feed no trae precio anterior ni descuento: no se escribe ningún descuento. Solo se muestran las «bajadas observadas» entre dos lecturas nuestras (`data/decathlon-price-history.json`).
+  - Fuera de `/outlet` sigue prohibido escribir precios.
 - **Productos nuevos:**
   - Solo con botón de compra en Amazon.es o en Decathlon.es (con stock) el día del alta.
   - Datos solo de la ficha de Amazon o del fabricante.
