@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16",
+ "generatedAt": "2026-12-27",
  "marketplace": "www.amazon.es",
  "items": {
   "B0007CQDTI": {
@@ -6197,7 +6197,7 @@
   },
   "B09N9TCS44": {
    "status": "no-accesible",
-   "checkedAt": "2026-12-15"
+   "checkedAt": "2026-12-27"
   },
   "B09NP69XRZ": {
    "status": "ok",
@@ -9615,7 +9615,7 @@
   },
   "B0CJM3NQK7": {
    "status": "no-accesible",
-   "checkedAt": "2026-12-15"
+   "checkedAt": "2026-12-27"
   },
   "B0CJNJJZHH": {
    "status": "ok",
@@ -21691,8 +21691,14 @@
    "checkedAt": "2026-12-15"
   },
   "B0H71BHPLW": {
-   "status": "no-accesible",
-   "checkedAt": "2026-12-15"
+   "status": "ok",
+   "title": "Superun Cinta de Correr con Inclinación, 2,5-3 CV, 1-12km/h, Control App | 2,5 HP Walking Pad con Inclinación, Pantalla LED, Carga 136 kg, para Hogar/Oficina, Fácil de Guardar, con App, 90 cm",
+   "image": "https://m.media-amazon.com/images/I/41huMMQ3mLL._SL500_.jpg",
+   "availability": {
+    "type": "OUT_OF_STOCK",
+    "message": "No disponible."
+   },
+   "checkedAt": "2026-12-27"
   },
   "B0H72HPLCH": {
    "status": "ok",
