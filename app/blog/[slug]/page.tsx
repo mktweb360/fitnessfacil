@@ -6777,7 +6777,7 @@ const articleContent: Record<string, {
     ]
   },
   "ropa-fitness-domyos-leggings-sudadera-camiseta-que-elegir": {
-    "intro": "La ropa de entrenamiento básica se decide por tejido, corte y bolsillos más que por la marca. Esta guía repasa siete prendas de Domyos, la marca de fitness de Decathlon, según su ficha en decathlon.es leída el 28/12/2026: tres de mujer (leggings, pirata y short), un sujetador para pole dance y tres de hombre (camiseta, sudadera y jogger). No las hemos probado; solo la camiseta indica el peso del tejido, 110 g/m².",
+    "intro": "La ropa de entrenamiento básica se decide por tejido, corte y bolsillos más que por la marca. Esta guía repasa doce prendas de Domyos, la marca de fitness de Decathlon, según su ficha en decathlon.es leída el 28/12/2026: prendas de mujer (leggings, pirata, mallas, short, jogger y pantalón de yoga), un sujetador para pole dance y prendas de hombre (camiseta, manga larga, sudadera, jogger y short). No las hemos probado; solo la camiseta indica el peso del tejido, 110 g/m².",
     "quickPicks": [
       {
         "productSlug": "domyos-leggings-algodon-mujer-corte-recto-bajos-ajustables",
@@ -6806,6 +6806,26 @@ const articleContent: Record<string, {
       {
         "productSlug": "domyos-pantalon-jogger-calido-hombre-negro",
         "text": "Jogger cálido: punto extensible, 2 bolsillos y cintura con cordón."
+      },
+      {
+        "productSlug": "domyos-mallas-fitness-largas-mujer-bolsillo-lateral",
+        "text": "Mallas largas: bolsillo lateral para llaves o móvil, de poliéster y elastano."
+      },
+      {
+        "productSlug": "domyos-pantalon-jogger-algodon-recto-mujer-negro",
+        "text": "Jogger de mujer: 88 % algodón, 2 bolsillos y cintura elástica."
+      },
+      {
+        "productSlug": "domyos-short-fitness-520-chandal-hombre-negro",
+        "text": "Short 520 de hombre: algodón, cintura con cordón y 2 bolsillos, uno con cremallera."
+      },
+      {
+        "productSlug": "domyos-camiseta-fitness-manga-larga-algodon-hombre-negra",
+        "text": "Camiseta de manga larga: 100 % algodón, calidez ligera para el calentamiento."
+      },
+      {
+        "productSlug": "domyos-pantalon-yoga-algodon-suave-mujer-negro",
+        "text": "Pantalón de yoga: 92 % algodón, cintura con vuelta y sin bolsillos."
       }
     ],
     "sections": [
@@ -6823,6 +6843,11 @@ const articleContent: Record<string, {
         "heading": "Camiseta, sudadera y jogger de hombre",
         "body": "La camiseta es de 100 % poliéster y 110 g/m², sin protección anti-UV. La sudadera, con capucha y bolsillo y sin cremallera, mezcla 41 % algodón y 59 % poliéster y da una calidez moderada. El jogger, de punto, comparte esa composición, lleva 2 bolsillos (uno con cremallera) y no es impermeable ni cortavientos. En la sudadera y el jogger, el apartado de material dice poliéster pero la composición incluye algodón.",
         "productSlug": "domyos-camiseta-fitness-manga-corta-poliester-hombre-negra"
+      },
+      {
+        "heading": "Más prendas: mallas, jogger, short, manga larga y yoga",
+        "body": "Las mallas largas llevan un bolsillo lateral y son de 89 % poliéster; su texto habla de cintura de tiro alto pero las especificaciones dicen cintura baja. El jogger de mujer es de 88 % algodón con 2 bolsillos y cintura elástica. El short 520 de hombre, de 76 % algodón, tiene cintura con cordón y 2 bolsillos, uno con cremallera. La camiseta de manga larga es de 100 % algodón y la ficha la plantea para calentamientos y uso ocasional. El pantalón de yoga es de 92 % algodón de agricultura ecológica, con cintura con vuelta y sin bolsillos, y también mezcla «cintura alta» en el texto con «cintura baja» en la ficha técnica.",
+        "productSlug": "domyos-mallas-fitness-largas-mujer-bolsillo-lateral"
       },
       {
         "heading": "Qué mirar antes de comprar",
