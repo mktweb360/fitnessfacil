@@ -6712,6 +6712,70 @@ const articleContent: Record<string, {
       }
     ]
   },
+  "guantes-cinturon-halterofilia-domyos-que-elegir": {
+    "intro": "Para levantar peso con comodidad hay dos accesorios habituales: guantes que protejan la palma y un cinturón que dé apoyo a la zona lumbar. Esta guía recoge cuatro productos de Domyos, la marca de fitness de Decathlon: un cinturón de halterofilia y tres guantes de musculación de medio dedo, según su ficha en decathlon.es leída el 28/12/2026. No los hemos probado y las fichas no indican peso.",
+    "quickPicks": [
+      {
+        "productSlug": "domyos-cinturon-halterofilia-hebilla-seguridad",
+        "text": "Cinturón de halterofilia: protección lumbar, tira autoadherente y hebilla de seguridad de liberación rápida."
+      },
+      {
+        "productSlug": "domyos-guantes-musculacion-negros-resistentes",
+        "text": "Guantes resistentes: medio dedo, palma reforzada con espuma y resistencia a la abrasión según Decathlon."
+      },
+      {
+        "productSlug": "domyos-guantes-musculacion-transpirables-mesh",
+        "text": "Guantes transpirables: dorso de malla calada para ventilar, con palma reforzada."
+      },
+      {
+        "productSlug": "domyos-guantes-musculacion-sujecion-muneca",
+        "text": "Guantes con muñequera: banda ajustable en la muñeca además de la palma reforzada."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Cinturón de halterofilia con hebilla de seguridad",
+        "body": "La ficha lo describe como un cinturón con faja abdominal y lumbar que da estabilidad al tronco, con ajuste rápido mediante tira autoadherente y una hebilla de seguridad que sujeta con carga y se libera con rapidez. Lleva espuma de EVA, velcro de poliamida y tejido de poliéster, y la ficha lo indica para todos los niveles. Decathlon vende el modelo en otros colores. La ficha no da peso ni anchura, y un cinturón no sustituye a una buena técnica de levantamiento.",
+        "productSlug": "domyos-cinturon-halterofilia-hebilla-seguridad"
+      },
+      {
+        "heading": "Guantes resistentes de medio dedo",
+        "body": "Son guantes de medio dedo con la palma reforzada con espuma, antideslizantes y transpirables, con cierre de tira autoadherente. La resistencia a la abrasión la respalda Decathlon con una prueba de 20 evaluadores durante 4 a 6 semanas; es un dato del fabricante que no hemos comprobado. La ficha habla de palma de tacto de ante, pero la composición indica poliéster, así que conviene tomar el texto con cautela.",
+        "productSlug": "domyos-guantes-musculacion-negros-resistentes"
+      },
+      {
+        "heading": "Guantes con dorso de malla",
+        "body": "Comparten la palma reforzada con espuma y el cierre autoadherente, y añaden un dorso de malla calada pensado para ventilar. La ficha los plantea para evitar ampollas y sudor al levantar peso. La nota de 4/5 que menciona viene de una prueba de Decathlon; no la hemos verificado. Dorso de 83 % poliéster y 17 % elastano.",
+        "productSlug": "domyos-guantes-musculacion-transpirables-mesh"
+      },
+      {
+        "heading": "Guantes con sujeción de muñeca",
+        "body": "Añaden una banda ajustable en la muñeca, pensada para protegerla, hecha de 65 % algodón y 35 % poliéster. La palma es de poliéster con refuerzo de espuma, y Decathlon cita seis semanas de pruebas con 20 atletas para la resistencia a la abrasión. Igual que en el otro modelo, el texto menciona palma de ante y la composición indica poliéster. La banda no sustituye a una buena técnica.",
+        "productSlug": "domyos-guantes-musculacion-sujecion-muneca"
+      },
+      {
+        "heading": "Qué mirar antes de comprar",
+        "body": "Los tres guantes son de medio dedo, así que no protegen los dedos. Elige la talla con la guía de Decathlon, tanto en guantes como en cinturón, y revisa las tallas disponibles, que cambian con el stock. Si dudas entre modelos, decide primero si te importa más la ventilación o la sujeción de la muñeca."
+      }
+    ],
+    "conclusionHeading": "Qué elegir",
+    "conclusion": "Si solo quieres proteger la palma, los guantes resistentes son la opción base de esta guía. Si entrenas con mucho sudor, los de dorso de malla; si notas la muñeca cargada, los de banda. El cinturón es un accesorio aparte: tiene sentido con cargas altas y no sustituye a la técnica. Revisa talla y stock en Decathlon.",
+    "faqsHeading": "Preguntas frecuentes",
+    "faqs": [
+      {
+        "q": "¿Qué diferencia hay entre los tres guantes Domyos?",
+        "a": "Según las fichas, los tres son de medio dedo con palma reforzada con espuma y cierre autoadherente. Uno tiene dorso de malla calada, otro lleva banda de sujeción de muñeca y el tercero es el modelo base resistente."
+      },
+      {
+        "q": "¿Los guantes protegen los dedos?",
+        "a": "No. Son de medio dedo, de modo que los dedos quedan al descubierto."
+      },
+      {
+        "q": "¿Cuánto pesa el cinturón de halterofilia?",
+        "a": "La ficha de Decathlon no indica el peso ni la anchura."
+      }
+    ]
+  },
   "red-de-rebote-y-conos-para-entrenar-futbol-solo": {
       "intro": "Entrenar pase, control y conducción sin compañeros es posible con poco material: una red de rebote que devuelve el balón, unos conos para marcar recorridos y, si hay espacio, una escalera de agilidad. Esta guía repasa siete productos del catálogo según sus fichas de Amazon; no los hemos probado. Revisa las medidas en cada ficha y el espacio disponible.",
       "quickPicks": [
