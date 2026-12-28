@@ -6581,6 +6581,69 @@ const articleContent: Record<string, {
       }
     ]
   },
+  "camisetas-pantalones-cortos-running-kiprun-que-elegir": {
+    "intro": "La camiseta y el pantalón se eligen sobre todo por la temperatura. Esta guía repasa cinco prendas de Kiprun, la marca de running de Decathlon, según su ficha en decathlon.es leída el 28/12/2026; no las hemos probado. Solo la camiseta Run 500 Dry de mujer indica peso (128 g en talla M), así que no comparamos por peso.",
+    "quickPicks": [
+      {
+        "productSlug": "kiprun-run-500-dry-camiseta-running-mujer",
+        "text": "Run 500 Dry mujer: manga corta con espalda microperforada, para tiempo cálido, según la ficha."
+      },
+      {
+        "productSlug": "kiprun-run-500-camiseta-manga-larga-sin-costuras-hombre",
+        "text": "Run 500 hombre: manga larga sin costuras laterales para 10 a 20 °C, según la ficha."
+      },
+      {
+        "productSlug": "kiprun-run-flow-camiseta-termica-media-cremallera-mujer",
+        "text": "Run Flow mujer: tejido polar con confort térmico de 1 a 10 °C, según la ficha."
+      },
+      {
+        "productSlug": "kiprun-run-500-dry-pantalon-corto-running-trail-mujer",
+        "text": "Run 500 Dry mujer: pantalón corto con forro integrado y 4 bolsillos, según la ficha."
+      },
+      {
+        "productSlug": "kiprun-run-essentials-pantalon-corto-running-hombre",
+        "text": "Run Essentials hombre: pantalón corto ligero con bolsillo para smartphone y llaves, según la ficha."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Camiseta para tiempo cálido",
+        "body": "La Run 500 Dry de mujer es de manga corta y cuello redondo, con corte amplio y la espalda algo más larga. Según la ficha, la espalda es microperforada para ventilar y el tejido (84 % poliéster, 16 % elastano) evacúa el sudor y seca rápido. No lleva bolsillo.",
+        "productSlug": "kiprun-run-500-dry-camiseta-running-mujer"
+      },
+      {
+        "heading": "Camisetas de manga larga para fresco y frío",
+        "body": "Para 10 a 20 °C, la Run 500 de hombre de manga larga no lleva costuras laterales, lo que según la ficha reduce las irritaciones (77 % poliéster, 23 % poliamida). Más abajo en el termómetro, la Run Flow de mujer es de tejido polar con media cremallera, aberturas para los pulgares y ventana para el reloj, con confort térmico probado de 1 a 10 °C según la ficha. Ninguna es impermeable; para lluvia o viento mira la guía de capas.",
+        "productSlug": "kiprun-run-flow-camiseta-termica-media-cremallera-mujer"
+      },
+      {
+        "heading": "Pantalones cortos",
+        "body": "La Run 500 Dry de mujer lleva forro integrado, 4 bolsillos (con uno de nutrición y otros para llaves y teléfono) y cintura ajustable con cordón; la ficha la da para tiempo cálido, running y trail. La Run Essentials de hombre es de poliéster, llega a medio muslo, tiene cintura elástica con cordón y dos bolsillos, uno de ellos con cremallera, para smartphone y llaves.",
+        "productSlug": "kiprun-run-essentials-pantalon-corto-running-hombre"
+      },
+      {
+        "heading": "Qué mirar antes de comprar",
+        "body": "Ajusta la capa a la temperatura de tus salidas y no a la del termómetro al salir de casa, porque en carrera se pasa calor. Si llevas el móvil, comprueba que el pantalón tiene bolsillo cerrado. Revisa la guía de tallas de Decathlon y las tallas disponibles, que cambian con el stock. Para pantalones largos y mallas, tienes la guía de ropa de invierno."
+      }
+    ],
+    "conclusionHeading": "Qué elegir",
+    "conclusion": "Para el calor, la Run 500 Dry de mujer o el pantalón corto que mejor encaje con los bolsillos que necesites. Para el fresco, la Run 500 de manga larga en hombre; para el frío, la Run Flow en mujer. Todas se compran en Decathlon; revisa talla y stock en la ficha.",
+    "faqsHeading": "Preguntas frecuentes",
+    "faqs": [
+      {
+        "q": "¿Qué camiseta Kiprun de esta guía abriga más?",
+        "a": "Según las fichas, la Run Flow de mujer: tejido polar con confort térmico probado de 1 a 10 °C. La Run 500 de manga larga de hombre está pensada para 10 a 20 °C."
+      },
+      {
+        "q": "¿Alguna de estas prendas es impermeable?",
+        "a": "No. Las fichas de las camisetas indican que no son impermeables y la del pantalón Run Essentials también. Para lluvia está la guía de capas."
+      },
+      {
+        "q": "¿Qué pantalón corto lleva bolsillo para el móvil?",
+        "a": "Los dos. La ficha del Run Essentials menciona bolsillo para smartphone y llaves, y el Run 500 Dry de mujer indica bolsillos para llaves y teléfono."
+      }
+    ]
+  },
   "red-de-rebote-y-conos-para-entrenar-futbol-solo": {
       "intro": "Entrenar pase, control y conducción sin compañeros es posible con poco material: una red de rebote que devuelve el balón, unos conos para marcar recorridos y, si hay espacio, una escalera de agilidad. Esta guía repasa siete productos del catálogo según sus fichas de Amazon; no los hemos probado. Revisa las medidas en cada ficha y el espacio disponible.",
       "quickPicks": [
