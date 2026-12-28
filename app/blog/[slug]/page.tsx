@@ -6233,7 +6233,7 @@ const articleContent: Record<string, {
       ]
     },
   "zapatillas-kiprun-carretera-que-elegir": {
-    "intro": "Kiprun es la marca de running de Decathlon y su gama de carretera se reparte en cuatro familias: Kipride para el día a día, Kipride Max con más amortiguación, Kipstorm para entrenar rápido y Kipcore WP para el asfalto mojado. Esta guía resume siete modelos según su ficha en decathlon.es, leída el 27/12/2026; no los hemos probado. Los pesos de la ficha se dan en una talla concreta (38 en mujer, 42 en hombre), así que no son comparables entre sí si las tallas difieren.",
+    "intro": "Kiprun es la marca de running de Decathlon y su gama de carretera se reparte en cuatro familias: Kipride para el día a día, Kipride Max con más amortiguación, Kipstorm para entrenar rápido y Kipcore WP para el asfalto mojado. Esta guía resume quince modelos según su ficha en decathlon.es, leída el 27 y el 28/12/2026; no los hemos probado. Los pesos de la ficha se dan en una talla concreta o sin indicarla, así que no son comparables entre sí si las tallas difieren.",
     "quickPicks": [
       {
         "productSlug": "kiprun-kipride-zapatillas-running-hombre",
@@ -6262,6 +6262,38 @@ const articleContent: Record<string, {
       {
         "productSlug": "kiprun-kipcore-wp-zapatillas-running-hombre",
         "text": "Kipcore WP hombre: repelente al agua y 295 g en talla 42, según la ficha."
+      },
+      {
+        "productSlug": "kiprun-kipstorm-pro-zapatillas-running-placa-carbono-hombre",
+        "text": "Kipstorm Pro hombre: suela de carbono, drop de 5 mm y 169 g según la ficha."
+      },
+      {
+        "productSlug": "kiprun-kipstorm-elite-zapatillas-running-placa-carbono-hombre",
+        "text": "Kipstorm Elite hombre: placa de carbono, espuma Fastech+ y 215 g según la ficha."
+      },
+      {
+        "productSlug": "kiprun-kipstorm-interval-zapatillas-running-mujer",
+        "text": "Kipstorm Interval mujer: sin carbono y drop de 6 mm, con 124 g en las especificaciones de la ficha."
+      },
+      {
+        "productSlug": "kiprun-kipstorm-challenger-zapatillas-running-placa-carbono-mujer",
+        "text": "Kipstorm Challenger mujer: placa de carbono y 182 g según la ficha."
+      },
+      {
+        "productSlug": "kiprun-kipride-max-2-zapatillas-running-mujer",
+        "text": "Kipride Max 2 mujer: espuma Softech+ y caña e-mesh, con 226 g según la ficha."
+      },
+      {
+        "productSlug": "kiprun-kipride-gravel-zapatillas-carretera-trail-hombre",
+        "text": "Kipride Gravel hombre: para pasar de la carretera a los senderos, con 258 g según la ficha."
+      },
+      {
+        "productSlug": "kiprun-kipride-gravel-zapatillas-carretera-trail-mujer",
+        "text": "Kipride Gravel mujer: la misma idea mixta, con 214 g según la ficha."
+      },
+      {
+        "productSlug": "kiprun-kipride-wr-zapatillas-running-repelentes-agua-hombre",
+        "text": "Kipride WR hombre: repelente al agua, visibilidad de 360° y 280 g según la ficha."
       }
     ],
     "sections": [
@@ -6291,17 +6323,37 @@ const articleContent: Record<string, {
         "productSlug": "kiprun-kipcore-wp-zapatillas-running-hombre"
       },
       {
+        "heading": "Kipstorm Pro y Elite: competición con carbono",
+        "body": "La Kipstorm Pro es, según la ficha, la zapatilla para marcar récord entre los 5 km y la media maratón: suela de carbono, drop de 5 mm y 169 g. La Elite, con placa de carbono y espuma Fastech+, apunta a distancias de media maratón y maratón, con máximo dinamismo, drop de 5 mm y 215 g.",
+        "productSlug": "kiprun-kipstorm-pro-zapatillas-running-placa-carbono-hombre"
+      },
+      {
+        "heading": "Kipstorm Interval y Challenger mujer",
+        "body": "La Interval de mujer es la opción sin carbono de la familia para series y sesiones fraccionadas, con drop de 6 mm. La ficha da 124 g en las especificaciones y 149 g en talla 42 en la descripción, así que conviene fijarse en qué talla se mide. La Challenger de mujer lleva placa de carbono, drop de 6 mm y 182 g.",
+        "productSlug": "kiprun-kipstorm-interval-zapatillas-running-mujer"
+      },
+      {
+        "heading": "Kipride Max 2: la amortiguación más generosa",
+        "body": "Según la ficha, la Max 2 de mujer ofrece la amortiguación más generosa de Kiprun, con espuma Softech+ y una caña e-mesh ultrasuave que busca confort y sujeción. Tiene drop de 6 mm, no lleva carbono y pesa 226 g.",
+        "productSlug": "kiprun-kipride-max-2-zapatillas-running-mujer"
+      },
+      {
+        "heading": "Kipride Gravel y WR: salir del asfalto y de la lluvia",
+        "body": "La Kipride Gravel está pensada para pasar de la carretera a los senderos: 258 g en hombre y 214 g en mujer, con drop de 6 mm. La Kipride WR es repelente al agua y añade visibilidad de 360° para correr con lluvia, viento y poca luz; pesa 280 g y la ficha no la da por impermeable.",
+        "productSlug": "kiprun-kipride-gravel-zapatillas-carretera-trail-hombre"
+      },
+      {
         "heading": "Qué mirar antes de comprar",
         "body": "Compara el drop y la amortiguación que declara cada ficha con lo que ya usas, porque cambiar mucho de uno a otro puede notarse. No compares pesos de tallas distintas. Revisa la guía de tallas de Decathlon y las tallas disponibles, que cambian con el stock. En la ficha, Decathlon indica 2 años de garantía y un plazo de devolución ampliado para sus marcas propias. Si tienes molestias o una pisada particular, consulta a un podólogo."
       }
     ],
     "conclusionHeading": "Qué elegir",
-    "conclusion": "Para rodar a diario, la Kipride es el punto de partida de la gama; si buscas más amortiguación, la Kipride Max. La Kipstorm Tempo y la Challenger están pensadas para ir rápido, y la Kipcore WP para quien corre con asfalto mojado. Todas se compran en Decathlon; revisa talla y stock en la ficha.",
+    "conclusion": "Para rodar a diario, la Kipride es el punto de partida de la gama; si buscas más amortiguación, la Kipride Max o la Max 2. Las Kipstorm están pensadas para ir rápido: la Interval y la Tempo sin carbono, la Challenger, la Elite y la Pro con carbono. Para el asfalto mojado, la Kipcore WP o la Kipride WR, y para salir del asfalto, la Kipride Gravel. Todas se compran en Decathlon; revisa talla y stock en la ficha.",
     "faqsHeading": "Preguntas frecuentes",
     "faqs": [
       {
         "q": "¿Qué significa el drop?",
-        "a": "Es la diferencia de altura entre el talón y la punta de la zapatilla. Estas fichas indican 6 mm en la Kipride y 8 mm en la Kipstorm y la Kipcore."
+        "a": "Es la diferencia de altura entre el talón y la punta de la zapatilla. Estas fichas indican 6 mm en la Kipride, 5 mm en la Kipstorm Pro y Elite, 6 mm en la Interval y la Challenger de mujer, y 8 mm en la Tempo y la Kipcore."
       },
       {
         "q": "¿Las Kipride y las Kipride Max son lo mismo?",
@@ -6309,7 +6361,7 @@ const articleContent: Record<string, {
       },
       {
         "q": "¿Alguna es impermeable?",
-        "a": "Ninguna. La Kipcore WP es repelente al agua y el resto figura como no impermeable en la ficha."
+        "a": "Ninguna. La Kipcore WP y la Kipride WR son repelentes al agua, y el resto figura como no impermeable en la ficha."
       }
     ]
   },
