@@ -6644,6 +6644,74 @@ const articleContent: Record<string, {
       }
     ]
   },
+  "calcetines-running-chaleco-trail-kiprun-que-elegir": {
+    "intro": "Los calcetines y el chaleco de hidratación son de lo poco que se lleva siempre pegado al cuerpo. Esta guía recoge cinco productos de Kiprun, la marca de running de Decathlon, según su ficha en decathlon.es leída el 28/12/2026; no los hemos probado. Solo el chaleco Proteam indica peso, 150 g en talla M.",
+    "quickPicks": [
+      {
+        "productSlug": "kiprun-run-900-calcetines-running-5-dedos",
+        "text": "Run 900 de 5 dedos: cada dedo va separado para limitar rozaduras, según la ficha."
+      },
+      {
+        "productSlug": "kiprun-900-calcetines-compresion-running",
+        "text": "Compresión 900: hasta la rodilla, sin costuras y con marca de pie izquierdo y derecho."
+      },
+      {
+        "productSlug": "kiprun-500-calcetines-compresion-running",
+        "text": "Compresión 500: la misma idea, con 8 % de elastano frente al 16 % del 900."
+      },
+      {
+        "productSlug": "kiprun-core-lote-2-calcetines-running-gruesos",
+        "text": "Core gruesos: lote de 2 pares de grosor medio hasta mitad de la pantorrilla."
+      },
+      {
+        "productSlug": "kiprun-proteam-5l-mochila-chaleco-trail-running",
+        "text": "Proteam 5 L: chaleco de competición de 12 bolsillos, 150 g en talla M."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Calcetines de 5 dedos",
+        "body": "La ficha del Run 900 los describe como calcetines que se adaptan al pie para evitar rozaduras entre los dedos. Son de poliamida (96 %) y elastano (4 %), sin costuras, de caña media y con una tira elástica a media altura. Se venden por unidad, y como cualquier calcetín de 5 dedos conviene probarlos con tiempo antes de una carrera larga.",
+        "productSlug": "kiprun-run-900-calcetines-running-5-dedos"
+      },
+      {
+        "heading": "Calcetines de compresión",
+        "body": "El 900 y el 500 comparten ficha casi palabra por palabra: hasta la rodilla, sin costuras, hilo específico para limitar rozaduras y evacuación del sudor. El 900 lleva 16 % de elastano y el 500, 8 %. Decathlon dice que comprimir la pantorrilla mejora el flujo sanguíneo y el rendimiento; es una afirmación del fabricante que no hemos comprobado. Elige la talla con la guía de Decathlon, porque la compresión depende del ajuste.",
+        "productSlug": "kiprun-900-calcetines-compresion-running"
+      },
+      {
+        "heading": "Calcetines gruesos para el día a día",
+        "body": "El lote Core trae dos pares de grosor medio con rizo fino en las zonas que lo necesitan, ventilación en el empeine y refuerzo en talón y dedos. La ficha los indica para iniciación y todos los niveles; llegan a mitad de la pantorrilla.",
+        "productSlug": "kiprun-core-lote-2-calcetines-running-gruesos"
+      },
+      {
+        "heading": "Chaleco de trail Proteam 5 L",
+        "body": "Según la ficha es un chaleco de competición de 5 litros con 12 bolsillos, silbato, dos correas pectorales y dos bolsillos para botellas blandas de 500 ml. Pesa 150 g en talla M y no es impermeable. Los bidones y la bolsa de agua no se incluyen. La ficha da dos cifras de agua: 1 l en las especificaciones y 1,5 l (2 o 3 bidones) en las características, así que confirma la capacidad al elegir. Si buscas zapatillas para usarlo, tienes la guía de trail.",
+        "productSlug": "kiprun-proteam-5l-mochila-chaleco-trail-running"
+      },
+      {
+        "heading": "Qué mirar antes de comprar",
+        "body": "Decide primero si necesitas calcetines para rodar a diario o para competir, y no compres compresión solo por la etiqueta. En el chaleco, prueba la talla con lo que vayas a llevar encima, porque la ficha lo da como un corte ajustado. Revisa siempre las tallas disponibles, que cambian con el stock."
+      }
+    ],
+    "conclusionHeading": "Qué elegir",
+    "conclusion": "Para el día a día, el lote Core. Si te rozan los dedos, los Run 900 de 5 dedos. La compresión es opcional y la ficha no demuestra sus efectos. Para trail de competición, el Proteam 5 L es el único chaleco de esta guía; revisa talla y stock en Decathlon.",
+    "faqsHeading": "Preguntas frecuentes",
+    "faqs": [
+      {
+        "q": "¿Qué diferencia hay entre los calcetines de compresión 900 y 500?",
+        "a": "Según las fichas, el 900 lleva 84 % de poliamida y 16 % de elastano, y el 500 un 92 % y 8 %. El 500 indica además que tiene elástico. Las dos fichas dan el mismo texto sobre la compresión."
+      },
+      {
+        "q": "¿El chaleco Proteam incluye bidones?",
+        "a": "No. La ficha indica que ni las botellas blandas ni la bolsa de agua están incluidas."
+      },
+      {
+        "q": "¿Cuánto pesa el chaleco Proteam 5 L?",
+        "a": "150 g en talla M según la ficha de Decathlon."
+      }
+    ]
+  },
   "red-de-rebote-y-conos-para-entrenar-futbol-solo": {
       "intro": "Entrenar pase, control y conducción sin compañeros es posible con poco material: una red de rebote que devuelve el balón, unos conos para marcar recorridos y, si hay espacio, una escalera de agilidad. Esta guía repasa siete productos del catálogo según sus fichas de Amazon; no los hemos probado. Revisa las medidas en cada ficha y el espacio disponible.",
       "quickPicks": [
