@@ -6509,6 +6509,78 @@ const articleContent: Record<string, {
       }
     ]
   },
+  "capas-running-frio-viento-lluvia-kiprun": {
+    "intro": "Para correr en invierno rara vez hace falta una sola prenda: una capa que corte el viento o la lluvia, otra que abrigue el tronco y algo para las manos. Esta guía repasa seis prendas de Kiprun, la marca de running de Decathlon, según su ficha en decathlon.es leída el 28/12/2026; no las hemos probado. Las fichas no indican el peso, así que no lo usamos para comparar.",
+    "quickPicks": [
+      {
+        "productSlug": "kiprun-run-100-chaqueta-impermeable-running-hombre",
+        "text": "Run 100 hombre: chaqueta con capucha y 5000 Schmerber para correr bajo la lluvia, según la ficha."
+      },
+      {
+        "productSlug": "kiprun-run-100-rain-chaqueta-impermeable-running-mujer",
+        "text": "Run 100 Rain mujer: 5000 Schmerber y espalda de malla para ventilar, según la ficha."
+      },
+      {
+        "productSlug": "kiprun-run-100-wind-chaqueta-cortavientos-running-mujer",
+        "text": "Run 100 Wind mujer: cortavientos ultraligera y repelente al agua, según la ficha."
+      },
+      {
+        "productSlug": "kiprun-run-100-chaqueta-cortavientos-running-trail-hombre",
+        "text": "Run 100 cortavientos hombre: capucha, dos bolsillos y zonas reflectantes, según la ficha."
+      },
+      {
+        "productSlug": "kiprun-sm-500-run-warm-chaleco-calido-running-mujer",
+        "text": "SM 500 Run Warm mujer: chaleco con guata, cortavientos y tres bolsillos, según la ficha."
+      },
+      {
+        "productSlug": "kiprun-warm-100-v2-guantes-running-tactiles",
+        "text": "Warm 100 v2: guantes táctiles para tiempo fresco y frío, según la ficha."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Chaquetas para la lluvia",
+        "body": "La Run 100 de hombre y la Run 100 Rain de mujer indican 5000 Schmerber y llevan capucha, bolsillo con cremallera, efecto cortavientos y largo hasta la cadera. La de hombre añade un sistema de ventilación y la de mujer una espalda de malla. En las especificaciones de ambas figuran como resistentes al agua, no como impermeables, algo a tener en cuenta si esperas temporal prolongado.",
+        "productSlug": "kiprun-run-100-chaqueta-impermeable-running-hombre"
+      },
+      {
+        "heading": "Cortavientos para días de aire",
+        "body": "La Run 100 Wind de mujer bloquea el viento frío y evacúa el sudor por las zonas de aireación; la ficha la describe como ultraligera y repelente al agua. La Run 100 de hombre es cortavientos con capucha no desmontable, cremallera completa, dos bolsillos y zonas reflectantes, pero no es impermeable. Ninguna de las dos está pensada como chaqueta de lluvia.",
+        "productSlug": "kiprun-run-100-wind-chaqueta-cortavientos-running-mujer"
+      },
+      {
+        "heading": "Chaleco SM 500 Run Warm",
+        "body": "Para el frío o el entretiempo, la ficha propone este chaleco de mujer con tejido cortavientos y forro de guata. Es sin mangas, con cuello con cremallera, tres bolsillos con cremallera y zonas reflectantes; no es impermeable ni lleva capucha. Como no tiene mangas, se combina bien con una camiseta térmica debajo.",
+        "productSlug": "kiprun-sm-500-run-warm-chaleco-calido-running-mujer"
+      },
+      {
+        "heading": "Guantes Warm 100 v2",
+        "body": "La ficha los presenta como guantes de running para hombre y mujer, táctiles para usar el móvil sin quitárselos, de poliéster y elastano y para tiempo fresco y frío. Se ajustan con una doble banda elástica. Revisa la guía de tallas, que va por talla de mano.",
+        "productSlug": "kiprun-warm-100-v2-guantes-running-tactiles"
+      },
+      {
+        "heading": "Qué mirar antes de comprar",
+        "body": "Define contra qué quieres protegerte: la lluvia pide una chaqueta con columna de agua, el viento un cortavientos y el frío seco una capa con guata o forro. Mira los bolsillos si llevas teléfono y llaves, y las zonas reflectantes si sales de noche. Revisa la guía de tallas de Decathlon y las tallas disponibles, que cambian con el stock. Si buscas pantalones y leggings para el frío, tienes la guía de ropa de invierno."
+      }
+    ],
+    "conclusionHeading": "Qué elegir",
+    "conclusion": "Para la lluvia, la Run 100 en hombre o la Run 100 Rain en mujer. Para el viento, la Run 100 Wind de mujer o el cortavientos Run 100 de hombre. Si lo que te pesa es el frío sin lluvia, el chaleco SM 500 Run Warm y unos guantes Warm 100 v2 son una opción económica según sus fichas. Todas se compran en Decathlon; revisa talla y stock en la ficha.",
+    "faqsHeading": "Preguntas frecuentes",
+    "faqs": [
+      {
+        "q": "¿Cortavientos e impermeable son lo mismo?",
+        "a": "No. Según las fichas, el cortavientos frena el aire y las chaquetas de lluvia añaden una membrana con columna de agua. Las dos chaquetas de lluvia de esta guía indican 5000 Schmerber."
+      },
+      {
+        "q": "¿Alguna chaqueta es totalmente impermeable?",
+        "a": "En las especificaciones, las dos chaquetas de lluvia figuran como resistentes al agua, y la Run 100 Wind como repelente al agua. La del hombre cortavientos no es impermeable."
+      },
+      {
+        "q": "¿Los guantes valen para hombre y mujer?",
+        "a": "Sí. La ficha de los Warm 100 v2 los indica para adultos, hombres y mujeres; elige la talla con la guía de tallas."
+      }
+    ]
+  },
   "red-de-rebote-y-conos-para-entrenar-futbol-solo": {
       "intro": "Entrenar pase, control y conducción sin compañeros es posible con poco material: una red de rebote que devuelve el balón, unos conos para marcar recorridos y, si hay espacio, una escalera de agilidad. Esta guía repasa siete productos del catálogo según sus fichas de Amazon; no los hemos probado. Revisa las medidas en cada ficha y el espacio disponible.",
       "quickPicks": [
