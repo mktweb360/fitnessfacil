@@ -6437,6 +6437,78 @@ const articleContent: Record<string, {
       }
     ]
   },
+  "ropa-running-invierno-pantalones-leggings-kiprun": {
+    "intro": "Con frío o lluvia, lo que más cambia al correr es la parte de abajo: un pantalón que corte el viento y el agua, o unos leggings que abriguen sin estorbar. Esta guía repasa seis prendas Kiprun, la marca de running de Decathlon, según su ficha en decathlon.es leída el 28/12/2026; no las hemos probado. La mayoría de fichas no indican el peso, así que no lo usamos para comparar.",
+    "quickPicks": [
+      {
+        "productSlug": "kiprun-run-900-rain-pantalon-running-trail-impermeable-hombre",
+        "text": "Run 900 Rain hombre: pantalón impermeable con 10 000 Schmerber y bolsillo cerrado, según la ficha."
+      },
+      {
+        "productSlug": "kiprun-pantalon-trail-running-impermeable-mujer",
+        "text": "Pantalón impermeable de trail mujer: también 10 000 Schmerber y bolsillo cerrado, según la ficha."
+      },
+      {
+        "productSlug": "kiprun-run-100-warm-leggings-running-calidos-mujer",
+        "text": "Run 100 Warm mujer: tejido cepillado y stretch para el frío, con dos bolsillos ocultos, según la ficha."
+      },
+      {
+        "productSlug": "kiprun-run-500-warm-leggings-running-calidos-mujer",
+        "text": "Run 500 Warm mujer: cuatro bolsillos y forro, con calidez y sujeción según la ficha."
+      },
+      {
+        "productSlug": "kiprun-run-flow-leggings-running-mujer",
+        "text": "Run Flow mujer: tres bolsillos, uno con cremallera y dos en el muslo, según la ficha."
+      },
+      {
+        "productSlug": "kiprun-run-100-dry-pantalon-running-transpirable-hombre",
+        "text": "Run 100 Dry hombre: pantalón largo con tres bolsillos y 270 g, según la ficha."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Pantalones para la lluvia",
+        "body": "El Run 900 Rain de hombre y el pantalón de trail de mujer comparten planteamiento: tejido de poliéster con membrana de poliuretano, 10 000 Schmerber, un bolsillo cerrado, corte regular y cintura con cordón. La ficha los presenta como impermeables y cortavientos, aunque en las especificaciones figuran como resistentes al agua; conviene tenerlo en cuenta si esperas temporal fuerte.",
+        "productSlug": "kiprun-run-900-rain-pantalon-running-trail-impermeable-hombre"
+      },
+      {
+        "heading": "Leggings para el frío",
+        "body": "La Run 100 Warm usa un tejido cepillado suave y stretch, con dos bolsillos ocultos para llaves o teléfono; es de poliéster (91 %) y elastano (9 %). La Run 500 Warm sube a cuatro bolsillos, uno con cremallera, y añade forro; la ficha habla de calidez, confort y sujeción con libertad de movimientos.",
+        "productSlug": "kiprun-run-100-warm-leggings-running-calidos-mujer"
+      },
+      {
+        "heading": "Run Flow: bolsillos para el teléfono",
+        "body": "Los Run Flow destacan por los tres bolsillos: uno con cremallera detrás y dos en el muslo para el teléfono y las llaves. La ficha los sitúa en clima templado y no en frío intenso. El texto habla de talle alto y las especificaciones de cintura baja, así que revisa la guía de tallas y las fotos antes de elegir.",
+        "productSlug": "kiprun-run-flow-leggings-running-mujer"
+      },
+      {
+        "heading": "Run 100 Dry: pantalón largo de uso general",
+        "body": "La ficha lo describe como un pantalón que da la sensación de llevar uno corto, con libertad de movimientos y algo de abrigo. Tiene tres bolsillos, uno con cremallera, corte recto y cintura normal, y pesa 270 g sin que la ficha indique la talla. No es impermeable ni cortavientos.",
+        "productSlug": "kiprun-run-100-dry-pantalon-running-transpirable-hombre"
+      },
+      {
+        "heading": "Qué mirar antes de comprar",
+        "body": "Decide primero contra qué te quieres proteger: lluvia y viento piden membrana; frío seco, tejido cepillado o forro. Revisa los bolsillos si corres con el teléfono. Consulta la guía de tallas de Decathlon y las tallas disponibles, que cambian con el stock. Para salir de noche, mira también la guía de visibilidad y material."
+      }
+    ],
+    "conclusionHeading": "Qué elegir",
+    "conclusion": "Para correr con lluvia, el Run 900 Rain en hombre o el pantalón de trail en mujer. Para el frío, la Run 100 Warm como opción sencilla y la Run 500 Warm si quieres más bolsillos y forro. Run Flow es para clima templado y llevar el teléfono, y el Run 100 Dry para un pantalón largo de uso general. Todas se compran en Decathlon; revisa talla y stock en la ficha.",
+    "faqsHeading": "Preguntas frecuentes",
+    "faqs": [
+      {
+        "q": "¿Qué son los Schmerber?",
+        "a": "Es la unidad con la que se indica la columna de agua de un tejido: cuanto mayor es la cifra, más presión de agua aguanta. Los dos pantalones de lluvia de esta guía indican 10 000 Schmerber."
+      },
+      {
+        "q": "¿Los leggings Warm son para temperaturas muy bajas?",
+        "a": "La ficha de la Run 100 Warm los orienta a correr con frío y la de la Run 500 Warm habla de calidez. Ninguna ficha da un rango de temperaturas."
+      },
+      {
+        "q": "¿Hay versión de hombre y de mujer?",
+        "a": "En estas fichas, los leggings son de mujer, el Run 900 Rain y el Run 100 Dry son de hombre, y el pantalón de trail impermeable es de mujer."
+      }
+    ]
+  },
   "red-de-rebote-y-conos-para-entrenar-futbol-solo": {
       "intro": "Entrenar pase, control y conducción sin compañeros es posible con poco material: una red de rebote que devuelve el balón, unos conos para marcar recorridos y, si hay espacio, una escalera de agilidad. Esta guía repasa siete productos del catálogo según sus fichas de Amazon; no los hemos probado. Revisa las medidas en cada ficha y el espacio disponible.",
       "quickPicks": [
