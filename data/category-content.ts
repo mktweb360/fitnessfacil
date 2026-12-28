@@ -331,6 +331,24 @@ export const categoryContent: Record<string, CategoryContent> = {
       "Que no se promocione como tratamiento médico",
     ],
   },
+  "ropa-fitness": {
+    guide: {
+      intro:
+        "La ropa de fitness se elige por comodidad y por el tipo de entrenamiento: mallas y pantalones para moverse con libertad, camisetas que no retengan el sudor y prendas de abrigo para antes y después de la sesión. Aquí recogemos prendas de Domyos, la marca de fitness de Decathlon, según su ficha.",
+      middle:
+        "Mira la composición: el poliéster seca antes y el algodón es más suave, y el elastano aporta elasticidad. Comprueba el corte y la altura de cintura, los bolsillos si necesitas llevar llaves o el móvil, y la guía de tallas del fabricante, porque cada modelo ajusta distinto. Las fichas indican lo que dice el fabricante; no hemos probado las prendas.",
+      conclusion:
+        "Elige la prenda según lo que vayas a hacer y revisa talla y stock en Decathlon antes de comprar. Si dudas entre dos tallas, la guía de tallas de cada ficha es la referencia.",
+    },
+    fit: "Útil si buscas ropa básica de entrenamiento y quieres comparar lo que dice la ficha de cada prenda; no sustituye a probártela.",
+    check: [
+      "Composición del tejido (algodón, poliéster, elastano)",
+      "Corte, longitud y altura de cintura",
+      "Bolsillos y sujeción según el uso",
+      "Talla según la guía del fabricante",
+      "Que la ficha no contradiga la composición",
+    ],
+  },
   "maquinas-remo": {
     guide: {
       intro:
