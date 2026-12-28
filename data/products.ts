@@ -238,6 +238,13 @@ priceRange: "Consultar precio",
     priceRange: "Consultar precio",
   },
   {
+    slug: "ropa-fitness",
+    name: "Ropa de fitness",
+    description: "Leggings, shorts, camisetas, sudaderas y joggers de Domyos para entrenar, según la ficha de Decathlon",
+    icon: "👕",
+    priceRange: "Consultar precio",
+  },
+  {
     slug: "ciclismo-indoor-accesorios",
     name: "Ciclismo indoor: accesorios",
     description: "Rodillos, alfombrillas, pedales, sillines y sensores para sacar partido a la bicicleta estática o al rodillo en casa",
