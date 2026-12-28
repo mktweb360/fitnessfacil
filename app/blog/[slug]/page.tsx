@@ -6776,6 +6776,77 @@ const articleContent: Record<string, {
       }
     ]
   },
+  "ropa-fitness-domyos-leggings-sudadera-camiseta-que-elegir": {
+    "intro": "La ropa de entrenamiento básica se decide por tejido, corte y bolsillos más que por la marca. Esta guía repasa siete prendas de Domyos, la marca de fitness de Decathlon, según su ficha en decathlon.es leída el 28/12/2026: tres de mujer (leggings, pirata y short), un sujetador para pole dance y tres de hombre (camiseta, sudadera y jogger). No las hemos probado; solo la camiseta indica el peso del tejido, 110 g/m².",
+    "quickPicks": [
+      {
+        "productSlug": "domyos-leggings-algodon-mujer-corte-recto-bajos-ajustables",
+        "text": "Leggings de algodón: 92 % algodón y 8 % elastano, cintura con cordón y tobillos ajustables."
+      },
+      {
+        "productSlug": "domyos-leggings-pirata-algodon-mujer-2-bolsillos",
+        "text": "Pirata 3/4: corte con pinzas en el vientre y 2 bolsillos laterales."
+      },
+      {
+        "productSlug": "domyos-short-fitness-2-en-1-mujer-negro",
+        "text": "Short 2 en 1: mallas integradas contra transparencias y rozaduras, sin bolsillos."
+      },
+      {
+        "productSlug": "domyos-sujetador-deportivo-pole-dance-espalda-abierta-mujer",
+        "text": "Sujetador de sujeción alta: pensado para pole dance, con espalda abierta y relleno extraíble."
+      },
+      {
+        "productSlug": "domyos-camiseta-fitness-manga-corta-poliester-hombre-negra",
+        "text": "Camiseta de poliéster: tejido ligero de 110 g/m² que evacua el sudor."
+      },
+      {
+        "productSlug": "domyos-sudadera-capucha-calida-hombre-negra",
+        "text": "Sudadera con capucha: calidez moderada, bolsillo y sin cremallera."
+      },
+      {
+        "productSlug": "domyos-pantalon-jogger-calido-hombre-negro",
+        "text": "Jogger cálido: punto extensible, 2 bolsillos y cintura con cordón."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Leggings de algodón para entrenar",
+        "body": "Los leggings rectos son de 92 % algodón y 8 % elastano, con cintura de cordón y bajos ajustables al tobillo; la ficha habla de una tela que evacua el sudor. La ficha contradice su propio apartado de bolsillos (sin bolsillos en el número, bolsillo para llaves en el detalle), así que mira las fotos. El pirata es 3/4, con corte de pinzas y 2 bolsillos laterales; sus características hablan de 70 % de algodón y la composición del tejido principal dice 52,8 %, por lo que conviene fiarse de la composición.",
+        "productSlug": "domyos-leggings-algodon-mujer-corte-recto-bajos-ajustables"
+      },
+      {
+        "heading": "Short 2 en 1 y sujetador",
+        "body": "El short lleva mallas integradas, cintura baja elástica y tejido de poliéster y elastano de secado rápido. No tiene bolsillos y la ficha avisa de que no es apto durante el embarazo. El sujetador es un top de sujeción alta con espalda abierta, relleno extraíble y mesh en la parte delantera, y la ficha lo plantea para pole dance; sus tirantes no son ajustables. Si buscas un sujetador para otro deporte, esta ficha no lo recomienda para ello.",
+        "productSlug": "domyos-short-fitness-2-en-1-mujer-negro"
+      },
+      {
+        "heading": "Camiseta, sudadera y jogger de hombre",
+        "body": "La camiseta es de 100 % poliéster y 110 g/m², sin protección anti-UV. La sudadera, con capucha y bolsillo y sin cremallera, mezcla 41 % algodón y 59 % poliéster y da una calidez moderada. El jogger, de punto, comparte esa composición, lleva 2 bolsillos (uno con cremallera) y no es impermeable ni cortavientos. En la sudadera y el jogger, el apartado de material dice poliéster pero la composición incluye algodón.",
+        "productSlug": "domyos-camiseta-fitness-manga-corta-poliester-hombre-negra"
+      },
+      {
+        "heading": "Qué mirar antes de comprar",
+        "body": "Compara siempre la composición con el texto de la ficha y decide qué tejido prefieres según el uso. Elige la talla con la guía de Decathlon y revisa las tallas disponibles, que cambian con el stock."
+      }
+    ],
+    "conclusionHeading": "Qué elegir",
+    "conclusion": "Para entrenar con mucho sudor, la camiseta de poliéster y el short 2 en 1. Para el día a día o antes y después de la sesión, los leggings de algodón, la sudadera y el jogger. El sujetador es una prenda específica de pole dance. Revisa talla y stock en Decathlon.",
+    "faqsHeading": "Preguntas frecuentes",
+    "faqs": [
+      {
+        "q": "¿Los leggings rectos tienen bolsillos?",
+        "a": "La ficha se contradice: el número de bolsillos dice sin bolsillos y el detalle menciona un bolsillo para llaves. Conviene mirar las fotos del producto."
+      },
+      {
+        "q": "¿De qué están hechos la sudadera y el jogger?",
+        "a": "Según las fichas, el tejido principal es 41 % algodón y 59 % poliéster en ambos."
+      },
+      {
+        "q": "¿El sujetador sirve para otros deportes?",
+        "a": "La ficha lo describe como diseñado especialmente para pole dance y no lo plantea para otros usos."
+      }
+    ]
+  },
   "red-de-rebote-y-conos-para-entrenar-futbol-solo": {
       "intro": "Entrenar pase, control y conducción sin compañeros es posible con poco material: una red de rebote que devuelve el balón, unos conos para marcar recorridos y, si hay espacio, una escalera de agilidad. Esta guía repasa siete productos del catálogo según sus fichas de Amazon; no los hemos probado. Revisa las medidas en cada ficha y el espacio disponible.",
       "quickPicks": [
