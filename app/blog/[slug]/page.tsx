@@ -6313,6 +6313,78 @@ const articleContent: Record<string, {
       }
     ]
   },
+  "zapatillas-kiprun-trail-que-elegir": {
+    "intro": "Kiprun, la marca de running de Decathlon, divide su trail en dos familias: Kipsummit, de iniciación, y Kipclimb, con más agarre para terreno técnico. Cada una tiene una versión Max con más amortiguación. Esta guía resume seis modelos según su ficha en decathlon.es, leída el 28/12/2026; no los hemos probado. La ficha da el peso sin indicar la talla, así que las diferencias entre hombre y mujer pueden deberse a la talla de referencia.",
+    "quickPicks": [
+      {
+        "productSlug": "kiprun-kipsummit-zapatillas-trail-running-hombre",
+        "text": "Kipsummit hombre: tacos de 4 mm, drop de 6 mm y 298 g, según la ficha."
+      },
+      {
+        "productSlug": "kiprun-kipsummit-zapatillas-trail-running-mujer",
+        "text": "Kipsummit mujer: la misma familia, con 245 g según la ficha."
+      },
+      {
+        "productSlug": "kiprun-kipclimb-zapatillas-trail-running-hombre",
+        "text": "Kipclimb hombre: espuma Shiftech+ y tacos de 5 mm, con 298 g según la ficha."
+      },
+      {
+        "productSlug": "kiprun-kipclimb-zapatillas-trail-running-mujer",
+        "text": "Kipclimb mujer: tacos de 5 mm y 245 g según la ficha."
+      },
+      {
+        "productSlug": "kiprun-kipclimb-max-zapatillas-trail-running-hombre",
+        "text": "Kipclimb Max hombre: inserto Fastech, drop de 4 mm y 315 g según la ficha."
+      },
+      {
+        "productSlug": "kiprun-kipsummit-max-zapatillas-trail-running-hombre",
+        "text": "Kipsummit Max hombre: suela Vibram y espuma Fastech+, con 268 g según la ficha."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Kipsummit: para empezar en trail",
+        "body": "La ficha la presenta como una zapatilla de iniciación a perfeccionamiento. Lleva una espuma suave que absorbe impactos, tacos de 4 mm, una suela pensada para agarrar en varios terrenos y un protector integrado contra los golpes del camino. El drop es de 6 mm y no es impermeable. La versión de hombre pesa 298 g y la de mujer 245 g.",
+        "productSlug": "kiprun-kipsummit-zapatillas-trail-running-hombre"
+      },
+      {
+        "heading": "Kipclimb: más agarre en terreno técnico",
+        "body": "La Kipclimb sube a tacos de 5 mm, que la ficha asocia a un agarre máximo en terrenos técnicos, y usa espuma Shiftech+ con una amortiguación que busca sujetar el pie para moverse con precisión. Añade un protector reforzado contra piedras y rocas. Mantiene el drop de 6 mm y los mismos pesos que la Kipsummit: 298 g en hombre y 245 g en mujer.",
+        "productSlug": "kiprun-kipclimb-zapatillas-trail-running-hombre"
+      },
+      {
+        "heading": "Kipclimb Max: drop de 4 mm",
+        "body": "La versión Max combina la espuma Shiftech+ con un inserto Fastech para dar dinamismo. Es la única de la lista con drop de 4 mm, por debajo de los 6 mm del resto, y la más pesada, con 315 g. Conserva los tacos de 5 mm y el protector reforzado.",
+        "productSlug": "kiprun-kipclimb-max-zapatillas-trail-running-hombre"
+      },
+      {
+        "heading": "Kipsummit Max: suela Vibram",
+        "body": "La Kipsummit Max destaca, según la ficha, por la máxima absorción de impactos, el confort del cuello y la lengüeta, la espuma reactiva Fastech+ y una suela Vibram para la estabilidad. Tiene drop de 6 mm y pesa 268 g.",
+        "productSlug": "kiprun-kipsummit-max-zapatillas-trail-running-hombre"
+      },
+      {
+        "heading": "Qué mirar antes de comprar",
+        "body": "Piensa en el terreno que pisas más: caminos y pistas piden menos taco que sendas técnicas con piedra suelta. Compara el drop con el de las zapatillas que ya usas, porque pasar de 4 a 6 mm o al revés se nota. Ninguna de estas fichas indica que sea impermeable. Revisa la guía de tallas de Decathlon y las tallas disponibles, que cambian con el stock. Si tienes molestias o una pisada particular, consulta a un podólogo."
+      }
+    ],
+    "conclusionHeading": "Qué elegir",
+    "conclusion": "Para empezar en trail con caminos y pistas, la Kipsummit es el punto de partida de la gama. Si vas a pisar terreno técnico, la Kipclimb ofrece tacos más largos. Las versiones Max son para quien quiere más amortiguación: la Kipsummit Max con suela Vibram y la Kipclimb Max con drop de 4 mm. Todas se compran en Decathlon; revisa talla y stock en la ficha.",
+    "faqsHeading": "Preguntas frecuentes",
+    "faqs": [
+      {
+        "q": "¿Qué diferencia hay entre Kipsummit y Kipclimb?",
+        "a": "Según las fichas, la Kipsummit lleva tacos de 4 mm y la Kipclimb de 5 mm, y cada una usa una espuma distinta: una espuma suave en la primera y Shiftech+ en la segunda."
+      },
+      {
+        "q": "¿Son impermeables?",
+        "a": "Ninguna. Las seis fichas figuran como no impermeables."
+      },
+      {
+        "q": "¿Alguna lleva placa de carbono?",
+        "a": "No. Las seis figuran sin placa de carbono en la ficha."
+      }
+    ]
+  },
   "red-de-rebote-y-conos-para-entrenar-futbol-solo": {
       "intro": "Entrenar pase, control y conducción sin compañeros es posible con poco material: una red de rebote que devuelve el balón, unos conos para marcar recorridos y, si hay espacio, una escalera de agilidad. Esta guía repasa siete productos del catálogo según sus fichas de Amazon; no los hemos probado. Revisa las medidas en cada ficha y el espacio disponible.",
       "quickPicks": [
