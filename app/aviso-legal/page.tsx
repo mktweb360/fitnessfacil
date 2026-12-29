@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { Metadata } from "next";
+import { TITULAR } from "@/lib/directorio";
 
 export const metadata: Metadata = {
   title: "Aviso legal y datos del titular",
@@ -49,7 +50,11 @@ export default function AvisoLegalPage() {
           <h2 className="text-lg font-extrabold text-gray-900 mb-2">6. Legislación aplicable</h2>
           <p>Este Aviso Legal se rige por la legislación española. Para cualquier controversia, las partes se someten a los juzgados y tribunales competentes.</p>
         </section>
-        <p className="text-xs text-gray-400">Última actualización: junio 2025</p>
+        <section>
+          <h2 className="text-lg font-extrabold text-gray-900 mb-2">7. Directorio de empresas</h2>
+          <p>El directorio de empresas de este sitio lo edita {TITULAR.razon}. Las fichas las redactan las propias empresas y su publicación no implica recomendación ni aval. Las <Link href="/directorio/condiciones" className="text-green-700 hover:underline">condiciones del directorio</Link> explican qué revisamos, cómo avisar de un contenido y cómo darse de baja. La ficha de {TITULAR.razon} en el directorio está identificada como ficha de la empresa editora.</p>
+        </section>
+        <p className="text-xs text-gray-400">Última actualización: diciembre de 2026</p>
       </div>
     </div>
   );
