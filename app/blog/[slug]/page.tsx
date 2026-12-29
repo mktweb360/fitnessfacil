@@ -30,7 +30,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: post.seoTitle ?? post.title,
     description: post.excerpt,
     alternates: { canonical: `/blog/${slug}` },
-    openGraph: { title: post.title, description: post.excerpt, type: "article", publishedTime: post.date },
+    openGraph: { title: post.title, description: post.excerpt, type: "article", publishedTime: post.date, ...(post.updated ? { modifiedTime: post.updated } : {}) },
   };
 }
 
@@ -7146,6 +7146,7 @@ const AUTHOR = {
     headline: post.title,
     description: post.excerpt,
     datePublished: post.date,
+    dateModified: post.updated ?? post.date,
     author: AUTHOR,
     publisher: {
       "@type": "Organization",
