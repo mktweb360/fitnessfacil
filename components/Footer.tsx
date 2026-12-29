@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { DIRECTORIO_ACTIVO } from "@/lib/directorio";
 import CookiePreferencesButton from "@/components/CookiePreferencesButton";
 
 export default function Footer() {
@@ -34,6 +35,9 @@ export default function Footer() {
               <li><Link href="/blog" className="hover:text-white transition-colors">Todos los artículos</Link></li>
               <li><Link href="/sobre-nosotros" className="hover:text-white transition-colors">Sobre nosotros</Link></li>
               <li><Link href="/contacto" className="hover:text-white transition-colors">Contacto</Link></li>
+              {DIRECTORIO_ACTIVO && <li><Link href="/directorio" className="hover:text-white transition-colors">Directorio de empresas</Link></li>}
+              {DIRECTORIO_ACTIVO && <li><Link href="/directorio/alta" className="hover:text-white transition-colors">Añade tu empresa</Link></li>}
+              {DIRECTORIO_ACTIVO && <li><a href="/directorio-empresa/acceso" rel="nofollow" className="hover:text-white transition-colors">Accede a tu ficha</a></li>}
             </ul>
           </div>
 
