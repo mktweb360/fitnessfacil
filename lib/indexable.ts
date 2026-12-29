@@ -928,6 +928,11 @@ export const FEATURED_PRODUCT_SLUGS = new Set<string>([
   "c-a-m-p-c-a-m-p-spazzolino-para-escalada-climbing-brush-double",
   "gimme-kraft-bert-cepillo-de-escalada-cerdas-de-jabali",
   "igoera-cepillo-para-boulder-premium-cepillo-de-escalada-de-madera-de-c",
+  "domyos-crop-top-musculacion-sin-costuras-mujer-azul-petroleo",
+  "domyos-crop-top-musculacion-manga-larga-mujer-rojo-rosa",
+  "domyos-pantalon-jogger-slim-fitness-hombre-azul-oscuro",
+  "domyos-pantalon-fitness-collection-hombre-negro-transpirable",
+  "domyos-pantalon-chandal-essentials-algodon-hombre-negro",
 ]);
 
 export const isFeaturedProduct = (slug: string) => FEATURED_PRODUCT_SLUGS.has(slug);
