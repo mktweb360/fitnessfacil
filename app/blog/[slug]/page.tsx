@@ -6777,7 +6777,7 @@ const articleContent: Record<string, {
     ]
   },
   "ropa-fitness-domyos-leggings-sudadera-camiseta-que-elegir": {
-    "intro": "La ropa de entrenamiento básica se decide por tejido, corte y bolsillos más que por la marca. Esta guía repasa doce prendas de Domyos, la marca de fitness de Decathlon, según su ficha en decathlon.es leída el 28/12/2026: prendas de mujer (leggings, pirata, mallas, short, jogger y pantalón de yoga), un sujetador para pole dance y prendas de hombre (camiseta, manga larga, sudadera, jogger y short). No las hemos probado; solo la camiseta indica el peso del tejido, 110 g/m².",
+    "intro": "La ropa de entrenamiento básica se decide por tejido, corte y bolsillos más que por la marca. Esta guía repasa diecisiete prendas de Domyos, la marca de fitness de Decathlon, según su ficha en decathlon.es leída el 28/12/2026 (las cinco últimas, el 29/12/2026): prendas de mujer (leggings, pirata, mallas, short, jogger, pantalón de yoga y dos crop-tops), un sujetador para pole dance y prendas de hombre (camiseta, manga larga, sudadera, short y cuatro pantalones). No las hemos probado; tres fichas indican el peso del tejido: la camiseta (110 g/m²), el pantalón Fitness Collection (157 g/m²) y el de chándal Essentials (305 g/m²).",
     "quickPicks": [
       {
         "productSlug": "domyos-leggings-algodon-mujer-corte-recto-bajos-ajustables",
@@ -6826,6 +6826,26 @@ const articleContent: Record<string, {
       {
         "productSlug": "domyos-pantalon-yoga-algodon-suave-mujer-negro",
         "text": "Pantalón de yoga: 92 % algodón, cintura con vuelta y sin bolsillos."
+      },
+      {
+        "productSlug": "domyos-crop-top-musculacion-sin-costuras-mujer-azul-petroleo",
+        "text": "Crop-top de manga corta: 57 % poliamida, corte slim y cuello redondo."
+      },
+      {
+        "productSlug": "domyos-crop-top-musculacion-manga-larga-mujer-rojo-rosa",
+        "text": "Crop-top de manga larga: 58 % poliamida, elástico y transpirable según la ficha."
+      },
+      {
+        "productSlug": "domyos-pantalon-jogger-slim-fitness-hombre-azul-oscuro",
+        "text": "Jogger de polialgodón: 3 bolsillos, uno con cremallera, y cintura con cordón."
+      },
+      {
+        "productSlug": "domyos-pantalon-fitness-collection-hombre-negro-transpirable",
+        "text": "Fitness Collection: tejido ligero de 157 g/m², 91 % poliéster y 2 bolsillos."
+      },
+      {
+        "productSlug": "domyos-pantalon-chandal-essentials-algodon-hombre-negro",
+        "text": "Chándal Essentials: French Terry de 305 g/m², 3 bolsillos y cintura con cordón."
       }
     ],
     "sections": [
@@ -6850,12 +6870,17 @@ const articleContent: Record<string, {
         "productSlug": "domyos-mallas-fitness-largas-mujer-bolsillo-lateral"
       },
       {
+        "heading": "Crop-tops y pantalones de hombre",
+        "body": "Los dos crop-tops son de poliamida, poliéster y elastano (57 % y 58 % de poliamida), con corte slim, cuello redondo y sin bolsillo; uno es de manga corta y el otro de manga larga, y ambos se plantean para nivel perfeccionamiento y experto. En el de manga corta, el apartado de material dice poliéster aunque la poliamida es la fibra mayoritaria. Entre los pantalones de hombre, el jogger de polialgodón (41 % algodón) tiene 3 bolsillos, uno con cremallera, y su nombre habla de corte slim aunque las especificaciones indican regular. El Fitness Collection es de 91 % poliéster, con tejido de 157 g/m² y 2 bolsillos. El de chándal Essentials usa French Terry de 305 g/m² con 50 % de algodón, 3 bolsillos y ventilación baja según la ficha; su nombre habla de corte recto y las especificaciones indican slim y regular.",
+        "productSlug": "domyos-crop-top-musculacion-sin-costuras-mujer-azul-petroleo"
+      },
+      {
         "heading": "Qué mirar antes de comprar",
         "body": "Compara siempre la composición con el texto de la ficha y decide qué tejido prefieres según el uso. Elige la talla con la guía de Decathlon y revisa las tallas disponibles, que cambian con el stock."
       }
     ],
     "conclusionHeading": "Qué elegir",
-    "conclusion": "Para entrenar con mucho sudor, la camiseta de poliéster y el short 2 en 1. Para el día a día o antes y después de la sesión, los leggings de algodón, la sudadera y el jogger. El sujetador es una prenda específica de pole dance. Revisa talla y stock en Decathlon.",
+    "conclusion": "Para entrenar con mucho sudor, la camiseta de poliéster y el short 2 en 1. Para el día a día o antes y después de la sesión, los leggings de algodón, la sudadera y el jogger. El sujetador es una prenda específica de pole dance. Para entretiempo, el pantalón de French Terry de 305 g/m²; para algo ligero, el Fitness Collection de 157 g/m². Revisa talla y stock en Decathlon.",
     "faqsHeading": "Preguntas frecuentes",
     "faqs": [
       {
@@ -6865,6 +6890,10 @@ const articleContent: Record<string, {
       {
         "q": "¿De qué están hechos la sudadera y el jogger?",
         "a": "Según las fichas, el tejido principal es 41 % algodón y 59 % poliéster en ambos."
+      },
+      {
+        "q": "¿Cuánto pesa el tejido de los pantalones de hombre?",
+        "a": "Solo dos fichas lo indican: el Fitness Collection, 157 g/m², y el pantalón de chándal Essentials, de French Terry, 305 g/m². El jogger de polialgodón no da el peso."
       },
       {
         "q": "¿El sujetador sirve para otros deportes?",
